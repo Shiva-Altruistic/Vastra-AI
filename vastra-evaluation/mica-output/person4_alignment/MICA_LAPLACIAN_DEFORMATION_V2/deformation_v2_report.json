@@ -1,0 +1,62 @@
+{
+  "version": "MICA_LAPLACIAN_DEFORMATION_V2",
+  "method": "cotangent biharmonic deformation with exact Dirichlet constraints",
+  "radius_mm": 120.0,
+  "source_vertices": 5023,
+  "source_faces": 9976,
+  "reachable_vertices": 3931,
+  "unreachable_vertices": 1092,
+  "inside_radius_vertices": 295,
+  "boundary_pin_count": 30,
+  "landmark_pin_count": 68,
+  "free_vertex_count": 265,
+  "fixed_vertex_count": 4758,
+  "boundary_fit_error_mm": {
+    "mean": 0.0,
+    "max": 0.0
+  },
+  "landmark_pin_motion_mm": {
+    "max": 0.0,
+    "mean": 0.0
+  },
+  "displacement_mm": {
+    "mean": 0.49210154311485815,
+    "median": 0.0,
+    "p95": 1.209297392637821,
+    "max": 33.31672093359891,
+    "vertices_over_1mm": 258,
+    "vertices_over_5mm": 157,
+    "vertices_over_10mm": 96
+  },
+  "edge_displacement_difference_mm": {
+    "mean": 0.12921791030519206,
+    "p95": 0.4174686263758157,
+    "max": 18.58456887760643
+  },
+  "triangle_area_ratio": {
+    "min": 0.8470582359417488,
+    "mean": 1.003039636542341,
+    "p95": 1.0,
+    "max": 1.6929642824667668,
+    "faces_increased_over_25_percent": 24,
+    "faces_decreased_over_25_percent": 0
+  },
+  "face_normal_dot": {
+    "mean": 0.9992691532887107,
+    "min": 0.9087722144148952,
+    "faces_below_0_9": 0,
+    "faces_below_0_8": 0,
+    "flipped_faces": 0
+  },
+  "solver_relative_residuals": [
+    8.583794562949087e-16,
+    1.0841604738111383e-15,
+    1.0541845123764096e-15
+  ],
+  "self_intersection_tested": false,
+  "anatomical_seam_confirmed": false,
+  "outputs": {
+    "obj": "vastra-evaluation/mica-output/person4_alignment/MICA_LAPLACIAN_DEFORMATION_V2/mica_lower_head_laplacian_v2_candidate.obj",
+    "glb": "vastra-evaluation/mica-output/person4_alignment/MICA_LAPLACIAN_DEFORMATION_V2/mica_lower_head_laplacian_v2_inspection.glb"
+  }
+}

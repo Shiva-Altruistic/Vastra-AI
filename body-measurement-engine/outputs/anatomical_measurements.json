@@ -1,0 +1,207 @@
+{
+  "measurement_method": "MESH_CROSS_SECTION_PROFILE",
+  "anatomical_validation": "NOT_TAPE_VALIDATED",
+  "measurements": {
+    "right_upper_arm": {
+      "limb": "right_upper_arm",
+      "valid_sections": 25,
+      "sampled_sections": 33,
+      "anatomical_validation": "NOT_TAPE_VALIDATED",
+      "profile_range": {
+        "start_fraction": 0.33999999999999997,
+        "end_fraction": 0.82,
+        "minimum_perimeter_cm": 27.667313054432125,
+        "maximum_perimeter_cm": 32.99462085600878
+      },
+      "midpoint_girth": {
+        "status": "GEOMETRIC_ESTIMATE",
+        "target_fraction": 0.5,
+        "perimeter_cm": 32.09520072234459,
+        "width_cm": 9.853551429465547,
+        "depth_cm": 10.613932750031044,
+        "area_cm2": 79.87444074630866,
+        "source_fractions": [
+          0.49999999999999994,
+          0.52
+        ]
+      },
+      "status": "GEOMETRIC_PROFILE_AVAILABLE"
+    },
+    "left_upper_arm": {
+      "limb": "left_upper_arm",
+      "valid_sections": 25,
+      "sampled_sections": 33,
+      "anatomical_validation": "NOT_TAPE_VALIDATED",
+      "profile_range": {
+        "start_fraction": 0.33999999999999997,
+        "end_fraction": 0.82,
+        "minimum_perimeter_cm": 27.608397389647806,
+        "maximum_perimeter_cm": 33.149464628168566
+      },
+      "midpoint_girth": {
+        "status": "GEOMETRIC_ESTIMATE",
+        "target_fraction": 0.5,
+        "perimeter_cm": 32.35172674248898,
+        "width_cm": 11.252985482375767,
+        "depth_cm": 9.346040801649918,
+        "area_cm2": 81.08500157244077,
+        "source_fractions": [
+          0.49999999999999994,
+          0.52
+        ]
+      },
+      "status": "GEOMETRIC_PROFILE_AVAILABLE"
+    },
+    "right_forearm": {
+      "limb": "right_forearm",
+      "valid_sections": 33,
+      "sampled_sections": 33,
+      "anatomical_validation": "NOT_TAPE_VALIDATED",
+      "profile_range": {
+        "start_fraction": 0.18,
+        "end_fraction": 0.82,
+        "minimum_perimeter_cm": 17.047886516463084,
+        "maximum_perimeter_cm": 27.29188077513084
+      },
+      "midpoint_girth": {
+        "status": "GEOMETRIC_ESTIMATE",
+        "target_fraction": 0.5,
+        "perimeter_cm": 22.81089132933596,
+        "width_cm": 7.434161732341567,
+        "depth_cm": 7.10992434909944,
+        "area_cm2": 40.91287364599219,
+        "source_fractions": [
+          0.49999999999999994,
+          0.52
+        ]
+      },
+      "maximum_observed_girth": {
+        "status": "GEOMETRIC_ESTIMATE",
+        "scope": "MAXIMUM_OBSERVED_WITHIN_INTERIOR_RANGE",
+        "search_range": [
+          0.2,
+          0.8
+        ],
+        "perimeter_cm": 27.01215770570658,
+        "fraction": 0.21999999999999997,
+        "width_cm": 9.067220522617605,
+        "depth_cm": 8.039820739417465,
+        "area_cm2": 56.61364708324464
+      },
+      "status": "GEOMETRIC_PROFILE_AVAILABLE"
+    },
+    "left_forearm": {
+      "limb": "left_forearm",
+      "valid_sections": 33,
+      "sampled_sections": 33,
+      "anatomical_validation": "NOT_TAPE_VALIDATED",
+      "profile_range": {
+        "start_fraction": 0.18,
+        "end_fraction": 0.82,
+        "minimum_perimeter_cm": 17.063569596858716,
+        "maximum_perimeter_cm": 27.246552535792777
+      },
+      "midpoint_girth": {
+        "status": "GEOMETRIC_ESTIMATE",
+        "target_fraction": 0.5,
+        "perimeter_cm": 22.715693505576066,
+        "width_cm": 7.602147843519437,
+        "depth_cm": 6.849273459048219,
+        "area_cm2": 40.505759174339175,
+        "source_fractions": [
+          0.49999999999999994,
+          0.52
+        ]
+      },
+      "maximum_observed_girth": {
+        "status": "GEOMETRIC_ESTIMATE",
+        "scope": "MAXIMUM_OBSERVED_WITHIN_INTERIOR_RANGE",
+        "search_range": [
+          0.2,
+          0.8
+        ],
+        "perimeter_cm": 26.987456034536407,
+        "fraction": 0.21999999999999997,
+        "width_cm": 9.175126757846536,
+        "depth_cm": 8.063751402851649,
+        "area_cm2": 56.410121565463776
+      },
+      "status": "GEOMETRIC_PROFILE_AVAILABLE"
+    },
+    "right_calf": {
+      "limb": "right_calf",
+      "valid_sections": 33,
+      "sampled_sections": 33,
+      "anatomical_validation": "NOT_TAPE_VALIDATED",
+      "profile_range": {
+        "start_fraction": 0.18,
+        "end_fraction": 0.82,
+        "minimum_perimeter_cm": 22.755895420514626,
+        "maximum_perimeter_cm": 37.99522958482755
+      },
+      "maximum_observed_girth": {
+        "status": "GEOMETRIC_ESTIMATE",
+        "scope": "MAXIMUM_OBSERVED_WITHIN_INTERIOR_RANGE",
+        "search_range": [
+          0.2,
+          0.8
+        ],
+        "perimeter_cm": 37.99522958482755,
+        "fraction": 0.3,
+        "width_cm": 12.280212895634081,
+        "depth_cm": 11.902406474121072,
+        "area_cm2": 113.44555220112068
+      },
+      "status": "GEOMETRIC_PROFILE_AVAILABLE"
+    },
+    "left_calf": {
+      "limb": "left_calf",
+      "valid_sections": 33,
+      "sampled_sections": 33,
+      "anatomical_validation": "NOT_TAPE_VALIDATED",
+      "profile_range": {
+        "start_fraction": 0.18,
+        "end_fraction": 0.82,
+        "minimum_perimeter_cm": 22.761898778532245,
+        "maximum_perimeter_cm": 38.08544266903749
+      },
+      "maximum_observed_girth": {
+        "status": "GEOMETRIC_ESTIMATE",
+        "scope": "MAXIMUM_OBSERVED_WITHIN_INTERIOR_RANGE",
+        "search_range": [
+          0.2,
+          0.8
+        ],
+        "perimeter_cm": 38.08544266903749,
+        "fraction": 0.3,
+        "width_cm": 11.753181690186912,
+        "depth_cm": 12.479445233118456,
+        "area_cm2": 113.96258332241277
+      },
+      "status": "GEOMETRIC_PROFILE_AVAILABLE"
+    }
+  },
+  "bilateral_comparisons": {
+    "upper_arm_midpoint": {
+      "status": "GEOMETRIC_COMPARISON",
+      "right_cm": 32.09520072234459,
+      "left_cm": 32.35172674248898,
+      "absolute_difference_cm": 0.25652602014438486,
+      "percentage_difference": 0.7960845620898284
+    },
+    "forearm_midpoint": {
+      "status": "GEOMETRIC_COMPARISON",
+      "right_cm": 22.81089132933596,
+      "left_cm": 22.715693505576066,
+      "absolute_difference_cm": 0.09519782375989294,
+      "percentage_difference": 0.4182076213495837
+    },
+    "calf_maximum": {
+      "status": "GEOMETRIC_COMPARISON",
+      "right_cm": 37.99522958482755,
+      "left_cm": 38.08544266903749,
+      "absolute_difference_cm": 0.09021308420994245,
+      "percentage_difference": 0.23715112271595226
+    }
+  }
+}

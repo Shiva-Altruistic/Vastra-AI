@@ -1,0 +1,14 @@
+{
+  "output": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/INSPECTION/person4_contour_v2_vs_candidate81.glb",
+  "file_size_bytes": 3184796,
+  "geometry_count": 49,
+  "body_vertices": 73750,
+  "body_faces": 147496,
+  "v2_points": 120,
+  "candidate81_points": 120,
+  "highlighted_region": "points 97\u2013103",
+  "rejected_point100_displacement_mm": 6.440128591061757,
+  "candidate81_movement_indices": [
+    81
+  ]
+}

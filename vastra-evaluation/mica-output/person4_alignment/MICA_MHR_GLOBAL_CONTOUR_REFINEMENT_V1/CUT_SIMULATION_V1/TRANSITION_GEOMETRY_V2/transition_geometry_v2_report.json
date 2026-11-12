@@ -1,0 +1,50 @@
+{
+  "version": "TRANSITION_GEOMETRY_V2",
+  "units": {
+    "source_coordinate_unit": "metre",
+    "reported_measurement_unit": "millimetre",
+    "conversion_factor": 1000.0
+  },
+  "input": {
+    "mica_boundary_vertices": 30,
+    "mhr_boundary_vertices": 119,
+    "mica_perimeter_mm": 678.0687824387874,
+    "mhr_perimeter_mm": 809.8321220630767
+  },
+  "correspondence": {
+    "sample_count": 240,
+    "mhr_reversed": true,
+    "cyclic_shift": 194,
+    "mean_gap_mm": 24.11435672584682,
+    "median_gap_mm": 21.859493137083263,
+    "p95_gap_mm": 35.32263695062751,
+    "maximum_gap_mm": 38.21298564566771,
+    "minimum_gap_mm": 9.603404808410925
+  },
+  "bridge": {
+    "intervals": 12,
+    "ring_count": 13,
+    "vertex_count": 3120,
+    "face_count": 5760,
+    "minimum_triangle_area_mm2": 0.02660352596145703,
+    "minimum_triangle_quality": 0.004707761823872591,
+    "p05_triangle_quality": 0.11026610153740148,
+    "median_triangle_quality": 0.5355722399518559,
+    "degenerate_triangle_count": 0,
+    "ring_step_mm": {
+      "mean": 2.009529727153902,
+      "p95": 2.9435530792191518,
+      "maximum": 3.184415470472417
+    },
+    "boundary_edge_count": 480,
+    "nonmanifold_edge_count": 0
+  },
+  "limitations": {
+    "anatomical_fit_validated": false,
+    "self_intersection_validated": false,
+    "source_meshes_modified": false,
+    "skeleton_modified": false,
+    "welding_approved": false,
+    "note": "This is a linearly interpolated transition preview. It does not establish anatomical correspondence, tangent continuity, self-intersection freedom, or production readiness."
+  }
+}

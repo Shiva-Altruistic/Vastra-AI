@@ -1,0 +1,133 @@
+[
+  {
+    "length_mm": 808.2051730789151,
+    "turn_p95_deg": 90.98930158929134,
+    "turn_max_deg": 128.1191637424896,
+    "turns_over_90": 7,
+    "turns_over_120": 2,
+    "clearance_mm": 3.4380990754053125,
+    "clearance_edge_pair": [
+      97,
+      100
+    ],
+    "retained_points": [
+      81,
+      100
+    ],
+    "candidate": "81_100"
+  },
+  {
+    "length_mm": 808.4321400384752,
+    "turn_p95_deg": 90.47652905662648,
+    "turn_max_deg": 128.1191637424896,
+    "turns_over_90": 7,
+    "turns_over_120": 2,
+    "clearance_mm": 3.4380990754053125,
+    "clearance_edge_pair": [
+      97,
+      100
+    ],
+    "retained_points": [
+      42,
+      81,
+      100
+    ],
+    "candidate": "42_81_100"
+  },
+  {
+    "length_mm": 809.8320916026598,
+    "turn_p95_deg": 94.14150644687162,
+    "turn_max_deg": 122.76136239020757,
+    "turns_over_90": 8,
+    "turns_over_120": 1,
+    "clearance_mm": 4.875802503292999,
+    "clearance_edge_pair": [
+      98,
+      101
+    ],
+    "retained_points": [
+      81
+    ],
+    "candidate": "81"
+  },
+  {
+    "length_mm": 810.0590585622197,
+    "turn_p95_deg": 91.90559913399312,
+    "turn_max_deg": 122.76136239020757,
+    "turns_over_90": 8,
+    "turns_over_120": 1,
+    "clearance_mm": 4.875802503292999,
+    "clearance_edge_pair": [
+      98,
+      101
+    ],
+    "retained_points": [
+      42,
+      81
+    ],
+    "candidate": "42_81"
+  },
+  {
+    "length_mm": 808.2051689135639,
+    "turn_p95_deg": 95.80852444085978,
+    "turn_max_deg": 128.1191637424896,
+    "turns_over_90": 8,
+    "turns_over_120": 3,
+    "clearance_mm": 3.4380990754053125,
+    "clearance_edge_pair": [
+      97,
+      100
+    ],
+    "retained_points": [
+      100
+    ],
+    "candidate": "100"
+  },
+  {
+    "length_mm": 808.4321358731238,
+    "turn_p95_deg": 92.04912849946938,
+    "turn_max_deg": 128.1191637424896,
+    "turns_over_90": 8,
+    "turns_over_120": 3,
+    "clearance_mm": 3.4380990754053125,
+    "clearance_edge_pair": [
+      97,
+      100
+    ],
+    "retained_points": [
+      42,
+      100
+    ],
+    "candidate": "42_100"
+  },
+  {
+    "length_mm": 809.8320874373084,
+    "turn_p95_deg": 95.80852444085978,
+    "turn_max_deg": 122.76136239020757,
+    "turns_over_90": 9,
+    "turns_over_120": 2,
+    "clearance_mm": 4.454399964798887,
+    "clearance_edge_pair": [
+      80,
+      83
+    ],
+    "retained_points": [],
+    "candidate": "V2_BASE"
+  },
+  {
+    "length_mm": 810.0590543968683,
+    "turn_p95_deg": 94.14150644687162,
+    "turn_max_deg": 122.76136239020757,
+    "turns_over_90": 9,
+    "turns_over_120": 2,
+    "clearance_mm": 4.454399964798887,
+    "clearance_edge_pair": [
+      80,
+      83
+    ],
+    "retained_points": [
+      42
+    ],
+    "candidate": "42"
+  }
+]

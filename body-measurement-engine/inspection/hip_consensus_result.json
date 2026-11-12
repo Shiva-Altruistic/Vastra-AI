@@ -1,0 +1,21 @@
+{
+  "method": "score_band_weighted_consensus",
+  "score_tolerance": 0.01,
+  "best_individual_score": 0.9724913846056227,
+  "candidate_count": 8,
+  "candidate_y_min": -0.036862587690353395,
+  "candidate_y_max": 0.04013741230964661,
+  "candidate_y_span": 0.07700000000000001,
+  "consensus": {
+    "y": 0.0002130424146694048,
+    "perimeter": 1.0787391497932697,
+    "width": 0.39146562111707245,
+    "depth": 0.2615298476074036,
+    "area": 0.08398147385270847,
+    "compactness": 0.9073858136733262,
+    "center_distance": 0.001881067838638078
+  },
+  "candidate_score_min": 0.963479511309599,
+  "candidate_score_max": 0.9724913846056227,
+  "interpretation": "Geometric consensus only. Not validated anthropometric accuracy."
+}

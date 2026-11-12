@@ -1,0 +1,17 @@
+{
+  "status": "RIG_EXPORT_PREFLIGHT_PASSED",
+  "main_mesh_vertices": 23568,
+  "body_vertices": 18439,
+  "mica_vertices": 5129,
+  "joint_count": 127,
+  "influences_per_vertex": 8,
+  "body_coordinate_max_error_m": 1.2399112601157483e-07,
+  "hierarchy_reconstruction_error": 6.866455078125e-05,
+  "inverse_bind_identity_error": 3.0517578125e-05,
+  "auxiliary_meshes": [
+    "MICA_PRESERVED_COMPONENT_0",
+    "MICA_PRESERVED_COMPONENT_2",
+    "MICA_PRESERVED_COMPONENT_3"
+  ],
+  "exported": false
+}

@@ -1,0 +1,31 @@
+{
+  "offset_m": -0.03,
+  "plane_normal": [
+    -0.09127853295874438,
+    0.9030836491535402,
+    0.4196524181419973
+  ],
+  "MICA_vertices": 30,
+  "MHR_vertices": 108,
+  "MICA_perimeter_mm": 678.0687823725442,
+  "MHR_perimeter_mm": 699.8723158555715,
+  "perimeter_difference_mm": 21.803533483027326,
+  "perimeter_difference_percent": 3.215534183233948,
+  "MICA_to_MHR_mean_mm": 39.185757966919105,
+  "MHR_to_MICA_mean_mm": 43.332172398844634,
+  "symmetric_mean_mm": 42.43077795712169,
+  "symmetric_median_mm": 43.01906086212939,
+  "symmetric_p95_mm": 64.1934561004728,
+  "symmetric_max_mm": 69.11742716648294,
+  "MICA_centroid": [
+    -0.028205721890536314,
+    -1.4553689800445064,
+    -0.08914839171087602
+  ],
+  "MHR_centroid": [
+    0.02024926200444364,
+    -1.479423992055298,
+    -0.09833078161690735
+  ],
+  "centroid_distance_mm": 54.8711704949738
+}

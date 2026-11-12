@@ -1,0 +1,21 @@
+{
+  "method": "V4 tangent-coordinated corridor routing",
+  "corridor_width_mm": 10.0,
+  "tangent_penalty_mm": 12.0,
+  "target_count": 30,
+  "target_projection_mean_mm": 1.6520071022901323e-05,
+  "target_projection_max_mm": 5.5865293545216964e-05,
+  "original_v4_length_mm": 819.1262536130711,
+  "new_candidate_length_mm": 809.8320874373084,
+  "target_chord_perimeter_mm": 718.3575593509644,
+  "length_reduction_from_v4_mm": 9.294166175762712,
+  "length_reduction_from_v4_percent": 1.134643912921509,
+  "new_candidate_over_mica_perimeter": 1.194321444093934,
+  "limitations": [
+    "Endpoint tangent references come from original V4.",
+    "This is a tangent-guided graph optimization, not a global continuous geodesic solver.",
+    "A separate validation is required for surface adherence, smoothness, and self-intersection.",
+    "Anatomical seam validity is not established.",
+    "No source mesh or skeleton was modified."
+  ]
+}

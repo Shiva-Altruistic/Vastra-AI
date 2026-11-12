@@ -1,0 +1,9 @@
+subject_id,measurement_type,predicted_cm,repeat_1_cm,repeat_2_cm,repeat_3_cm,median_reference_cm,protocol_id,protocol_status,measurement_protocol,measurement_location_notes,measurement_session,height_cm,height_verified,pose,clothing,image_view,reconstruction_notes,collector_notes,collection_status
+subject_001,upper_thigh_right,64.4395,,,,,THIGH-GEO-01,PROVISIONAL,Measure circumference at the corresponding marked level on the right thigh,,,175.0,false,standing_relaxed,fitted_clothing,front,,,PENDING
+subject_001,upper_thigh_left,64.7879,,,,,THIGH-GEO-01,PROVISIONAL,Measure circumference at the corresponding marked level on the left thigh,,,175.0,false,standing_relaxed,fitted_clothing,front,,,PENDING
+subject_001,upper_arm_midpoint_right,32.0952,,,,,ARM-GEO-01,PROVISIONAL,Measure circumference at the midpoint between shoulder and elbow landmarks,,,175.0,false,standing_relaxed,fitted_clothing,front,,,PENDING
+subject_001,upper_arm_midpoint_left,32.3517,,,,,ARM-GEO-01,PROVISIONAL,Measure circumference at the midpoint between shoulder and elbow landmarks,,,175.0,false,standing_relaxed,fitted_clothing,front,,,PENDING
+subject_001,forearm_midpoint_right,22.8109,,,,,FOREARM-GEO-01,PROVISIONAL,Measure circumference at the corresponding midpoint between elbow and wrist,,,175.0,false,standing_relaxed,fitted_clothing,front,,,PENDING
+subject_001,forearm_midpoint_left,22.7157,,,,,FOREARM-GEO-01,PROVISIONAL,Measure circumference at the corresponding midpoint between elbow and wrist,,,175.0,false,standing_relaxed,fitted_clothing,front,,,PENDING
+subject_001,calf_maximum_right,37.9952,,,,,CALF-GEO-01,PROVISIONAL,Measure the maximum calf circumference within the same knee-to-ankle region,,,175.0,false,standing_relaxed,fitted_clothing,front,,,PENDING
+subject_001,calf_maximum_left,38.0854,,,,,CALF-GEO-01,PROVISIONAL,Measure the maximum calf circumference within the same knee-to-ankle region,,,175.0,false,standing_relaxed,fitted_clothing,front,,,PENDING

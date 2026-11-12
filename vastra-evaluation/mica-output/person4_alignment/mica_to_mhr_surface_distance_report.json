@@ -1,0 +1,404 @@
+{
+  "MICA_boundary_count": 30,
+  "MHR_face_count": 36874,
+  "surface_distance_mean_mm": 16.724725808913256,
+  "surface_distance_median_mm": 16.384966432577606,
+  "surface_distance_p95_mm": 32.21175189153418,
+  "surface_distance_max_mm": 33.316674063551524,
+  "vertex_distance_mean_mm": 18.79275193274171,
+  "vertex_distance_median_mm": 16.782469142432344,
+  "vertex_distance_p95_mm": 32.822766459363145,
+  "local_mhr_vertex_count_within_120mm": 1406,
+  "per_point": [
+    {
+      "mica_vertex_id": 3218,
+      "surface_distance_mm": 8.539298789104972,
+      "nearest_mhr_triangle": 11442,
+      "nearest_mhr_point": [
+        0.08444586615775325,
+        -1.4535296916279252,
+        -0.11569000121315352
+      ],
+      "nearest_mhr_vertex_id": 6013,
+      "nearest_mhr_vertex_distance_mm": 10.704358589950278,
+      "normal_alignment": -0.9999999999999998
+    },
+    {
+      "mica_vertex_id": 3219,
+      "surface_distance_mm": 16.4231079617294,
+      "nearest_mhr_triangle": 11446,
+      "nearest_mhr_point": [
+        0.09714019545819474,
+        -1.47560229173905,
+        -0.10070172118533506
+      ],
+      "nearest_mhr_vertex_id": 6011,
+      "nearest_mhr_vertex_distance_mm": 16.68002989026121,
+      "normal_alignment": -0.9999999999999998
+    },
+    {
+      "mica_vertex_id": 3226,
+      "surface_distance_mm": 27.5484301011813,
+      "nearest_mhr_triangle": 11450,
+      "nearest_mhr_point": [
+        0.09626508075070489,
+        -1.5043852124970778,
+        -0.07191378571184483
+      ],
+      "nearest_mhr_vertex_id": 6009,
+      "nearest_mhr_vertex_distance_mm": 28.533172370774388,
+      "normal_alignment": -0.9999999999999999
+    },
+    {
+      "mica_vertex_id": 3272,
+      "surface_distance_mm": 33.316674063551524,
+      "nearest_mhr_triangle": 11452,
+      "nearest_mhr_point": [
+        0.0832483911950465,
+        -1.5149369955726917,
+        -0.04228130022570393
+      ],
+      "nearest_mhr_vertex_id": 6006,
+      "nearest_mhr_vertex_distance_mm": 34.22316367466456,
+      "normal_alignment": -1.0
+    },
+    {
+      "mica_vertex_id": 3273,
+      "surface_distance_mm": 32.86502030004596,
+      "nearest_mhr_triangle": 11623,
+      "nearest_mhr_point": [
+        0.060374931590261936,
+        -1.5097995613160622,
+        -0.010533204107812132
+      ],
+      "nearest_mhr_vertex_id": 6128,
+      "nearest_mhr_vertex_distance_mm": 33.19529125449275,
+      "normal_alignment": -1.0
+    },
+    {
+      "mica_vertex_id": 3229,
+      "surface_distance_mm": 31.41331272557534,
+      "nearest_mhr_triangle": 11622,
+      "nearest_mhr_point": [
+        0.042115507885235666,
+        -1.5031327929925278,
+        0.0004061350830742701
+      ],
+      "nearest_mhr_vertex_id": 6126,
+      "nearest_mhr_vertex_distance_mm": 31.556788604480566,
+      "normal_alignment": -1.0
+    },
+    {
+      "mica_vertex_id": 3228,
+      "surface_distance_mm": 30.697008485916196,
+      "nearest_mhr_triangle": 11738,
+      "nearest_mhr_point": [
+        0.022169740681892917,
+        -1.4952850166149496,
+        0.00699069829124578
+      ],
+      "nearest_mhr_vertex_id": 5980,
+      "nearest_mhr_vertex_distance_mm": 32.22537127824661,
+      "normal_alignment": -1.0000000000000002
+    },
+    {
+      "mica_vertex_id": 3261,
+      "surface_distance_mm": 30.365538763546343,
+      "nearest_mhr_triangle": 11741,
+      "nearest_mhr_point": [
+        0.003584378867847428,
+        -1.4936383030187614,
+        0.00471057806469567
+      ],
+      "nearest_mhr_vertex_id": 5980,
+      "nearest_mhr_vertex_distance_mm": 32.367458376426974,
+      "normal_alignment": -1.0
+    },
+    {
+      "mica_vertex_id": 3260,
+      "surface_distance_mm": 29.23474232616974,
+      "nearest_mhr_triangle": 11743,
+      "nearest_mhr_point": [
+        -0.019241498367103278,
+        -1.489986561158846,
+        0.00245444208226063
+      ],
+      "nearest_mhr_vertex_id": 5873,
+      "nearest_mhr_vertex_distance_mm": 30.52643252038272,
+      "normal_alignment": -1.0
+    },
+    {
+      "mica_vertex_id": 3248,
+      "surface_distance_mm": 26.114978761808416,
+      "nearest_mhr_triangle": 11745,
+      "nearest_mhr_point": [
+        -0.037038812757463825,
+        -1.4877442261336018,
+        -0.00017950320697781783
+      ],
+      "nearest_mhr_vertex_id": 5766,
+      "nearest_mhr_vertex_distance_mm": 26.257179223457825,
+      "normal_alignment": -0.9999999999999999
+    },
+    {
+      "mica_vertex_id": 3359,
+      "surface_distance_mm": 25.070736311232558,
+      "nearest_mhr_triangle": 11630,
+      "nearest_mhr_point": [
+        -0.05805068171946928,
+        -1.4892941658439067,
+        -0.004201898471989158
+      ],
+      "nearest_mhr_vertex_id": 6936,
+      "nearest_mhr_vertex_distance_mm": 25.20574031307259,
+      "normal_alignment": -1.0000000000000002
+    },
+    {
+      "mica_vertex_id": 3360,
+      "surface_distance_mm": 21.11441572325683,
+      "nearest_mhr_triangle": 11632,
+      "nearest_mhr_point": [
+        -0.0804886920682578,
+        -1.492541620322948,
+        -0.01159657511821285
+      ],
+      "nearest_mhr_vertex_id": 7041,
+      "nearest_mhr_vertex_distance_mm": 22.264009631007916,
+      "normal_alignment": -1.0
+    },
+    {
+      "mica_vertex_id": 3329,
+      "surface_distance_mm": 16.112209877212255,
+      "nearest_mhr_triangle": 11634,
+      "nearest_mhr_point": [
+        -0.0981393030451598,
+        -1.4922589801588309,
+        -0.016800462918723343
+      ],
+      "nearest_mhr_vertex_id": 7166,
+      "nearest_mhr_vertex_distance_mm": 20.78223556459878,
+      "normal_alignment": -1.0
+    },
+    {
+      "mica_vertex_id": 3330,
+      "surface_distance_mm": 11.239516702013686,
+      "nearest_mhr_triangle": 11637,
+      "nearest_mhr_point": [
+        -0.11330503657027774,
+        -1.494387375023473,
+        -0.026949554176821537
+      ],
+      "nearest_mhr_vertex_id": 7166,
+      "nearest_mhr_vertex_distance_mm": 13.111575316499788,
+      "normal_alignment": -0.9999999999999999
+    },
+    {
+      "mica_vertex_id": 3372,
+      "surface_distance_mm": 6.8130318877855816,
+      "nearest_mhr_triangle": 11542,
+      "nearest_mhr_point": [
+        -0.12658668090397368,
+        -1.4963896760255937,
+        -0.04169519838480366
+      ],
+      "nearest_mhr_vertex_id": 7289,
+      "nearest_mhr_vertex_distance_mm": 8.51594122292652,
+      "normal_alignment": -0.9999999999999999
+    },
+    {
+      "mica_vertex_id": 3371,
+      "surface_distance_mm": 2.6322439526632864,
+      "nearest_mhr_triangle": 11472,
+      "nearest_mhr_point": [
+        -0.13774350281066505,
+        -1.496698906838737,
+        -0.06161902156122504
+      ],
+      "nearest_mhr_vertex_id": 7287,
+      "nearest_mhr_vertex_distance_mm": 7.8222328705562605,
+      "normal_alignment": -1.0000000000000002
+    },
+    {
+      "mica_vertex_id": 3327,
+      "surface_distance_mm": 2.9908665343111984,
+      "nearest_mhr_triangle": 11474,
+      "nearest_mhr_point": [
+        -0.14577802513637392,
+        -1.4899013101186236,
+        -0.08549135053403419
+      ],
+      "nearest_mhr_vertex_id": 7285,
+      "nearest_mhr_vertex_distance_mm": 15.734981148030114,
+      "normal_alignment": 1.0
+    },
+    {
+      "mica_vertex_id": 3322,
+      "surface_distance_mm": 2.629265188233231,
+      "nearest_mhr_triangle": 11556,
+      "nearest_mhr_point": [
+        -0.1423157746964555,
+        -1.4787613757086595,
+        -0.10953261893212526
+      ],
+      "nearest_mhr_vertex_id": 7284,
+      "nearest_mhr_vertex_distance_mm": 8.838362460660305,
+      "normal_alignment": 1.0
+    },
+    {
+      "mica_vertex_id": 3321,
+      "surface_distance_mm": 3.035595120263792,
+      "nearest_mhr_triangle": 11658,
+      "nearest_mhr_point": [
+        -0.13093377966356476,
+        -1.4600860057371967,
+        -0.1268492443855911
+      ],
+      "nearest_mhr_vertex_id": 7138,
+      "nearest_mhr_vertex_distance_mm": 6.730211280965394,
+      "normal_alignment": 1.0000000000000002
+    },
+    {
+      "mica_vertex_id": 3355,
+      "surface_distance_mm": 8.149149827256398,
+      "nearest_mhr_triangle": 11943,
+      "nearest_mhr_point": [
+        -0.11564578172064786,
+        -1.438922735849197,
+        -0.13817139571553863
+      ],
+      "nearest_mhr_vertex_id": 7136,
+      "nearest_mhr_vertex_distance_mm": 11.423860976265031,
+      "normal_alignment": 1.0
+    },
+    {
+      "mica_vertex_id": 3354,
+      "surface_distance_mm": 12.209920004574458,
+      "nearest_mhr_triangle": 12121,
+      "nearest_mhr_point": [
+        -0.09611858857219498,
+        -1.4231488547634918,
+        -0.14753362011121185
+      ],
+      "nearest_mhr_vertex_id": 7279,
+      "nearest_mhr_vertex_distance_mm": 13.627150425613804,
+      "normal_alignment": 1.0
+    },
+    {
+      "mica_vertex_id": 3356,
+      "surface_distance_mm": 16.346824903425812,
+      "nearest_mhr_triangle": 11952,
+      "nearest_mhr_point": [
+        -0.07520048496368288,
+        -1.4139595852661655,
+        -0.15121303088315174
+      ],
+      "nearest_mhr_vertex_id": 7133,
+      "nearest_mhr_vertex_distance_mm": 16.741531776853908,
+      "normal_alignment": 1.0
+    },
+    {
+      "mica_vertex_id": 3357,
+      "surface_distance_mm": 19.213483601982396,
+      "nearest_mhr_triangle": 11796,
+      "nearest_mhr_point": [
+        -0.05554547604109453,
+        -1.4073810623538008,
+        -0.1520809187057266
+      ],
+      "nearest_mhr_vertex_id": 7131,
+      "nearest_mhr_vertex_distance_mm": 19.330344073984257,
+      "normal_alignment": 1.0
+    },
+    {
+      "mica_vertex_id": 3379,
+      "surface_distance_mm": 16.785470467732956,
+      "nearest_mhr_triangle": 11567,
+      "nearest_mhr_point": [
+        -0.04020450463391457,
+        -1.403577338513973,
+        -0.15159682106765632
+      ],
+      "nearest_mhr_vertex_id": 7130,
+      "nearest_mhr_vertex_distance_mm": 17.07239890833609,
+      "normal_alignment": 0.9999999999999998
+    },
+    {
+      "mica_vertex_id": 3285,
+      "surface_distance_mm": 14.873147141744969,
+      "nearest_mhr_triangle": 11486,
+      "nearest_mhr_point": [
+        -0.02583378320107188,
+        -1.4002328662451622,
+        -0.15043178997160175
+      ],
+      "nearest_mhr_vertex_id": 7020,
+      "nearest_mhr_vertex_distance_mm": 15.799585939736765,
+      "normal_alignment": 1.0
+    },
+    {
+      "mica_vertex_id": 3289,
+      "surface_distance_mm": 16.72611331865617,
+      "nearest_mhr_triangle": 11425,
+      "nearest_mhr_point": [
+        -0.008978947781666077,
+        -1.4007237496349176,
+        -0.148230729791134
+      ],
+      "nearest_mhr_vertex_id": 5682,
+      "nearest_mhr_vertex_distance_mm": 16.82340650801078,
+      "normal_alignment": 1.0
+    },
+    {
+      "mica_vertex_id": 3258,
+      "surface_distance_mm": 17.899776790458517,
+      "nearest_mhr_triangle": 11427,
+      "nearest_mhr_point": [
+        0.008388446005913586,
+        -1.403749065463061,
+        -0.14662662063038157
+      ],
+      "nearest_mhr_vertex_id": 5892,
+      "nearest_mhr_vertex_distance_mm": 18.47688301079871,
+      "normal_alignment": 0.9999999999999998
+    },
+    {
+      "mica_vertex_id": 3257,
+      "surface_distance_mm": 12.822247063458274,
+      "nearest_mhr_triangle": 11431,
+      "nearest_mhr_point": [
+        0.0269465065553522,
+        -1.4105368953174946,
+        -0.1435393886393225
+      ],
+      "nearest_mhr_vertex_id": 5891,
+      "nearest_mhr_vertex_distance_mm": 13.619528241143449,
+      "normal_alignment": 0.9999999999999999
+    },
+    {
+      "mica_vertex_id": 3255,
+      "surface_distance_mm": 6.035590504950706,
+      "nearest_mhr_triangle": 11434,
+      "nearest_mhr_point": [
+        0.04912306437116856,
+        -1.419813240162408,
+        -0.13783664095541126
+      ],
+      "nearest_mhr_vertex_id": 5889,
+      "nearest_mhr_vertex_distance_mm": 9.228774921738168,
+      "normal_alignment": 1.0000000000000002
+    },
+    {
+      "mica_vertex_id": 3256,
+      "surface_distance_mm": 2.5240570675553258,
+      "nearest_mhr_triangle": 11438,
+      "nearest_mhr_point": [
+        0.06895280115146604,
+        -1.4335846470446665,
+        -0.12948579695787094
+      ],
+      "nearest_mhr_vertex_id": 6015,
+      "nearest_mhr_vertex_distance_mm": 6.364557608314902,
+      "normal_alignment": -1.0
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "source": "Fresh MICA reconstruction",
+  "target": "Person4 Sapiens/MHR landmarks",
+  "method": "Weighted Umeyama similarity alignment",
+  "landmarks": 68,
+  "scale": 1.067759012134978,
+  "rotation_determinant": 0.9999999999999996,
+  "rotation_matrix": [
+    [
+      0.9927576022800131,
+      0.08494085831655306,
+      0.08495524529826014
+    ],
+    [
+      0.05741765313716408,
+      -0.9566497466540818,
+      0.2855249119339681
+    ],
+    [
+      0.10552514498194551,
+      -0.2785790961560599,
+      -0.9545984134500808
+    ]
+  ],
+  "translation": [
+    -0.005067264142472173,
+    -1.5972023144220981,
+    -0.21812044571867578
+  ],
+  "residual_mean_mm": 3.8531104415676865,
+  "residual_median_mm": 3.7073031991619554,
+  "residual_max_mm": 6.119291848585965,
+  "anchors": [
+    {
+      "name": "chin",
+      "mica_index": 8,
+      "residual_mm": 4.866541540380403
+    },
+    {
+      "name": "nose_root",
+      "mica_index": 27,
+      "residual_mm": 6.119291848585965
+    },
+    {
+      "name": "nose_tip",
+      "mica_index": 30,
+      "residual_mm": 3.681486296796971
+    },
+    {
+      "name": "nose_base",
+      "mica_index": 33,
+      "residual_mm": 3.661611337248366
+    },
+    {
+      "name": "right_eye_outer",
+      "mica_index": 36,
+      "residual_mm": 1.990119713031919
+    },
+    {
+      "name": "right_eye_inner",
+      "mica_index": 39,
+      "residual_mm": 4.706184583760967
+    },
+    {
+      "name": "left_eye_inner",
+      "mica_index": 42,
+      "residual_mm": 4.42738814210467
+    },
+    {
+      "name": "left_eye_outer",
+      "mica_index": 45,
+      "residual_mm": 2.054132591009383
+    },
+    {
+      "name": "right_mouth_corner",
+      "mica_index": 48,
+      "residual_mm": 3.291228261231284
+    },
+    {
+      "name": "left_mouth_corner",
+      "mica_index": 54,
+      "residual_mm": 3.7331201015269397
+    }
+  ],
+  "output": "/mnt/c/Users/karet/sam3d-project/vastra-evaluation/mica-output/person4_alignment/mica_head_person4_fresh_aligned.obj"
+}

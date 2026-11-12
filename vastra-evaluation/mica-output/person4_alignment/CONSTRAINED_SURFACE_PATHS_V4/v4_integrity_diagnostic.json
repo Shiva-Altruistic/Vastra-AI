@@ -1,0 +1,165 @@
+{
+  "route_point_count": 120,
+  "start_end_distance_mm": 0.0,
+  "duplicate_pairs": [
+    [
+      0,
+      119
+    ]
+  ],
+  "anchor_order_preserved": true,
+  "anchor_route_indices": [
+    0,
+    5,
+    10,
+    14,
+    18,
+    22,
+    26,
+    28,
+    31,
+    34,
+    37,
+    41,
+    44,
+    47,
+    50,
+    53,
+    56,
+    60,
+    64,
+    69,
+    73,
+    78,
+    83,
+    87,
+    91,
+    95,
+    99,
+    104,
+    109,
+    114
+  ],
+  "near_contact_count_below_3mm": 16,
+  "near_contacts": [
+    {
+      "segment_a": 3,
+      "segment_b": 5,
+      "distance_mm": 2.9154109336812786
+    },
+    {
+      "segment_a": 33,
+      "segment_b": 35,
+      "distance_mm": 2.294893332839186
+    },
+    {
+      "segment_a": 36,
+      "segment_b": 38,
+      "distance_mm": 2.5955532210490833
+    },
+    {
+      "segment_a": 43,
+      "segment_b": 45,
+      "distance_mm": 1.8029215952617281
+    },
+    {
+      "segment_a": 55,
+      "segment_b": 57,
+      "distance_mm": 2.289796993284014
+    },
+    {
+      "segment_a": 67,
+      "segment_b": 69,
+      "distance_mm": 1.0255154166625318
+    },
+    {
+      "segment_a": 72,
+      "segment_b": 74,
+      "distance_mm": 1.8640705522122925
+    },
+    {
+      "segment_a": 76,
+      "segment_b": 78,
+      "distance_mm": 1.840882931406905
+    },
+    {
+      "segment_a": 82,
+      "segment_b": 84,
+      "distance_mm": 2.1223236944271844
+    },
+    {
+      "segment_a": 86,
+      "segment_b": 88,
+      "distance_mm": 2.7955111933209906
+    },
+    {
+      "segment_a": 89,
+      "segment_b": 91,
+      "distance_mm": 2.424368608796446
+    },
+    {
+      "segment_a": 93,
+      "segment_b": 95,
+      "distance_mm": 1.8067384838551581
+    },
+    {
+      "segment_a": 97,
+      "segment_b": 99,
+      "distance_mm": 2.2772008431469537
+    },
+    {
+      "segment_a": 98,
+      "segment_b": 100,
+      "distance_mm": 1.7375050017906952
+    },
+    {
+      "segment_a": 103,
+      "segment_b": 105,
+      "distance_mm": 1.8849579015572213
+    },
+    {
+      "segment_a": 108,
+      "segment_b": 110,
+      "distance_mm": 0.6705181563503173
+    }
+  ],
+  "turns_over_90_degrees": 9,
+  "sharp_turns": [
+    {
+      "transition": 3,
+      "angle_degrees": 91.4170140865606
+    },
+    {
+      "transition": 34,
+      "angle_degrees": 122.76147046312096
+    },
+    {
+      "transition": 37,
+      "angle_degrees": 94.95483951790061
+    },
+    {
+      "transition": 38,
+      "angle_degrees": 90.28950077835978
+    },
+    {
+      "transition": 42,
+      "angle_degrees": 116.41208830823524
+    },
+    {
+      "transition": 44,
+      "angle_degrees": 100.6460723376115
+    },
+    {
+      "transition": 47,
+      "angle_degrees": 114.35711073258948
+    },
+    {
+      "transition": 90,
+      "angle_degrees": 96.13388976142865
+    },
+    {
+      "transition": 99,
+      "angle_degrees": 128.11916374248608
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "boundary_points": 30,
+  "source_perimeter_mm": 678.0687824387874,
+  "target_perimeter_mm": 717.7018527450617,
+  "perimeter_ratio": 1.0584499262209468,
+  "displacement_mm": {
+    "mean": 16.724726361628456,
+    "median": 16.384951792760386,
+    "max": 33.31672093359891
+  },
+  "segment_stretch_ratio": {
+    "min": 0.8558410200802862,
+    "median": 1.0068903040491404,
+    "max": 1.7963842553712233,
+    "segments_over_1_25": 4,
+    "segments_under_0_75": 0
+  },
+  "direction_change_degrees": {
+    "median": 10.74205025145374,
+    "max": 20.814687561706602
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "boundary_edges": 178,
+  "boundary_vertices": 178,
+  "boundary_vertex_degrees": {
+    "2": 178
+  },
+  "boundary_components": [
+    {
+      "vertices": 178,
+      "closed_loop": true,
+      "branch_vertices": 0,
+      "end_vertices": 0
+    }
+  ]
+}

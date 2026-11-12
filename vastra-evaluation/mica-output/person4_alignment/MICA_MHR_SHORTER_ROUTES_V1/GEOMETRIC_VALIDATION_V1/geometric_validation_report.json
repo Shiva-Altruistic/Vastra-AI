@@ -1,0 +1,509 @@
+{
+  "mesh": {
+    "vertices": 73750,
+    "faces": 147496
+  },
+  "contour": {
+    "point_count": 121,
+    "segment_count": 30,
+    "closed_loop_endpoint_gap_mm": 0.0,
+    "length_from_segment_records_mm": 798.5990222336806,
+    "target_chord_perimeter_mm": 718.3575593509642,
+    "length_over_mica_boundary_ratio": 1.1777551819468606
+  },
+  "target_endpoint_validation": {
+    "max_endpoint_error_mm": 0.0,
+    "mean_endpoint_error_mm": 0.0,
+    "all_within_0_1mm": true,
+    "per_segment": [
+      {
+        "segment": 0,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 1,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 2,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 3,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 4,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 5,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 6,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 7,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 8,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 9,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 10,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 11,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 12,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 13,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 14,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 15,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 16,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 17,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 18,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 19,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 20,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 21,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 22,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 23,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 24,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 25,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 26,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 27,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 28,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      },
+      {
+        "segment": 29,
+        "start_error_mm": 0.0,
+        "end_error_mm": 0.0
+      }
+    ]
+  },
+  "surface_adherence": {
+    "sample_count": 861,
+    "sample_spacing_mm_max": 1.0,
+    "distance_mean_mm": 2.9814164972324097e-06,
+    "distance_median_mm": 3.925231146709438e-14,
+    "distance_p95_mm": 1.739859476679834e-05,
+    "distance_max_mm": 5.5865293545216964e-05,
+    "samples_over_0_1mm": 0,
+    "samples_over_1mm": 0,
+    "note": "Closest points were searched among the 128 nearest triangle centroids per sample; this is a strong local check, not a formal global closest-point proof."
+  },
+  "self_intersection_screen": {
+    "non_adjacent_line_segment_count": 120,
+    "minimum_non_adjacent_clearance_mm": 0.0,
+    "pairs_below_2mm": 20,
+    "pairs_below_0_25mm": 15,
+    "close_pairs": [
+      {
+        "line_segment_a": 32,
+        "line_segment_b": 35,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 33,
+        "line_segment_b": 35,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 42,
+        "line_segment_b": 44,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 42,
+        "line_segment_b": 45,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 43,
+        "line_segment_b": 45,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 76,
+        "line_segment_b": 78,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 76,
+        "line_segment_b": 79,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 77,
+        "line_segment_b": 79,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 93,
+        "line_segment_b": 95,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 93,
+        "line_segment_b": 96,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 94,
+        "line_segment_b": 96,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 98,
+        "line_segment_b": 100,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 98,
+        "line_segment_b": 101,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 99,
+        "line_segment_b": 101,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 32,
+        "line_segment_b": 34,
+        "distance_mm": 4.3368086899420177e-16
+      },
+      {
+        "line_segment_a": 109,
+        "line_segment_b": 111,
+        "distance_mm": 0.6705210896052599
+      },
+      {
+        "line_segment_a": 67,
+        "line_segment_b": 69,
+        "distance_mm": 0.7543047728493162
+      },
+      {
+        "line_segment_a": 16,
+        "line_segment_b": 18,
+        "distance_mm": 0.819060429151748
+      },
+      {
+        "line_segment_a": 104,
+        "line_segment_b": 106,
+        "distance_mm": 1.6314475422254338
+      },
+      {
+        "line_segment_a": 36,
+        "line_segment_b": 38,
+        "distance_mm": 1.9321802023231323
+      }
+    ],
+    "intersection_candidates": [
+      {
+        "line_segment_a": 32,
+        "line_segment_b": 34,
+        "distance_mm": 4.3368086899420177e-16
+      },
+      {
+        "line_segment_a": 32,
+        "line_segment_b": 35,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 33,
+        "line_segment_b": 35,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 42,
+        "line_segment_b": 44,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 42,
+        "line_segment_b": 45,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 43,
+        "line_segment_b": 45,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 76,
+        "line_segment_b": 78,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 76,
+        "line_segment_b": 79,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 77,
+        "line_segment_b": 79,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 93,
+        "line_segment_b": 95,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 93,
+        "line_segment_b": 96,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 94,
+        "line_segment_b": 96,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 98,
+        "line_segment_b": 100,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 98,
+        "line_segment_b": 101,
+        "distance_mm": 0.0
+      },
+      {
+        "line_segment_a": 99,
+        "line_segment_b": 101,
+        "distance_mm": 0.0
+      }
+    ],
+    "note": "Non-adjacent polyline segment proximity screen. A distance below tolerance is an intersection candidate requiring review."
+  },
+  "join_smoothness": {
+    "join_count": 30,
+    "mean_direction_change_degrees": 57.989864477330684,
+    "median_direction_change_degrees": 37.00462714306785,
+    "max_direction_change_degrees": 180.0,
+    "joins_over_30_degrees": 19,
+    "joins_over_45_degrees": 13,
+    "per_join": [
+      {
+        "target": 0,
+        "direction_change_degrees": 49.70775044757022
+      },
+      {
+        "target": 1,
+        "direction_change_degrees": 33.80519256051249
+      },
+      {
+        "target": 2,
+        "direction_change_degrees": 5.589230134471992
+      },
+      {
+        "target": 3,
+        "direction_change_degrees": 43.33562460217729
+      },
+      {
+        "target": 4,
+        "direction_change_degrees": 38.012798109369164
+      },
+      {
+        "target": 5,
+        "direction_change_degrees": 22.215584207686717
+      },
+      {
+        "target": 6,
+        "direction_change_degrees": 16.299448904354136
+      },
+      {
+        "target": 7,
+        "direction_change_degrees": 58.11248004118119
+      },
+      {
+        "target": 8,
+        "direction_change_degrees": 6.970528061115145
+      },
+      {
+        "target": 9,
+        "direction_change_degrees": 180.0
+      },
+      {
+        "target": 10,
+        "direction_change_degrees": 1.4914961960818773
+      },
+      {
+        "target": 11,
+        "direction_change_degrees": 33.55822219047133
+      },
+      {
+        "target": 12,
+        "direction_change_degrees": 180.0
+      },
+      {
+        "target": 13,
+        "direction_change_degrees": 50.58925040846244
+      },
+      {
+        "target": 14,
+        "direction_change_degrees": 53.25515041512739
+      },
+      {
+        "target": 15,
+        "direction_change_degrees": 46.36821319375276
+      },
+      {
+        "target": 16,
+        "direction_change_degrees": 12.695762845069442
+      },
+      {
+        "target": 17,
+        "direction_change_degrees": 26.7488442063584
+      },
+      {
+        "target": 18,
+        "direction_change_degrees": 35.99645617676653
+      },
+      {
+        "target": 19,
+        "direction_change_degrees": 4.564838571300573
+      },
+      {
+        "target": 20,
+        "direction_change_degrees": 27.25561474693897
+      },
+      {
+        "target": 21,
+        "direction_change_degrees": 180.0
+      },
+      {
+        "target": 22,
+        "direction_change_degrees": 7.945423300796797
+      },
+      {
+        "target": 23,
+        "direction_change_degrees": 33.36449228846788
+      },
+      {
+        "target": 24,
+        "direction_change_degrees": 74.3754507532317
+      },
+      {
+        "target": 25,
+        "direction_change_degrees": 180.0
+      },
+      {
+        "target": 26,
+        "direction_change_degrees": 180.0
+      },
+      {
+        "target": 27,
+        "direction_change_degrees": 63.272163705309474
+      },
+      {
+        "target": 28,
+        "direction_change_degrees": 27.144019172519396
+      },
+      {
+        "target": 29,
+        "direction_change_degrees": 67.02189908082742
+      }
+    ]
+  },
+  "local_polyline_turning": {
+    "mean_degrees": 37.99326194652674,
+    "p95_degrees": 128.5776618721628,
+    "max_degrees": 180.0
+  },
+  "limitations": [
+    "Surface-distance check uses a finite triangle-centroid shortlist.",
+    "Polyline intersection screening is not a volumetric mesh collision test.",
+    "Visual placement does not establish anatomical ground truth.",
+    "No mesh deformation, cutting, welding, or skeleton modification was performed."
+  ]
+}

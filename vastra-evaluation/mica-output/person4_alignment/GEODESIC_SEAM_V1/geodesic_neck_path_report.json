@@ -1,0 +1,390 @@
+{
+  "status": "EXPLORATORY_SURFACE_GEODESIC_CANDIDATE",
+  "source": "Person 4 MHR original_vertices and faces",
+  "boundary_source": "fresh_mica_boundary_component_1.npy",
+  "method": "Mesh-edge shortest paths with MICA boundary proximity penalty",
+  "mhr_vertex_count": 18439,
+  "mhr_face_count": 36874,
+  "mhr_unique_edge_count": 55311,
+  "mica_boundary_point_count": 30,
+  "anchor_count": 30,
+  "unique_anchor_count": 26,
+  "anchor_projection_distance_mm": {
+    "mean": 111.3006006890697,
+    "max": 218.88321543693908
+  },
+  "path_vertex_count": 45,
+  "surface_path_length_mm": 775.579018106018,
+  "mica_boundary_perimeter_mm": 4204.848096405775,
+  "path_to_mica_boundary_distance_mm": {
+    "mean": 16.01259386414355,
+    "median": 13.495730768835742,
+    "p95": 34.74930342827469,
+    "max": 37.063415301563005
+  },
+  "distance_penalty": 3.0,
+  "distance_scale_mm": 20.0,
+  "segments": [
+    {
+      "boundary_segment": [
+        0,
+        1
+      ],
+      "start_vertex": 5885,
+      "end_vertex": 5883,
+      "path_vertex_count": 3,
+      "surface_path_length_mm": 31.97932894080389,
+      "weighted_graph_cost": 0.9000916638791072,
+      "target_boundary_segment_length_mm": 18.12964370594942
+    },
+    {
+      "boundary_segment": [
+        1,
+        2
+      ],
+      "start_vertex": 5883,
+      "end_vertex": 5880,
+      "path_vertex_count": 3,
+      "surface_path_length_mm": 42.93203768294677,
+      "weighted_graph_cost": 1.632978812836695,
+      "target_boundary_segment_length_mm": 35.26816635337623
+    },
+    {
+      "boundary_segment": [
+        2,
+        3
+      ],
+      "start_vertex": 5880,
+      "end_vertex": 5880,
+      "path_vertex_count": 0,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.0,
+      "target_boundary_segment_length_mm": 56.967133974890736
+    },
+    {
+      "boundary_segment": [
+        3,
+        4
+      ],
+      "start_vertex": 5880,
+      "end_vertex": 6127,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 27.00139598796462,
+      "weighted_graph_cost": 1.1702250999809154,
+      "target_boundary_segment_length_mm": 74.30425192403129
+    },
+    {
+      "boundary_segment": [
+        4,
+        5
+      ],
+      "start_vertex": 6127,
+      "end_vertex": 6127,
+      "path_vertex_count": 0,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.0,
+      "target_boundary_segment_length_mm": 95.52079008720595
+    },
+    {
+      "boundary_segment": [
+        5,
+        6
+      ],
+      "start_vertex": 6127,
+      "end_vertex": 5980,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 13.005279266942617,
+      "weighted_graph_cost": 0.4253889881309469,
+      "target_boundary_segment_length_mm": 113.29324830605772
+    },
+    {
+      "boundary_segment": [
+        6,
+        7
+      ],
+      "start_vertex": 5980,
+      "end_vertex": 5873,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.1675274679992895,
+      "target_boundary_segment_length_mm": 133.04320212607126
+    },
+    {
+      "boundary_segment": [
+        7,
+        8
+      ],
+      "start_vertex": 5873,
+      "end_vertex": 5766,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.1375676156939399,
+      "target_boundary_segment_length_mm": 151.0989195156698
+    },
+    {
+      "boundary_segment": [
+        8,
+        9
+      ],
+      "start_vertex": 5766,
+      "end_vertex": 5766,
+      "path_vertex_count": 0,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.0,
+      "target_boundary_segment_length_mm": 171.38842956524118
+    },
+    {
+      "boundary_segment": [
+        9,
+        10
+      ],
+      "start_vertex": 5766,
+      "end_vertex": 6936,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.19365170954729405,
+      "target_boundary_segment_length_mm": 178.67136230235553
+    },
+    {
+      "boundary_segment": [
+        10,
+        11
+      ],
+      "start_vertex": 6936,
+      "end_vertex": 6935,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.10853486049981531,
+      "target_boundary_segment_length_mm": 194.79407020731776
+    },
+    {
+      "boundary_segment": [
+        11,
+        12
+      ],
+      "start_vertex": 6935,
+      "end_vertex": 7167,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 30.82214953863947,
+      "weighted_graph_cost": 0.635646590819843,
+      "target_boundary_segment_length_mm": 195.44868411345956
+    },
+    {
+      "boundary_segment": [
+        12,
+        13
+      ],
+      "start_vertex": 7167,
+      "end_vertex": 7166,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.19076757355463672,
+      "target_boundary_segment_length_mm": 208.46989354422212
+    },
+    {
+      "boundary_segment": [
+        13,
+        14
+      ],
+      "start_vertex": 7166,
+      "end_vertex": 7288,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.3956029658112134,
+      "target_boundary_segment_length_mm": 207.837624928321
+    },
+    {
+      "boundary_segment": [
+        14,
+        15
+      ],
+      "start_vertex": 7288,
+      "end_vertex": 7288,
+      "path_vertex_count": 0,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.0,
+      "target_boundary_segment_length_mm": 217.1929989627223
+    },
+    {
+      "boundary_segment": [
+        15,
+        16
+      ],
+      "start_vertex": 7288,
+      "end_vertex": 7285,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 31.507477763263445,
+      "weighted_graph_cost": 1.0866054407349006,
+      "target_boundary_segment_length_mm": 211.96032287517048
+    },
+    {
+      "boundary_segment": [
+        16,
+        17
+      ],
+      "start_vertex": 7285,
+      "end_vertex": 7140,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 20.60170964880596,
+      "weighted_graph_cost": 0.5657713153356727,
+      "target_boundary_segment_length_mm": 216.39133327056817
+    },
+    {
+      "boundary_segment": [
+        17,
+        18
+      ],
+      "start_vertex": 7140,
+      "end_vertex": 7138,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 17.04748853165973,
+      "weighted_graph_cost": 0.537503150727778,
+      "target_boundary_segment_length_mm": 206.94614450384248
+    },
+    {
+      "boundary_segment": [
+        18,
+        19
+      ],
+      "start_vertex": 7138,
+      "end_vertex": 7136,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 15.222896573880488,
+      "weighted_graph_cost": 0.3262459425727656,
+      "target_boundary_segment_length_mm": 204.2652352793626
+    },
+    {
+      "boundary_segment": [
+        19,
+        20
+      ],
+      "start_vertex": 7136,
+      "end_vertex": 7134,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 13.605359989384114,
+      "weighted_graph_cost": 0.2557031334493072,
+      "target_boundary_segment_length_mm": 192.6954950775948
+    },
+    {
+      "boundary_segment": [
+        20,
+        21
+      ],
+      "start_vertex": 7134,
+      "end_vertex": 7132,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 12.172372508032357,
+      "weighted_graph_cost": 0.14121116655387014,
+      "target_boundary_segment_length_mm": 175.99801728669482
+    },
+    {
+      "boundary_segment": [
+        21,
+        22
+      ],
+      "start_vertex": 7132,
+      "end_vertex": 7131,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.05856812709024173,
+      "target_boundary_segment_length_mm": 163.0397858130319
+    },
+    {
+      "boundary_segment": [
+        22,
+        23
+      ],
+      "start_vertex": 7131,
+      "end_vertex": 7129,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 11.078819609431505,
+      "weighted_graph_cost": 0.08212706505501863,
+      "target_boundary_segment_length_mm": 139.95227203378752
+    },
+    {
+      "boundary_segment": [
+        23,
+        24
+      ],
+      "start_vertex": 7129,
+      "end_vertex": 7020,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.036679291529029885,
+      "target_boundary_segment_length_mm": 127.61986233135266
+    },
+    {
+      "boundary_segment": [
+        24,
+        25
+      ],
+      "start_vertex": 7020,
+      "end_vertex": 5790,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 12.822345776987314,
+      "weighted_graph_cost": 0.0748759055854305,
+      "target_boundary_segment_length_mm": 102.96149101061702
+    },
+    {
+      "boundary_segment": [
+        25,
+        26
+      ],
+      "start_vertex": 5790,
+      "end_vertex": 5789,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.02279530740883149,
+      "target_boundary_segment_length_mm": 89.23933090617882
+    },
+    {
+      "boundary_segment": [
+        26,
+        27
+      ],
+      "start_vertex": 5789,
+      "end_vertex": 5890,
+      "path_vertex_count": 3,
+      "surface_path_length_mm": 22.353961331889334,
+      "weighted_graph_cost": 0.08955599385256308,
+      "target_boundary_segment_length_mm": 63.53600944463321
+    },
+    {
+      "boundary_segment": [
+        27,
+        28
+      ],
+      "start_vertex": 5890,
+      "end_vertex": 5889,
+      "path_vertex_count": 1,
+      "surface_path_length_mm": 0.0,
+      "weighted_graph_cost": 0.02734058054613998,
+      "target_boundary_segment_length_mm": 47.478804125256666
+    },
+    {
+      "boundary_segment": [
+        28,
+        29
+      ],
+      "start_vertex": 5889,
+      "end_vertex": 5887,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 13.29262864442669,
+      "weighted_graph_cost": 0.16109278300324809,
+      "target_boundary_segment_length_mm": 21.851195708455894
+    },
+    {
+      "boundary_segment": [
+        29,
+        0
+      ],
+      "start_vertex": 5887,
+      "end_vertex": 5885,
+      "path_vertex_count": 2,
+      "surface_path_length_mm": 14.328101664713957,
+      "weighted_graph_cost": 0.2834436033278068,
+      "target_boundary_segment_length_mm": 189.48437712233653
+    }
+  ],
+  "warning": "A connected path on the MHR surface is not automatically an anatomical neck seam. Inspect the exported GLB before considering any mesh cut."
+}

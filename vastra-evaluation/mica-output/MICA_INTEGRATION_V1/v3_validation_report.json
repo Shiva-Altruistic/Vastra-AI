@@ -1,0 +1,92 @@
+{
+  "file": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/vastra_mica_mhr_candidate_v3.glb",
+  "glb_version": 2,
+  "gltf_mesh_count": 3,
+  "node_count": 3,
+  "skin_count": 0,
+  "animation_count": 0,
+  "geometry": [
+    {
+      "name": "MHR_Body_Remaining",
+      "vertices": 18439,
+      "faces": 30748,
+      "connected_components": 1,
+      "boundary_edges": 178,
+      "nonmanifold_edges": 0,
+      "watertight": false,
+      "winding_consistent": true,
+      "euler_number": 1,
+      "bounds": [
+        [
+          -0.3763328790664673,
+          -0.8634539246559143,
+          -2.5811328887939453
+        ],
+        [
+          0.23298804461956024,
+          0.8458396792411804,
+          -2.0883240699768066
+        ]
+      ]
+    },
+    {
+      "name": "MICA_Head",
+      "vertices": 5023,
+      "faces": 9976,
+      "connected_components": 3,
+      "boundary_edges": 62,
+      "nonmanifold_edges": 0,
+      "watertight": false,
+      "winding_consistent": true,
+      "euler_number": 4,
+      "bounds": [
+        [
+          -0.20470201969146729,
+          0.510668158531189,
+          -2.4081344604492188
+        ],
+        [
+          0.033348046243190765,
+          0.8584209084510803,
+          -2.130871057510376
+        ]
+      ]
+    },
+    {
+      "name": "MHR_MICA_Transition_Collar",
+      "vertices": 356,
+      "faces": 356,
+      "connected_components": 1,
+      "boundary_edges": 356,
+      "nonmanifold_edges": 0,
+      "watertight": false,
+      "winding_consistent": true,
+      "euler_number": 0,
+      "bounds": [
+        [
+          -0.13239410519599915,
+          0.5898204445838928,
+          -2.2042622566223145
+        ],
+        [
+          0.012127450667321682,
+          0.7719301581382751,
+          -2.1416280269622803
+        ]
+      ]
+    }
+  ],
+  "scene_bounds": [
+    [
+      -0.3763328790664673,
+      -0.8634539246559143,
+      -2.5811328887939453
+    ],
+    [
+      0.23298804461956024,
+      0.8584209084510803,
+      -2.0883240699768066
+    ]
+  ],
+  "status": "VALIDATION_REQUIRES_REVIEW"
+}

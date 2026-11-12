@@ -1,0 +1,14 @@
+{
+  "source_boundary_perimeter_mm": 678.0687824387874,
+  "continuous_contour_perimeter_mm": 819.1262536130707,
+  "total_perimeter_difference_mm": 141.05747117428336,
+  "overall_ratio": 1.2080282632492632,
+  "surface_arc_stretch": {
+    "min": 0.9667877197636693,
+    "median": 1.169479224761774,
+    "max": 1.9397271689311661,
+    "segments_over_1_25": 9,
+    "segments_over_1_50": 3,
+    "segments_under_0_75": 0
+  }
+}

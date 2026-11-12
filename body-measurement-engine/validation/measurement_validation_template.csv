@@ -1,0 +1,7 @@
+subject_id,measurement_type,predicted_cm,reference_cm,reference_status,height_cm,height_verified,measurement_protocol,image_view,pose,clothing,reconstruction_notes
+subject_001,chest_circumference,,,,175,false,standing_relaxed,front,neutral,,
+subject_001,waist_circumference,,,,175,false,standing_relaxed,front,neutral,,
+subject_001,hip_circumference,,,,175,false,standing_relaxed,front,neutral,,
+subject_001,upper_arm_midpoint,,,,175,false,standing_relaxed,front,neutral,,
+subject_001,forearm_midpoint,,,,175,false,standing_relaxed,front,neutral,,
+subject_001,calf_maximum,,,,175,false,standing_relaxed,front,neutral,,

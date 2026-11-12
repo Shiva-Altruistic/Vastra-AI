@@ -1,0 +1,47 @@
+{
+  "status": "INTEGRATED_GEOMETRY_CANDIDATE_NOT_PRODUCTION_APPROVED",
+  "units": {
+    "source": "metres",
+    "report": "millimetres"
+  },
+  "components": {
+    "mica_vertices": 5023,
+    "mica_faces": 9976,
+    "body_vertices": 50723,
+    "body_faces": 101325,
+    "bridge_vertices": 4080,
+    "bridge_faces": 7680
+  },
+  "boundaries": {
+    "mica_original_vertices": 30,
+    "body_original_vertices": 119,
+    "sample_count": 240,
+    "mica_perimeter_mm": 678.0687824387874,
+    "body_perimeter_mm": 809.8321220630767,
+    "body_reversed": true,
+    "cyclic_shift": 194,
+    "mean_gap_mm": 24.11435672584682,
+    "median_gap_mm": 21.859493137083263,
+    "p95_gap_mm": 35.32263695062751,
+    "maximum_gap_mm": 38.21298564566771
+  },
+  "bridge": {
+    "ring_count": 17,
+    "triangle_count": 7680,
+    "watertight_standalone": false,
+    "winding_consistent": true
+  },
+  "integration_validation": {
+    "components_welded": false,
+    "single_manifold_surface": false,
+    "self_intersection_tested": false,
+    "127_joint_skinning_transferred": false,
+    "source_meshes_modified": false,
+    "skeleton_modified": false
+  },
+  "outputs": {
+    "glb": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/CUT_SIMULATION_V1/INTEGRATED_AVATAR_V1/vastra_integrated_avatar_candidate_v1.glb",
+    "obj": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/CUT_SIMULATION_V1/INTEGRATED_AVATAR_V1/vastra_integrated_components_v1.obj",
+    "bridge": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/CUT_SIMULATION_V1/INTEGRATED_AVATAR_V1/neck_transition_candidate_v1.obj"
+  }
+}

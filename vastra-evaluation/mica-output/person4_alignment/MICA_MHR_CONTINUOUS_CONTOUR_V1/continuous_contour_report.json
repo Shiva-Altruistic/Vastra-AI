@@ -1,0 +1,38 @@
+{
+  "version": "MICA_MHR_CONTINUOUS_CONTOUR_V1",
+  "method": "ordered extraction of optimized intervals from original V4 closed route",
+  "source_route_points": 120,
+  "contour_points": 149,
+  "optimized_waypoints": 30,
+  "source_route_length_mm": 819.126253613071,
+  "continuous_contour_length_mm": 819.1262536130707,
+  "waypoint_reconstruction_error_mm": {
+    "mean": 7.09170047637417e-14,
+    "max": 2.2377428554338559e-13
+  },
+  "straight_waypoint_perimeter_mm": 718.3575593509642,
+  "surface_validation": {
+    "sample_count": 638,
+    "sample_spacing_max_mm": 2.0,
+    "mean_distance_mm": 5.678746922043129e-06,
+    "median_distance_mm": 2.7755575615628914e-14,
+    "p95_distance_mm": 2.7999815641521436e-05,
+    "max_distance_mm": 7.93879408378127e-05,
+    "samples_over_0_1mm": 0,
+    "samples_over_1mm": 0,
+    "samples_over_2mm": 0
+  },
+  "route_membership_nearest_vertex_distance_mm": {
+    "mean": 0.1681238278876635,
+    "max": 3.3252561213092626
+  },
+  "continuous_surface_connectivity": "Inherited from original V4 ordered route; no new shortest paths introduced.",
+  "anatomical_seam_confirmed": false,
+  "mesh_joined": false,
+  "self_intersection_proof": false,
+  "outputs": {
+    "obj_polyline": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_CONTINUOUS_CONTOUR_V1/mica_mhr_continuous_contour_v1.obj",
+    "npz": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_CONTINUOUS_CONTOUR_V1/continuous_contour_v1.npz",
+    "waypoint_csv": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_CONTINUOUS_CONTOUR_V1/waypoint_report.csv"
+  }
+}

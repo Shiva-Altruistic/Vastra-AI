@@ -1,0 +1,9 @@
+measurement,side,physical_location,ai_location,physical_median_cm,ai_measurement_cm,absolute_error_cm,percentage_error,ai_selection_method,comparison_status
+upper_arm,right,Upper-arm midpoint,Shoulder-to-elbow axis midpoint,31.6,32.095,0.495,1.567,midpoint_girth,MATCHED
+upper_arm,left,Upper-arm midpoint,Shoulder-to-elbow axis midpoint,31.1,32.352,1.252,4.025,midpoint_girth,MATCHED
+forearm,right,Forearm midpoint,Elbow-to-wrist axis midpoint,27.4,22.811,4.589,16.749,midpoint_girth,MATCHED
+forearm,left,Forearm midpoint,Elbow-to-wrist axis midpoint,26.9,22.716,4.184,15.555,midpoint_girth,MATCHED
+calf,right,Maximum calf circumference,Maximum AI girth within fractions 0.20-0.80,37.6,37.995,0.395,1.051,maximum_observed_girth,MATCHED
+calf,left,Maximum calf circumference,Maximum AI girth within fractions 0.20-0.80,37.2,38.085,0.885,2.38,maximum_observed_girth,MATCHED
+upper_thigh,positive_x,Not established,Provisional upper-thigh cross-section,,64.439,,,upper_thigh_cross_section,PROVISIONAL_NOT_SCORED
+upper_thigh,negative_x,Not established,Provisional upper-thigh cross-section,,64.788,,,upper_thigh_cross_section,PROVISIONAL_NOT_SCORED

@@ -1,0 +1,20 @@
+check,status,details
+Registry coverage,PASS,Missing=[]; unexpected=[]
+Definition: hip_region_perimeter,PASS,Expected HIP-GEO-01/NOT_COMPARABLE_YET; found HIP-GEO-01/NOT_COMPARABLE_YET
+Definition: waist_region_perimeter,PASS,Expected WAIST-GEO-01/NOT_COMPARABLE_YET; found WAIST-GEO-01/NOT_COMPARABLE_YET
+Definition: upper_thigh_right,PASS,Expected THIGH-GEO-01/PROVISIONAL; found THIGH-GEO-01/PROVISIONAL
+Definition: upper_thigh_left,PASS,Expected THIGH-GEO-01/PROVISIONAL; found THIGH-GEO-01/PROVISIONAL
+Definition: upper_arm_midpoint_right,PASS,Expected ARM-GEO-01/PROVISIONAL; found ARM-GEO-01/PROVISIONAL
+Definition: upper_arm_midpoint_left,PASS,Expected ARM-GEO-01/PROVISIONAL; found ARM-GEO-01/PROVISIONAL
+Definition: forearm_midpoint_right,PASS,Expected FOREARM-GEO-01/PROVISIONAL; found FOREARM-GEO-01/PROVISIONAL
+Definition: forearm_midpoint_left,PASS,Expected FOREARM-GEO-01/PROVISIONAL; found FOREARM-GEO-01/PROVISIONAL
+Definition: calf_maximum_right,PASS,Expected CALF-GEO-01/PROVISIONAL; found CALF-GEO-01/PROVISIONAL
+Definition: calf_maximum_left,PASS,Expected CALF-GEO-01/PROVISIONAL; found CALF-GEO-01/PROVISIONAL
+Definition: chest_circumference,PASS,Expected LEGACY-CHEST/LEGACY_UNMAPPED; found LEGACY-CHEST/LEGACY_UNMAPPED
+Definition: waist_circumference,PASS,Expected LEGACY-WAIST/LEGACY_UNMAPPED; found LEGACY-WAIST/LEGACY_UNMAPPED
+Definition: hip_circumference,PASS,Expected LEGACY-HIP/LEGACY_UNMAPPED; found LEGACY-HIP/LEGACY_UNMAPPED
+Definition: upper_arm_midpoint,PASS,Expected LEGACY-ARM/LEGACY_UNMAPPED; found LEGACY-ARM/LEGACY_UNMAPPED
+Definition: forearm_midpoint,PASS,Expected LEGACY-FOREARM/LEGACY_UNMAPPED; found LEGACY-FOREARM/LEGACY_UNMAPPED
+Definition: calf_maximum,PASS,Expected LEGACY-CALF/LEGACY_UNMAPPED; found LEGACY-CALF/LEGACY_UNMAPPED
+Validation approval enforcement,PASS,Unapproved verified or unmapped records: []
+Physical guide coverage,PASS,Missing terms: []

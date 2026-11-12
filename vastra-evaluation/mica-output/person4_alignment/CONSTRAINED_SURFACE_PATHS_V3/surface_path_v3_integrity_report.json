@@ -1,0 +1,231 @@
+{
+  "status": "V3_GEOMETRIC_INTEGRITY_AUDIT",
+  "units": "millimetres in reported lengths; source coordinates are metres",
+  "route": {
+    "closed": true,
+    "point_count": 120,
+    "segment_count": 119,
+    "total_length_mm": 809.0871835536467,
+    "mica_perimeter_mm": 678.0687823725442,
+    "path_to_mica_perimeter_ratio": 1.193222877364554,
+    "minimum_segment_length_mm": 0.6705446247009711,
+    "maximum_segment_length_mm": 18.337023591874132
+  },
+  "repeated_coordinates": {
+    "count": 3,
+    "details": [
+      {
+        "route_point_indices": [
+          43,
+          45
+        ],
+        "repeat_count": 2,
+        "coordinate_m": [
+          -0.09739307,
+          -1.49346286,
+          -0.01796642
+        ]
+      },
+      {
+        "route_point_indices": [
+          77,
+          79
+        ],
+        "repeat_count": 2,
+        "coordinate_m": [
+          -0.0768998,
+          -1.41334033,
+          -0.15155602
+        ]
+      },
+      {
+        "route_point_indices": [
+          33,
+          35
+        ],
+        "repeat_count": 2,
+        "coordinate_m": [
+          -0.03541335,
+          -1.48948216,
+          -0.00151546
+        ]
+      }
+    ]
+  },
+  "self_intersections": {
+    "count": 9,
+    "details": [
+      {
+        "segments": [
+          32,
+          34
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "segments": [
+          32,
+          35
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "segments": [
+          33,
+          35
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "segments": [
+          42,
+          44
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "segments": [
+          42,
+          45
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "segments": [
+          43,
+          45
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "segments": [
+          76,
+          78
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "segments": [
+          76,
+          79
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "segments": [
+          77,
+          79
+        ],
+        "distance_mm": 0.0
+      }
+    ]
+  },
+  "near_contacts_below_3mm": {
+    "count": 13,
+    "details": [
+      {
+        "segments": [
+          3,
+          5
+        ],
+        "distance_mm": 2.915428
+      },
+      {
+        "segments": [
+          36,
+          38
+        ],
+        "distance_mm": 2.595553
+      },
+      {
+        "segments": [
+          55,
+          57
+        ],
+        "distance_mm": 2.289797
+      },
+      {
+        "segments": [
+          67,
+          69
+        ],
+        "distance_mm": 1.025567
+      },
+      {
+        "segments": [
+          72,
+          74
+        ],
+        "distance_mm": 1.864058
+      },
+      {
+        "segments": [
+          82,
+          84
+        ],
+        "distance_mm": 2.122322
+      },
+      {
+        "segments": [
+          86,
+          88
+        ],
+        "distance_mm": 2.795519
+      },
+      {
+        "segments": [
+          89,
+          91
+        ],
+        "distance_mm": 2.424403
+      },
+      {
+        "segments": [
+          93,
+          95
+        ],
+        "distance_mm": 1.806693
+      },
+      {
+        "segments": [
+          97,
+          99
+        ],
+        "distance_mm": 2.277218
+      },
+      {
+        "segments": [
+          98,
+          100
+        ],
+        "distance_mm": 1.737544
+      },
+      {
+        "segments": [
+          103,
+          105
+        ],
+        "distance_mm": 1.885005
+      },
+      {
+        "segments": [
+          108,
+          110
+        ],
+        "distance_mm": 0.670545
+      }
+    ]
+  },
+  "curvature": {
+    "maximum_turn_degrees": 180.0,
+    "mean_turn_degrees": 39.385148599716885,
+    "turns_over_90_degrees": 12,
+    "turns_over_135_degrees": 3
+  },
+  "decision": "REQUIRES_ROUTE_REVIEW",
+  "limitations": [
+    "Geometric integrity does not establish anatomical suitability.",
+    "A valid route does not establish a watertight MICA-to-MHR seam.",
+    "No geometry was modified."
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "status": "CONSTRAINED_MHR_SURFACE_PATHS_BUILT",
+  "method": "Weighted shortest paths over original MHR triangle edges, with each projected anchor connected to the three vertices of its corresponding MHR triangle.",
+  "source": {
+    "body": "vastra-evaluation/vastra.npz original_vertices and faces",
+    "correspondence": "vastra-evaluation/mica-output/person4_alignment/MHR_CORRESPONDENCE_V1/mhr_surface_correspondence.npz",
+    "boundary_points": 30
+  },
+  "graph": {
+    "mhr_vertices": 18439,
+    "mhr_faces": 36874,
+    "unique_mhr_edges": 55311,
+    "anchor_nodes": 30,
+    "total_graph_nodes": 18469,
+    "total_graph_edges_directed": 110802
+  },
+  "route": {
+    "segment_count": 30,
+    "joined_point_count": 79,
+    "closed_route": true,
+    "total_surface_path_length_mm": 877.3992044876368,
+    "mica_boundary_perimeter_mm": 678.0687823725443,
+    "surface_path_to_mica_perimeter_ratio": 1.2939678500131517,
+    "mean_segment_path_length_mm": 29.246640149587893,
+    "max_segment_path_length_mm": 45.75550961404512,
+    "mean_path_to_mica_segment_ratio": 1.2983602234001235,
+    "max_path_to_mica_segment_ratio": 2.1123732327940576,
+    "mean_path_to_chord_ratio": 1.2220952487560601,
+    "max_path_to_chord_ratio": 1.6539037316390792
+  },
+  "mesh_path_reuse": {
+    "unique_mhr_vertices_used": 44,
+    "vertices_revisited": 4
+  },
+  "segments": [
+    {
+      "segment": [
+        0,
+        1
+      ],
+      "path_length_mm": 31.77662405955358,
+      "direct_anchor_chord_mm": 29.546475428483504,
+      "mica_boundary_segment_mm": 29.05168917116587,
+      "path_to_mica_length_ratio": 1.093796091247329,
+      "surface_path_to_chord_ratio": 1.0754793456318705,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        1,
+        2
+      ],
+      "path_length_mm": 43.865603065962695,
+      "direct_anchor_chord_mm": 40.71814806618793,
+      "mica_boundary_segment_mm": 28.08152346238559,
+      "path_to_mica_length_ratio": 1.5620806016710396,
+      "surface_path_to_chord_ratio": 1.0772985793621688,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        2,
+        3
+      ],
+      "path_length_mm": 45.75550961404512,
+      "direct_anchor_chord_mm": 34.04201123831477,
+      "mica_boundary_segment_mm": 26.95157075611034,
+      "path_to_mica_length_ratio": 1.6976936160083225,
+      "surface_path_to_chord_ratio": 1.3440894926486202,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        3,
+        4
+      ],
+      "path_length_mm": 40.593040560439334,
+      "direct_anchor_chord_mm": 39.46555450191721,
+      "mica_boundary_segment_mm": 21.969440065240065,
+      "path_to_mica_length_ratio": 1.847704831797941,
+      "surface_path_to_chord_ratio": 1.0285688639815602,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        4,
+        5
+      ],
+      "path_length_mm": 33.398622860420886,
+      "direct_anchor_chord_mm": 22.305189886047156,
+      "mica_boundary_segment_mm": 18.915654583275632,
+      "path_to_mica_length_ratio": 1.765660432917317,
+      "surface_path_to_chord_ratio": 1.497347614212114,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        5,
+        6
+      ],
+      "path_length_mm": 37.08499534488704,
+      "direct_anchor_chord_mm": 22.42270492257397,
+      "mica_boundary_segment_mm": 17.556080890039652,
+      "path_to_mica_length_ratio": 2.1123732327940576,
+      "surface_path_to_chord_ratio": 1.6539037316390792,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        6,
+        7
+      ],
+      "path_length_mm": 21.013074443067172,
+      "direct_anchor_chord_mm": 18.79697549273218,
+      "mica_boundary_segment_mm": 17.815996716463324,
+      "path_to_mica_length_ratio": 1.1794498381137166,
+      "surface_path_to_chord_ratio": 1.117896570711168,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        7,
+        8
+      ],
+      "path_length_mm": 23.93187217086102,
+      "direct_anchor_chord_mm": 23.225977691536194,
+      "mica_boundary_segment_mm": 22.120814727196738,
+      "path_to_mica_length_ratio": 1.0818711908218124,
+      "surface_path_to_chord_ratio": 1.0303924548925258,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        8,
+        9
+      ],
+      "path_length_mm": 19.38861096612999,
+      "direct_anchor_chord_mm": 18.130364962169775,
+      "mica_boundary_segment_mm": 21.184267092372867,
+      "path_to_mica_length_ratio": 0.9152363346622748,
+      "surface_path_to_chord_ratio": 1.069399926950485,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        9,
+        10
+      ],
+      "path_length_mm": 25.52593871545131,
+      "direct_anchor_chord_mm": 21.44948983192966,
+      "mica_boundary_segment_mm": 21.478446521020878,
+      "path_to_mica_length_ratio": 1.1884443640031959,
+      "surface_path_to_chord_ratio": 1.190048757124911,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        10,
+        11
+      ],
+      "path_length_mm": 35.86383539699288,
+      "direct_anchor_chord_mm": 23.84725375610349,
+      "mica_boundary_segment_mm": 21.801072354236194,
+      "path_to_mica_length_ratio": 1.6450491431915335,
+      "surface_path_to_chord_ratio": 1.503897923165004,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        11,
+        12
+      ],
+      "path_length_mm": 21.274714767384886,
+      "direct_anchor_chord_mm": 18.403923537132172,
+      "mica_boundary_segment_mm": 18.12964370594942,
+      "path_to_mica_length_ratio": 1.1734767165006876,
+      "surface_path_to_chord_ratio": 1.155988000301161,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        12,
+        13
+      ],
+      "path_length_mm": 25.602686699347153,
+      "direct_anchor_chord_mm": 18.372087290776914,
+      "mica_boundary_segment_mm": 17.448794632519753,
+      "path_to_mica_length_ratio": 1.467304030940383,
+      "surface_path_to_chord_ratio": 1.393564394406079,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        13,
+        14
+      ],
+      "path_length_mm": 30.583857931656816,
+      "direct_anchor_chord_mm": 19.94605997730598,
+      "mica_boundary_segment_mm": 18.887205018172775,
+      "path_to_mica_length_ratio": 1.6192897732740141,
+      "surface_path_to_chord_ratio": 1.5333282847065637,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        14,
+        15
+      ],
+      "path_length_mm": 32.05768222649856,
+      "direct_anchor_chord_mm": 22.83701006521501,
+      "mica_boundary_segment_mm": 21.84609437567039,
+      "path_to_mica_length_ratio": 1.4674331107074514,
+      "surface_path_to_chord_ratio": 1.4037600427968606,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        15,
+        16
+      ],
+      "path_length_mm": 37.60476311117762,
+      "direct_anchor_chord_mm": 26.089249907914844,
+      "mica_boundary_segment_mm": 26.668407335454173,
+      "path_to_mica_length_ratio": 1.4100865731559515,
+      "surface_path_to_chord_ratio": 1.4413892022157848,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        16,
+        17
+      ],
+      "path_length_mm": 41.60880918108406,
+      "direct_anchor_chord_mm": 26.722049003698608,
+      "mica_boundary_segment_mm": 27.904984952640017,
+      "path_to_mica_length_ratio": 1.491088751766109,
+      "surface_path_to_chord_ratio": 1.5570965076564665,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        17,
+        18
+      ],
+      "path_length_mm": 37.12641704221896,
+      "direct_anchor_chord_mm": 27.895963356646863,
+      "mica_boundary_segment_mm": 28.91370351068563,
+      "path_to_mica_length_ratio": 1.2840422545143053,
+      "surface_path_to_chord_ratio": 1.3308885076869992,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        18,
+        19
+      ],
+      "path_length_mm": 37.295468554017695,
+      "direct_anchor_chord_mm": 28.456949664241634,
+      "mica_boundary_segment_mm": 28.999188240937755,
+      "path_to_mica_length_ratio": 1.2860866395345576,
+      "surface_path_to_chord_ratio": 1.3105926318196484,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        19,
+        20
+      ],
+      "path_length_mm": 30.92289926521237,
+      "direct_anchor_chord_mm": 26.79137626920068,
+      "mica_boundary_segment_mm": 27.293052911122683,
+      "path_to_mica_length_ratio": 1.132995248494551,
+      "surface_path_to_chord_ratio": 1.1542109279679404,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        20,
+        21
+      ],
+      "path_length_mm": 26.210213683313913,
+      "direct_anchor_chord_mm": 23.141905628093948,
+      "mica_boundary_segment_mm": 25.45939140998822,
+      "path_to_mica_length_ratio": 1.0294909749111727,
+      "surface_path_to_chord_ratio": 1.132586663541445,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        21,
+        22
+      ],
+      "path_length_mm": 24.605024422524135,
+      "direct_anchor_chord_mm": 20.744868491463357,
+      "mica_boundary_segment_mm": 21.549354361288092,
+      "path_to_mica_length_ratio": 1.1417986826893216,
+      "surface_path_to_chord_ratio": 1.186077628433714,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        22,
+        23
+      ],
+      "path_length_mm": 16.35302987765098,
+      "direct_anchor_chord_mm": 15.812908312159816,
+      "mica_boundary_segment_mm": 17.245560116847145,
+      "path_to_mica_length_ratio": 0.9482457958367931,
+      "surface_path_to_chord_ratio": 1.0341570035586571,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        23,
+        24
+      ],
+      "path_length_mm": 15.032310983235455,
+      "direct_anchor_chord_mm": 14.800690075533046,
+      "mica_boundary_segment_mm": 14.84274553497394,
+      "path_to_mica_length_ratio": 1.0127715891790263,
+      "surface_path_to_chord_ratio": 1.0156493316541573,
+      "path_vertex_count": 3,
+      "mhr_mesh_vertex_count": 1
+    },
+    {
+      "segment": [
+        24,
+        25
+      ],
+      "path_length_mm": 18.37495998494709,
+      "direct_anchor_chord_mm": 17.005031885757667,
+      "mica_boundary_segment_mm": 15.203545660737007,
+      "path_to_mica_length_ratio": 1.20859702039112,
+      "surface_path_to_chord_ratio": 1.0805601605685191,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        25,
+        26
+      ],
+      "path_length_mm": 20.184440817418054,
+      "direct_anchor_chord_mm": 17.701753275664135,
+      "mica_boundary_segment_mm": 17.093393835416357,
+      "path_to_mica_length_ratio": 1.1808328417260976,
+      "surface_path_to_chord_ratio": 1.1402509402934142,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        26,
+        27
+      ],
+      "path_length_mm": 20.27595156617905,
+      "direct_anchor_chord_mm": 20.0001811705791,
+      "mica_boundary_segment_mm": 21.851195708455894,
+      "path_to_mica_length_ratio": 0.9279103915733424,
+      "surface_path_to_chord_ratio": 1.0137883948774231,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        27,
+        28
+      ],
+      "path_length_mm": 25.761491902516838,
+      "direct_anchor_chord_mm": 24.705700180046534,
+      "mica_boundary_segment_mm": 25.74083020414989,
+      "path_to_mica_length_ratio": 1.0008026818949924,
+      "surface_path_to_chord_ratio": 1.042734741973555,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        28,
+        29
+      ],
+      "path_length_mm": 27.55246521121543,
+      "direct_anchor_chord_mm": 25.546168083762687,
+      "mica_boundary_segment_mm": 27.059644089140797,
+      "path_to_mica_length_ratio": 1.0182124022197472,
+      "surface_path_to_chord_ratio": 1.0785361280358896,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    },
+    {
+      "segment": [
+        29,
+        0
+      ],
+      "path_length_mm": 30.774290062226658,
+      "direct_anchor_chord_mm": 28.777836036560902,
+      "mica_boundary_segment_mm": 29.005490428887228,
+      "path_to_mica_length_ratio": 1.0609815454655387,
+      "surface_path_to_chord_ratio": 1.0693747098680162,
+      "path_vertex_count": 4,
+      "mhr_mesh_vertex_count": 2
+    }
+  ],
+  "limitations": [
+    "The shortest path is constrained to the MHR triangulated surface.",
+    "A graph shortest path is not a continuous geodesic solver.",
+    "The route is not yet validated as an anatomical neck seam.",
+    "No MHR or MICA geometry has been modified.",
+    "Self-intersection and anatomical-region validation remain pending."
+  ]
+}

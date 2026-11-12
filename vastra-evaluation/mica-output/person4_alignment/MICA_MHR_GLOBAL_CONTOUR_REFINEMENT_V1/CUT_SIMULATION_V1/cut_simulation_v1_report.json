@@ -1,0 +1,69 @@
+{
+  "stage": "Non-destructive Candidate 81 Cut Simulation V1",
+  "source_candidate": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/ABLATION/candidate_81.npy",
+  "source_mesh": "vastra-evaluation/mica-output/person4_alignment/CONSTRAINED_SURFACE_PATHS_V4/surface_paths_v4.npz",
+  "original_mesh_topology": {
+    "vertices": 73750,
+    "faces": 147496,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "boundary_loop_count": 0,
+    "boundary_vertices_with_degree_not_2": {}
+  },
+  "target_face_count": 30,
+  "inserted_target_vertex_count": 30,
+  "contour_edge_count": 119,
+  "split_mesh_topology": {
+    "vertices": 73780,
+    "faces": 147556,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "boundary_loop_count": 0,
+    "boundary_vertices_with_degree_not_2": {}
+  },
+  "face_component_count_after_contour_separation": 2,
+  "component_face_counts": [
+    46231,
+    101325
+  ],
+  "regions": [
+    {
+      "component_id": 0,
+      "face_count": 46231,
+      "face_fraction": 0.3133115562904931,
+      "topology": {
+        "vertices": 23176,
+        "faces": 46231,
+        "boundary_edges": 119,
+        "nonmanifold_edges": 0,
+        "boundary_loop_count": 1,
+        "boundary_vertices_with_degree_not_2": {}
+      }
+    },
+    {
+      "component_id": 1,
+      "face_count": 101325,
+      "face_fraction": 0.6866884437095069,
+      "topology": {
+        "vertices": 50723,
+        "faces": 101325,
+        "boundary_edges": 119,
+        "nonmanifold_edges": 0,
+        "boundary_loop_count": 1,
+        "boundary_vertices_with_degree_not_2": {}
+      }
+    }
+  ],
+  "expected_boundary_edges_per_region": 119,
+  "region_topology_pass": true,
+  "anatomical_seam_validated": false,
+  "mesh_welded": false,
+  "original_mesh_modified": false,
+  "limitations": [
+    "This is a topological cut simulation, not an anatomical validation.",
+    "The contour is still a provisional geometric candidate.",
+    "No MICA mesh has been joined or welded.",
+    "No original mesh geometry was overwritten.",
+    "The two regions require visual inspection before any deformation or joining."
+  ]
+}

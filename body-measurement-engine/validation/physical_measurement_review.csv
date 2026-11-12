@@ -1,0 +1,9 @@
+subject_id,measurement_type,predicted_cm,repeat_1_cm,repeat_2_cm,repeat_3_cm,median_reference_cm,reading_range_cm,height_cm,height_verified,protocol_id,protocol_status,measurement_location_notes,measurement_session,pose,clothing,image_view,reconstruction_notes,collector_notes,review_status,review_notes
+subject_001,upper_thigh_right,64.4395,,,,,,175.0,false,THIGH-GEO-01,PROVISIONAL,,,standing_relaxed,fitted_clothing,front,,,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric
+subject_001,upper_thigh_left,64.7879,,,,,,175.0,false,THIGH-GEO-01,PROVISIONAL,,,standing_relaxed,fitted_clothing,front,,,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric
+subject_001,upper_arm_midpoint_right,32.0952,,,,,,175.0,false,ARM-GEO-01,PROVISIONAL,,,standing_relaxed,fitted_clothing,front,,,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric
+subject_001,upper_arm_midpoint_left,32.3517,,,,,,175.0,false,ARM-GEO-01,PROVISIONAL,,,standing_relaxed,fitted_clothing,front,,,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric
+subject_001,forearm_midpoint_right,22.8109,,,,,,175.0,false,FOREARM-GEO-01,PROVISIONAL,,,standing_relaxed,fitted_clothing,front,,,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric
+subject_001,forearm_midpoint_left,22.7157,,,,,,175.0,false,FOREARM-GEO-01,PROVISIONAL,,,standing_relaxed,fitted_clothing,front,,,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric
+subject_001,calf_maximum_right,37.9952,,,,,,175.0,false,CALF-GEO-01,PROVISIONAL,,,standing_relaxed,fitted_clothing,front,,,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric
+subject_001,calf_maximum_left,38.0854,,,,,,175.0,false,CALF-GEO-01,PROVISIONAL,,,standing_relaxed,fitted_clothing,front,,,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric

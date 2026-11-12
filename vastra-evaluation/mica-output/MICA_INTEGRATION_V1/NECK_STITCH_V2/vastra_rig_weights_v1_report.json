@@ -1,0 +1,31 @@
+{
+  "status": "V1_WEIGHT_TRANSFER_VALIDATED",
+  "body_vertices": 18439,
+  "mica_vertices": 5129,
+  "combined_vertices": 23568,
+  "body_coordinate_error": 0.0,
+  "mica_coordinate_error": 1.2249867986534246e-07,
+  "interpolation_neighbors": 8,
+  "allowed_joints": [
+    "c_spine2",
+    "c_spine3",
+    "c_neck",
+    "c_neck_twist1_proc",
+    "c_neck_twist0_proc",
+    "c_head",
+    "c_jaw",
+    "l_clavicle",
+    "r_clavicle"
+  ],
+  "fallback_head_vertices": 0,
+  "mica_nearest_distance_mm": {
+    "mean": 6.184177585087445,
+    "p95": 20.48038295329628,
+    "max": 34.26930736542245
+  },
+  "body_weights_preserved": true,
+  "joint_count": 127,
+  "influences_per_vertex": 8,
+  "max_weight_sum_error": 1.1920928955078125e-07,
+  "rigged_glb_exported": false
+}

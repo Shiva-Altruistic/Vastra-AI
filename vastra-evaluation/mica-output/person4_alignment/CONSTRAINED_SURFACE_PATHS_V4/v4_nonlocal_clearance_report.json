@@ -1,0 +1,205 @@
+{
+  "validation": "V4_NONLOCAL_SEGMENT_CLEARANCE",
+  "route_point_count": 119,
+  "local_neighbor_exclusion": {
+    "cyclic_index_separation_lte": 3,
+    "excluded_pair_count": 357
+  },
+  "nonlocal_pair_count": 6664,
+  "clearance_counts": {
+    "below_1mm": 0,
+    "below_2mm": 0,
+    "below_3mm": 0,
+    "below_5mm": 0
+  },
+  "minimum_nonlocal_clearance_mm": 6.704530826462898,
+  "minimum_pair": {
+    "segment_a": 97,
+    "segment_b": 101,
+    "cyclic_index_separation": 4,
+    "distance_mm": 6.704530826462898
+  },
+  "closest_30_pairs": [
+    {
+      "segment_a": 97,
+      "segment_b": 101,
+      "cyclic_index_separation": 4,
+      "distance_mm": 6.704530826462898
+    },
+    {
+      "segment_a": 96,
+      "segment_b": 100,
+      "cyclic_index_separation": 4,
+      "distance_mm": 7.095964599737991
+    },
+    {
+      "segment_a": 98,
+      "segment_b": 102,
+      "cyclic_index_separation": 4,
+      "distance_mm": 10.035172454316436
+    },
+    {
+      "segment_a": 79,
+      "segment_b": 83,
+      "cyclic_index_separation": 4,
+      "distance_mm": 10.16097570976885
+    },
+    {
+      "segment_a": 84,
+      "segment_b": 88,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.077903836223998
+    },
+    {
+      "segment_a": 85,
+      "segment_b": 89,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.078819609431505
+    },
+    {
+      "segment_a": 101,
+      "segment_b": 105,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.155031372848503
+    },
+    {
+      "segment_a": 89,
+      "segment_b": 93,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.221290654414418
+    },
+    {
+      "segment_a": 88,
+      "segment_b": 92,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.239928557801722
+    },
+    {
+      "segment_a": 102,
+      "segment_b": 106,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.25130579701923
+    },
+    {
+      "segment_a": 77,
+      "segment_b": 81,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.261717186114632
+    },
+    {
+      "segment_a": 93,
+      "segment_b": 97,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.508558430010954
+    },
+    {
+      "segment_a": 80,
+      "segment_b": 84,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.535900362105993
+    },
+    {
+      "segment_a": 79,
+      "segment_b": 84,
+      "cyclic_index_separation": 5,
+      "distance_mm": 11.585076122885752
+    },
+    {
+      "segment_a": 92,
+      "segment_b": 96,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.674372480929655
+    },
+    {
+      "segment_a": 81,
+      "segment_b": 85,
+      "cyclic_index_separation": 4,
+      "distance_mm": 11.925574563348977
+    },
+    {
+      "segment_a": 97,
+      "segment_b": 102,
+      "cyclic_index_separation": 5,
+      "distance_mm": 11.978577564021343
+    },
+    {
+      "segment_a": 91,
+      "segment_b": 95,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.112848722025324
+    },
+    {
+      "segment_a": 95,
+      "segment_b": 99,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.11454171393133
+    },
+    {
+      "segment_a": 95,
+      "segment_b": 100,
+      "cyclic_index_separation": 5,
+      "distance_mm": 12.11454171393133
+    },
+    {
+      "segment_a": 96,
+      "segment_b": 101,
+      "cyclic_index_separation": 5,
+      "distance_mm": 12.289511227160794
+    },
+    {
+      "segment_a": 87,
+      "segment_b": 91,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.290097012227323
+    },
+    {
+      "segment_a": 76,
+      "segment_b": 80,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.300458844018925
+    },
+    {
+      "segment_a": 76,
+      "segment_b": 81,
+      "cyclic_index_separation": 5,
+      "distance_mm": 12.456040818861931
+    },
+    {
+      "segment_a": 106,
+      "segment_b": 110,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.747434824142436
+    },
+    {
+      "segment_a": 82,
+      "segment_b": 86,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.845552809041257
+    },
+    {
+      "segment_a": 103,
+      "segment_b": 107,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.885967881853663
+    },
+    {
+      "segment_a": 107,
+      "segment_b": 111,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.950993853260044
+    },
+    {
+      "segment_a": 75,
+      "segment_b": 79,
+      "cyclic_index_separation": 4,
+      "distance_mm": 12.995615319885653
+    },
+    {
+      "segment_a": 78,
+      "segment_b": 82,
+      "cyclic_index_separation": 4,
+      "distance_mm": 13.152344527112952
+    }
+  ],
+  "interpretation": "This is a geometric segment-clearance screen, not proof of anatomical seam suitability or a full mesh-intersection test."
+}

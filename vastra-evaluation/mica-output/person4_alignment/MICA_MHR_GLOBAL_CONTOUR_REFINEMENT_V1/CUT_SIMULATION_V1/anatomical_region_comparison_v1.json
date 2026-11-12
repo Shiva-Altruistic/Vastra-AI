@@ -1,0 +1,71 @@
+{
+  "stage": "Cut Simulation V1 anatomical region comparison",
+  "mica_file": "vastra-evaluation/mica-output/person4_alignment/mica_head_person4_fresh_aligned.obj",
+  "mica_vertex_count": 5023,
+  "regions": [
+    {
+      "region": 0,
+      "vertices": 23176,
+      "faces": 46231,
+      "bounds_min": [
+        -0.1480591893196106,
+        -1.7403241395950317,
+        -0.2909974157810211
+      ],
+      "bounds_max": [
+        0.10249421745538712,
+        -1.3996624946594238,
+        0.007818936370313168
+      ],
+      "centroid": [
+        -0.00404710198836652,
+        -1.5874361949138571,
+        -0.22529343971894028
+      ],
+      "mica_to_region_distance_mm": {
+        "mean": 5.883042019017319,
+        "median": 3.5470984019421308,
+        "p95": 20.498927982440925,
+        "max": 33.783973571201486,
+        "within_5mm_fraction": 0.620943659167828,
+        "within_10mm_fraction": 0.8246068086800716
+      },
+      "region_to_mica_distance_mm": {
+        "median": 3.495253043801471,
+        "p95": 11.18578437112366
+      }
+    },
+    {
+      "region": 1,
+      "vertices": 50723,
+      "faces": 101325,
+      "bounds_min": [
+        -0.3184313178062439,
+        -1.516109585762024,
+        -0.33440375328063965
+      ],
+      "bounds_max": [
+        0.29088959097862244,
+        -0.031030552461743355,
+        0.1584051549434662
+      ],
+      "centroid": [
+        0.04870184047047226,
+        -0.7971308740462201,
+        -0.09022392796989115
+      ],
+      "mica_to_region_distance_mm": {
+        "mean": 181.73750484606347,
+        "median": 198.83780632647756,
+        "p95": 243.52508161739487,
+        "max": 295.9698774543082,
+        "within_5mm_fraction": 0.0009954210631096954,
+        "within_10mm_fraction": 0.0017917579135974518
+      },
+      "region_to_mica_distance_mm": {
+        "median": 558.6877164755774,
+        "p95": 1358.0447705207037
+      }
+    }
+  ]
+}

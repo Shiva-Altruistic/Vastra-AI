@@ -1,0 +1,2 @@
+subject_id,prediction_height_cm,prediction_height_verified,collection_height_cm,collection_height_verified,height_match
+subject_001,175.0,False,175.0,False,MATCH

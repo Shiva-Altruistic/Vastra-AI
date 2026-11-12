@@ -1,0 +1,93 @@
+{
+  "source": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/mica_head_surface_cut_candidate_v2.npz",
+  "original_vertices": 5129,
+  "original_faces": 9976,
+  "components": {
+    "main_head_face": {
+      "component_ids": [
+        0
+      ],
+      "vertices": 2179,
+      "faces": 4222,
+      "boundary_loops": [
+        106,
+        30
+      ],
+      "bounds_min": [
+        -0.146800473,
+        -1.752905385,
+        -0.280857036
+      ],
+      "bounds_max": [
+        0.091249595,
+        -1.405152633,
+        -0.014593464
+      ]
+    },
+    "inferior_seam_side": {
+      "component_ids": [
+        1
+      ],
+      "vertices": 1858,
+      "faces": 3578,
+      "boundary_loops": [
+        106,
+        32
+      ],
+      "bounds_min": [
+        -0.074754149,
+        -1.665645303,
+        -0.291856699
+      ],
+      "bounds_max": [
+        0.07130266,
+        -1.486339058,
+        -0.21866353
+      ]
+    },
+    "left_eye": {
+      "component_ids": [
+        2
+      ],
+      "vertices": 546,
+      "faces": 1088,
+      "boundary_loops": [],
+      "bounds_min": [
+        0.019635032,
+        -1.624468484,
+        -0.258391692
+      ],
+      "bounds_max": [
+        0.046175323,
+        -1.597898622,
+        -0.230895269
+      ]
+    },
+    "right_eye": {
+      "component_ids": [
+        3
+      ],
+      "vertices": 546,
+      "faces": 1088,
+      "boundary_loops": [],
+      "bounds_min": [
+        -0.047682161,
+        -1.628775749,
+        -0.264941734
+      ],
+      "bounds_max": [
+        -0.021137462,
+        -1.602205215,
+        -0.237451624
+      ]
+    }
+  },
+  "operations": [
+    "component extraction",
+    "vertex reindexing for export",
+    "no geometric transformations",
+    "no smoothing",
+    "no remeshing",
+    "no decimation"
+  ]
+}

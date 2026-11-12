@@ -1,0 +1,19 @@
+{
+  "normal_dot": {
+    "mean": 0.9860057323325585,
+    "minimum": 0.8381190212463988,
+    "maximum": 0.9999432086052433
+  },
+  "normal_angle_degrees": {
+    "mean": 8.049770102144446,
+    "median": 7.136179372069168,
+    "p95": 18.06101012953005,
+    "maximum": 33.05797730295528
+  },
+  "orientation_bins": {
+    "same_direction_under_45deg": 178,
+    "45_to_90deg": 0,
+    "90_to_135deg": 0,
+    "over_135deg": 0
+  }
+}

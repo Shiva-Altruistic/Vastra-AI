@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "message": "Optimization terminated successfully",
+  "objective": 0.746046000616096,
+  "route_length_mm": 819.126253613071,
+  "source_perimeter_mm": 678.0687824387874,
+  "optimized_target_perimeter_mm": 718.3575593509642,
+  "segment_stretch_ratio": {
+    "min": 0.938228888120961,
+    "median": 1.019321065749606,
+    "max": 1.402058922249697,
+    "over_1_25": 4,
+    "under_0_75": 0,
+    "within_0_80_1_25": 26
+  },
+  "route_shift_mm": {
+    "mean_absolute": 1.1502536286327711,
+    "maximum_absolute": 5.599696961236356
+  },
+  "anatomical_seam_confirmed": false
+}

@@ -1,0 +1,16 @@
+{
+  "status": "RIGGED_GLB_V2_EXPORTED_STRUCTURAL_VALIDATION_PASSED",
+  "output": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/RIGGED_GLB_V1/vastra_rigged_v2.glb",
+  "mesh_vertices": 23568,
+  "body_vertices": 18439,
+  "mica_vertices": 5129,
+  "joint_count": 127,
+  "influences_per_vertex": 8,
+  "hierarchy_error": 3.552713678800501e-15,
+  "auxiliary_meshes_preserved": [
+    "MICA_PRESERVED_COMPONENT_0",
+    "MICA_PRESERVED_COMPONENT_2",
+    "MICA_PRESERVED_COMPONENT_3"
+  ],
+  "blender_deformation_test": "PENDING"
+}

@@ -1,0 +1,1736 @@
+{
+  "stage": "Non-destructive cut feasibility audit",
+  "candidate": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/ABLATION/candidate_81.npy",
+  "mesh_vertices": 73750,
+  "mesh_faces": 147496,
+  "mesh_unique_edges": 221244,
+  "mesh_boundary_edges": 0,
+  "mesh_nonmanifold_edges": 0,
+  "mesh_connected_components": 1,
+  "candidate_point_count": 120,
+  "candidate_closure_gap_mm": 0.0,
+  "fixed_target_count": 30,
+  "target_projection_mean_mm": 1.6520071022901327e-05,
+  "target_projection_max_mm": 5.5865293545216964e-05,
+  "target_barycentric_min": 0.006935297846403676,
+  "non_target_vertex_mapping_max_mm": 0.0,
+  "contour_segment_count": 119,
+  "mesh_edge_segments": 59,
+  "target_face_connector_segments": 60,
+  "invalid_segment_count": 0,
+  "invalid_segments": [],
+  "repeated_mapped_mesh_vertices": {},
+  "reused_target_faces": {},
+  "target_faces": {
+    "0": {
+      "target_id": 0,
+      "face_id": 45771,
+      "face_vertices": [
+        36221,
+        36223,
+        36225
+      ],
+      "projection_error_mm": 7.783854426577118e-06,
+      "barycentric": [
+        0.4271312676628257,
+        0.33857925679418216,
+        0.23428947554299218
+      ]
+    },
+    "5": {
+      "target_id": 1,
+      "face_id": 45785,
+      "face_vertices": [
+        6011,
+        36217,
+        36219
+      ],
+      "projection_error_mm": 2.400562960327261e-06,
+      "barycentric": [
+        0.09043960990706779,
+        0.16150539956581664,
+        0.7480549905271155
+      ]
+    },
+    "10": {
+      "target_id": 2,
+      "face_id": 45800,
+      "face_vertices": [
+        6009,
+        36210,
+        36213
+      ],
+      "projection_error_mm": 1.2605651561352283e-05,
+      "barycentric": [
+        0.3728640638231959,
+        0.05966902466034024,
+        0.5674669115164639
+      ]
+    },
+    "14": {
+      "target_id": 3,
+      "face_id": 45809,
+      "face_vertices": [
+        6006,
+        36204,
+        36207
+      ],
+      "projection_error_mm": 2.257359016356517e-05,
+      "barycentric": [
+        0.1019609076364853,
+        0.7373218567346256,
+        0.16071723562888912
+      ]
+    },
+    "18": {
+      "target_id": 4,
+      "face_id": 46494,
+      "face_vertices": [
+        6128,
+        36575,
+        36931
+      ],
+      "projection_error_mm": 6.056171245474763e-06,
+      "barycentric": [
+        0.09615438653854902,
+        0.03486745691009753,
+        0.8689781565513535
+      ]
+    },
+    "22": {
+      "target_id": 5,
+      "face_id": 46489,
+      "face_vertices": [
+        6126,
+        36572,
+        36929
+      ],
+      "projection_error_mm": 2.1748243320635832e-05,
+      "barycentric": [
+        0.30982776522995625,
+        0.5369164512774184,
+        0.15325578349262536
+      ]
+    },
+    "26": {
+      "target_id": 6,
+      "face_id": 46954,
+      "face_vertices": [
+        5980,
+        36166,
+        36563
+      ],
+      "projection_error_mm": 6.364612147467407e-06,
+      "barycentric": [
+        0.7972283999755562,
+        0.11729563601808927,
+        0.08547596400635461
+      ]
+    },
+    "28": {
+      "target_id": 7,
+      "face_id": 46967,
+      "face_vertices": [
+        36162,
+        36164,
+        36166
+      ],
+      "projection_error_mm": 1.532018086412049e-05,
+      "barycentric": [
+        0.2761449782594321,
+        0.43015091967722496,
+        0.29370410206334296
+      ]
+    },
+    "31": {
+      "target_id": 8,
+      "face_id": 46975,
+      "face_vertices": [
+        35840,
+        35842,
+        35844
+      ],
+      "projection_error_mm": 2.3643306501964902e-05,
+      "barycentric": [
+        0.07319981822092675,
+        0.4393884033252835,
+        0.48741177845378975
+      ]
+    },
+    "34": {
+      "target_id": 9,
+      "face_id": 46981,
+      "face_vertices": [
+        5766,
+        35526,
+        39099
+      ],
+      "projection_error_mm": 1.3729733469642219e-05,
+      "barycentric": [
+        0.11759190062218472,
+        0.6724125187115202,
+        0.2099955806662951
+      ]
+    },
+    "37": {
+      "target_id": 10,
+      "face_id": 46522,
+      "face_vertices": [
+        6936,
+        39095,
+        39096
+      ],
+      "projection_error_mm": 2.6767665538439888e-06,
+      "barycentric": [
+        0.006935297846403676,
+        0.14590506437800746,
+        0.8471596377755889
+      ]
+    },
+    "41": {
+      "target_id": 11,
+      "face_id": 46528,
+      "face_vertices": [
+        7041,
+        39413,
+        39415
+      ],
+      "projection_error_mm": 2.134754613328262e-05,
+      "barycentric": [
+        0.2680657686649549,
+        0.31963608815712363,
+        0.41229814317792146
+      ]
+    },
+    "44": {
+      "target_id": 12,
+      "face_id": 46538,
+      "face_vertices": [
+        7167,
+        39753,
+        39754
+      ],
+      "projection_error_mm": 5.5865293545216964e-05,
+      "barycentric": [
+        0.772347465368151,
+        0.21079943345854943,
+        0.01685310117329948
+      ]
+    },
+    "47": {
+      "target_id": 13,
+      "face_id": 46549,
+      "face_vertices": [
+        7166,
+        39755,
+        40125
+      ],
+      "projection_error_mm": 8.052895137204453e-06,
+      "barycentric": [
+        0.38057579791535867,
+        0.413400959453383,
+        0.20602324263125835
+      ]
+    },
+    "50": {
+      "target_id": 14,
+      "face_id": 46169,
+      "face_vertices": [
+        7289,
+        40122,
+        40124
+      ],
+      "projection_error_mm": 4.498749046263824e-05,
+      "barycentric": [
+        0.14994937230629368,
+        0.3149859836058006,
+        0.5350646440879057
+      ]
+    },
+    "53": {
+      "target_id": 15,
+      "face_id": 45889,
+      "face_vertices": [
+        7287,
+        40115,
+        40121
+      ],
+      "projection_error_mm": 1.723382274473672e-05,
+      "barycentric": [
+        0.5852773151916709,
+        0.3360048803677789,
+        0.07871780444055025
+      ]
+    },
+    "56": {
+      "target_id": 16,
+      "face_id": 45899,
+      "face_vertices": [
+        40111,
+        40113,
+        40114
+      ],
+      "projection_error_mm": 2.262004779487186e-05,
+      "barycentric": [
+        0.026951825716594935,
+        0.6639406456238118,
+        0.30910752865959323
+      ]
+    },
+    "60": {
+      "target_id": 17,
+      "face_id": 46226,
+      "face_vertices": [
+        7284,
+        40107,
+        40108
+      ],
+      "projection_error_mm": 3.4830698023899775e-06,
+      "barycentric": [
+        0.5099840302033511,
+        0.374179171248945,
+        0.11583679854770382
+      ]
+    },
+    "64": {
+      "target_id": 18,
+      "face_id": 46634,
+      "face_vertices": [
+        7138,
+        40102,
+        40104
+      ],
+      "projection_error_mm": 5.369003685161553e-06,
+      "barycentric": [
+        0.29852361461940335,
+        0.5143354393448737,
+        0.18714094603572293
+      ]
+    },
+    "69": {
+      "target_id": 19,
+      "face_id": 47772,
+      "face_vertices": [
+        7136,
+        40096,
+        40098
+      ],
+      "projection_error_mm": 2.4055801252346054e-05,
+      "barycentric": [
+        0.009450610980988775,
+        0.9047467346140939,
+        0.08580265440491729
+      ]
+    },
+    "73": {
+      "target_id": 20,
+      "face_id": 48484,
+      "face_vertices": [
+        7279,
+        40092,
+        40093
+      ],
+      "projection_error_mm": 2.898284255034203e-05,
+      "barycentric": [
+        0.14430092110284967,
+        0.6340690770461574,
+        0.22163000185099288
+      ]
+    },
+    "78": {
+      "target_id": 21,
+      "face_id": 47809,
+      "face_vertices": [
+        7133,
+        39690,
+        40087
+      ],
+      "projection_error_mm": 2.1091101971527486e-05,
+      "barycentric": [
+        0.2416643018111455,
+        0.07192346729950341,
+        0.6864122308893511
+      ]
+    },
+    "83": {
+      "target_id": 22,
+      "face_id": 47186,
+      "face_vertices": [
+        7131,
+        40081,
+        40083
+      ],
+      "projection_error_mm": 4.001490009510835e-06,
+      "barycentric": [
+        0.30451526753890046,
+        0.06044980793604649,
+        0.6350349245250531
+      ]
+    },
+    "87": {
+      "target_id": 23,
+      "face_id": 46270,
+      "face_vertices": [
+        7130,
+        39681,
+        40078
+      ],
+      "projection_error_mm": 2.665345178806619e-06,
+      "barycentric": [
+        0.2023680125403746,
+        0.649926604802212,
+        0.14770538265741343
+      ]
+    },
+    "91": {
+      "target_id": 24,
+      "face_id": 45944,
+      "face_vertices": [
+        7020,
+        39673,
+        39675
+      ],
+      "projection_error_mm": 2.5753248675436382e-05,
+      "barycentric": [
+        0.28368215114727013,
+        0.1818358203379894,
+        0.5344820285147405
+      ]
+    },
+    "95": {
+      "target_id": 25,
+      "face_id": 45701,
+      "face_vertices": [
+        5682,
+        35443,
+        35592
+      ],
+      "projection_error_mm": 1.7693462531653066e-05,
+      "barycentric": [
+        0.09281561362261043,
+        0.6436092993820421,
+        0.26357508699534743
+      ]
+    },
+    "99": {
+      "target_id": 26,
+      "face_id": 45711,
+      "face_vertices": [
+        35903,
+        35905,
+        35908
+      ],
+      "projection_error_mm": 5.3923878983992695e-06,
+      "barycentric": [
+        0.1547040143090186,
+        0.16016089559741523,
+        0.6851350900935662
+      ]
+    },
+    "104": {
+      "target_id": 27,
+      "face_id": 45724,
+      "face_vertices": [
+        5891,
+        35900,
+        36239
+      ],
+      "projection_error_mm": 4.631684733737894e-06,
+      "barycentric": [
+        0.18332701283670172,
+        0.32286214283116826,
+        0.49381084433213007
+      ]
+    },
+    "109": {
+      "target_id": 28,
+      "face_id": 45739,
+      "face_vertices": [
+        36233,
+        36235,
+        36237
+      ],
+      "projection_error_mm": 1.1863415055449116e-05,
+      "barycentric": [
+        0.08723318686311865,
+        0.06944313788623077,
+        0.8433236752506506
+      ]
+    },
+    "114": {
+      "target_id": 29,
+      "face_id": 45755,
+      "face_vertices": [
+        36227,
+        36229,
+        36231
+      ],
+      "projection_error_mm": 3.560950830935722e-05,
+      "barycentric": [
+        0.2707375925924148,
+        0.47126172646758197,
+        0.25800068094000317
+      ]
+    }
+  },
+  "segment_classification": [
+    {
+      "segment": 0,
+      "from_point": 0,
+      "to_point": 1,
+      "type": "target_face_connector",
+      "target_face": 45771,
+      "mesh_vertex": 36221,
+      "target_projection_error_mm": 7.783854426577118e-06,
+      "valid": true
+    },
+    {
+      "segment": 1,
+      "from_point": 1,
+      "to_point": 2,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36221,
+        36220
+      ],
+      "valid": true
+    },
+    {
+      "segment": 2,
+      "from_point": 2,
+      "to_point": 3,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36220,
+        36222
+      ],
+      "valid": true
+    },
+    {
+      "segment": 3,
+      "from_point": 3,
+      "to_point": 4,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36222,
+        6011
+      ],
+      "valid": true
+    },
+    {
+      "segment": 4,
+      "from_point": 4,
+      "to_point": 5,
+      "type": "target_face_connector",
+      "target_face": 45785,
+      "mesh_vertex": 6011,
+      "target_projection_error_mm": 2.400562960327261e-06,
+      "valid": true
+    },
+    {
+      "segment": 5,
+      "from_point": 5,
+      "to_point": 6,
+      "type": "target_face_connector",
+      "target_face": 45785,
+      "mesh_vertex": 36219,
+      "target_projection_error_mm": 2.400562960327261e-06,
+      "valid": true
+    },
+    {
+      "segment": 6,
+      "from_point": 6,
+      "to_point": 7,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36219,
+        6010
+      ],
+      "valid": true
+    },
+    {
+      "segment": 7,
+      "from_point": 7,
+      "to_point": 8,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        6010,
+        36216
+      ],
+      "valid": true
+    },
+    {
+      "segment": 8,
+      "from_point": 8,
+      "to_point": 9,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36216,
+        6009
+      ],
+      "valid": true
+    },
+    {
+      "segment": 9,
+      "from_point": 9,
+      "to_point": 10,
+      "type": "target_face_connector",
+      "target_face": 45800,
+      "mesh_vertex": 6009,
+      "target_projection_error_mm": 1.2605651561352283e-05,
+      "valid": true
+    },
+    {
+      "segment": 10,
+      "from_point": 10,
+      "to_point": 11,
+      "type": "target_face_connector",
+      "target_face": 45800,
+      "mesh_vertex": 36210,
+      "target_projection_error_mm": 1.2605651561352283e-05,
+      "valid": true
+    },
+    {
+      "segment": 11,
+      "from_point": 11,
+      "to_point": 12,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36210,
+        5880
+      ],
+      "valid": true
+    },
+    {
+      "segment": 12,
+      "from_point": 12,
+      "to_point": 13,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        5880,
+        36204
+      ],
+      "valid": true
+    },
+    {
+      "segment": 13,
+      "from_point": 13,
+      "to_point": 14,
+      "type": "target_face_connector",
+      "target_face": 45809,
+      "mesh_vertex": 36204,
+      "target_projection_error_mm": 2.257359016356517e-05,
+      "valid": true
+    },
+    {
+      "segment": 14,
+      "from_point": 14,
+      "to_point": 15,
+      "type": "target_face_connector",
+      "target_face": 45809,
+      "mesh_vertex": 6006,
+      "target_projection_error_mm": 2.257359016356517e-05,
+      "valid": true
+    },
+    {
+      "segment": 15,
+      "from_point": 15,
+      "to_point": 16,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        6006,
+        36574
+      ],
+      "valid": true
+    },
+    {
+      "segment": 16,
+      "from_point": 16,
+      "to_point": 17,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36574,
+        6128
+      ],
+      "valid": true
+    },
+    {
+      "segment": 17,
+      "from_point": 17,
+      "to_point": 18,
+      "type": "target_face_connector",
+      "target_face": 46494,
+      "mesh_vertex": 6128,
+      "target_projection_error_mm": 6.056171245474763e-06,
+      "valid": true
+    },
+    {
+      "segment": 18,
+      "from_point": 18,
+      "to_point": 19,
+      "type": "target_face_connector",
+      "target_face": 46494,
+      "mesh_vertex": 36931,
+      "target_projection_error_mm": 6.056171245474763e-06,
+      "valid": true
+    },
+    {
+      "segment": 19,
+      "from_point": 19,
+      "to_point": 20,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36931,
+        6245
+      ],
+      "valid": true
+    },
+    {
+      "segment": 20,
+      "from_point": 20,
+      "to_point": 21,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        6245,
+        36929
+      ],
+      "valid": true
+    },
+    {
+      "segment": 21,
+      "from_point": 21,
+      "to_point": 22,
+      "type": "target_face_connector",
+      "target_face": 46489,
+      "mesh_vertex": 36929,
+      "target_projection_error_mm": 2.1748243320635832e-05,
+      "valid": true
+    },
+    {
+      "segment": 22,
+      "from_point": 22,
+      "to_point": 23,
+      "type": "target_face_connector",
+      "target_face": 46489,
+      "mesh_vertex": 6126,
+      "target_projection_error_mm": 2.1748243320635832e-05,
+      "valid": true
+    },
+    {
+      "segment": 23,
+      "from_point": 23,
+      "to_point": 24,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        6126,
+        36567
+      ],
+      "valid": true
+    },
+    {
+      "segment": 24,
+      "from_point": 24,
+      "to_point": 25,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36567,
+        36563
+      ],
+      "valid": true
+    },
+    {
+      "segment": 25,
+      "from_point": 25,
+      "to_point": 26,
+      "type": "target_face_connector",
+      "target_face": 46954,
+      "mesh_vertex": 36563,
+      "target_projection_error_mm": 6.364612147467407e-06,
+      "valid": true
+    },
+    {
+      "segment": 26,
+      "from_point": 26,
+      "to_point": 27,
+      "type": "target_face_connector",
+      "target_face": 46954,
+      "mesh_vertex": 36166,
+      "target_projection_error_mm": 6.364612147467407e-06,
+      "valid": true
+    },
+    {
+      "segment": 27,
+      "from_point": 27,
+      "to_point": 28,
+      "type": "target_face_connector",
+      "target_face": 46967,
+      "mesh_vertex": 36166,
+      "target_projection_error_mm": 1.532018086412049e-05,
+      "valid": true
+    },
+    {
+      "segment": 28,
+      "from_point": 28,
+      "to_point": 29,
+      "type": "target_face_connector",
+      "target_face": 46967,
+      "mesh_vertex": 36162,
+      "target_projection_error_mm": 1.532018086412049e-05,
+      "valid": true
+    },
+    {
+      "segment": 29,
+      "from_point": 29,
+      "to_point": 30,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36162,
+        35844
+      ],
+      "valid": true
+    },
+    {
+      "segment": 30,
+      "from_point": 30,
+      "to_point": 31,
+      "type": "target_face_connector",
+      "target_face": 46975,
+      "mesh_vertex": 35844,
+      "target_projection_error_mm": 2.3643306501964902e-05,
+      "valid": true
+    },
+    {
+      "segment": 31,
+      "from_point": 31,
+      "to_point": 32,
+      "type": "target_face_connector",
+      "target_face": 46975,
+      "mesh_vertex": 35840,
+      "target_projection_error_mm": 2.3643306501964902e-05,
+      "valid": true
+    },
+    {
+      "segment": 32,
+      "from_point": 32,
+      "to_point": 33,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        35840,
+        35526
+      ],
+      "valid": true
+    },
+    {
+      "segment": 33,
+      "from_point": 33,
+      "to_point": 34,
+      "type": "target_face_connector",
+      "target_face": 46981,
+      "mesh_vertex": 35526,
+      "target_projection_error_mm": 1.3729733469642219e-05,
+      "valid": true
+    },
+    {
+      "segment": 34,
+      "from_point": 34,
+      "to_point": 35,
+      "type": "target_face_connector",
+      "target_face": 46981,
+      "mesh_vertex": 5766,
+      "target_projection_error_mm": 1.3729733469642219e-05,
+      "valid": true
+    },
+    {
+      "segment": 35,
+      "from_point": 35,
+      "to_point": 36,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        5766,
+        39095
+      ],
+      "valid": true
+    },
+    {
+      "segment": 36,
+      "from_point": 36,
+      "to_point": 37,
+      "type": "target_face_connector",
+      "target_face": 46522,
+      "mesh_vertex": 39095,
+      "target_projection_error_mm": 2.6767665538439888e-06,
+      "valid": true
+    },
+    {
+      "segment": 37,
+      "from_point": 37,
+      "to_point": 38,
+      "type": "target_face_connector",
+      "target_face": 46522,
+      "mesh_vertex": 6936,
+      "target_projection_error_mm": 2.6767665538439888e-06,
+      "valid": true
+    },
+    {
+      "segment": 38,
+      "from_point": 38,
+      "to_point": 39,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        6936,
+        39097
+      ],
+      "valid": true
+    },
+    {
+      "segment": 39,
+      "from_point": 39,
+      "to_point": 40,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        39097,
+        39413
+      ],
+      "valid": true
+    },
+    {
+      "segment": 40,
+      "from_point": 40,
+      "to_point": 41,
+      "type": "target_face_connector",
+      "target_face": 46528,
+      "mesh_vertex": 39413,
+      "target_projection_error_mm": 2.134754613328262e-05,
+      "valid": true
+    },
+    {
+      "segment": 41,
+      "from_point": 41,
+      "to_point": 42,
+      "type": "target_face_connector",
+      "target_face": 46528,
+      "mesh_vertex": 39415,
+      "target_projection_error_mm": 2.134754613328262e-05,
+      "valid": true
+    },
+    {
+      "segment": 42,
+      "from_point": 42,
+      "to_point": 43,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        39415,
+        39754
+      ],
+      "valid": true
+    },
+    {
+      "segment": 43,
+      "from_point": 43,
+      "to_point": 44,
+      "type": "target_face_connector",
+      "target_face": 46538,
+      "mesh_vertex": 39754,
+      "target_projection_error_mm": 5.5865293545216964e-05,
+      "valid": true
+    },
+    {
+      "segment": 44,
+      "from_point": 44,
+      "to_point": 45,
+      "type": "target_face_connector",
+      "target_face": 46538,
+      "mesh_vertex": 39753,
+      "target_projection_error_mm": 5.5865293545216964e-05,
+      "valid": true
+    },
+    {
+      "segment": 45,
+      "from_point": 45,
+      "to_point": 46,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        39753,
+        39755
+      ],
+      "valid": true
+    },
+    {
+      "segment": 46,
+      "from_point": 46,
+      "to_point": 47,
+      "type": "target_face_connector",
+      "target_face": 46549,
+      "mesh_vertex": 39755,
+      "target_projection_error_mm": 8.052895137204453e-06,
+      "valid": true
+    },
+    {
+      "segment": 47,
+      "from_point": 47,
+      "to_point": 48,
+      "type": "target_face_connector",
+      "target_face": 46549,
+      "mesh_vertex": 40125,
+      "target_projection_error_mm": 8.052895137204453e-06,
+      "valid": true
+    },
+    {
+      "segment": 48,
+      "from_point": 48,
+      "to_point": 49,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40125,
+        40122
+      ],
+      "valid": true
+    },
+    {
+      "segment": 49,
+      "from_point": 49,
+      "to_point": 50,
+      "type": "target_face_connector",
+      "target_face": 46169,
+      "mesh_vertex": 40122,
+      "target_projection_error_mm": 4.498749046263824e-05,
+      "valid": true
+    },
+    {
+      "segment": 50,
+      "from_point": 50,
+      "to_point": 51,
+      "type": "target_face_connector",
+      "target_face": 46169,
+      "mesh_vertex": 40124,
+      "target_projection_error_mm": 4.498749046263824e-05,
+      "valid": true
+    },
+    {
+      "segment": 51,
+      "from_point": 51,
+      "to_point": 52,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40124,
+        40121
+      ],
+      "valid": true
+    },
+    {
+      "segment": 52,
+      "from_point": 52,
+      "to_point": 53,
+      "type": "target_face_connector",
+      "target_face": 45889,
+      "mesh_vertex": 40121,
+      "target_projection_error_mm": 1.723382274473672e-05,
+      "valid": true
+    },
+    {
+      "segment": 53,
+      "from_point": 53,
+      "to_point": 54,
+      "type": "target_face_connector",
+      "target_face": 45889,
+      "mesh_vertex": 40115,
+      "target_projection_error_mm": 1.723382274473672e-05,
+      "valid": true
+    },
+    {
+      "segment": 54,
+      "from_point": 54,
+      "to_point": 55,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40115,
+        40113
+      ],
+      "valid": true
+    },
+    {
+      "segment": 55,
+      "from_point": 55,
+      "to_point": 56,
+      "type": "target_face_connector",
+      "target_face": 45899,
+      "mesh_vertex": 40113,
+      "target_projection_error_mm": 2.262004779487186e-05,
+      "valid": true
+    },
+    {
+      "segment": 56,
+      "from_point": 56,
+      "to_point": 57,
+      "type": "target_face_connector",
+      "target_face": 45899,
+      "mesh_vertex": 40111,
+      "target_projection_error_mm": 2.262004779487186e-05,
+      "valid": true
+    },
+    {
+      "segment": 57,
+      "from_point": 57,
+      "to_point": 58,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40111,
+        40109
+      ],
+      "valid": true
+    },
+    {
+      "segment": 58,
+      "from_point": 58,
+      "to_point": 59,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40109,
+        40108
+      ],
+      "valid": true
+    },
+    {
+      "segment": 59,
+      "from_point": 59,
+      "to_point": 60,
+      "type": "target_face_connector",
+      "target_face": 46226,
+      "mesh_vertex": 40108,
+      "target_projection_error_mm": 3.4830698023899775e-06,
+      "valid": true
+    },
+    {
+      "segment": 60,
+      "from_point": 60,
+      "to_point": 61,
+      "type": "target_face_connector",
+      "target_face": 46226,
+      "mesh_vertex": 40107,
+      "target_projection_error_mm": 3.4830698023899775e-06,
+      "valid": true
+    },
+    {
+      "segment": 61,
+      "from_point": 61,
+      "to_point": 62,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40107,
+        40105
+      ],
+      "valid": true
+    },
+    {
+      "segment": 62,
+      "from_point": 62,
+      "to_point": 63,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40105,
+        40104
+      ],
+      "valid": true
+    },
+    {
+      "segment": 63,
+      "from_point": 63,
+      "to_point": 64,
+      "type": "target_face_connector",
+      "target_face": 46634,
+      "mesh_vertex": 40104,
+      "target_projection_error_mm": 5.369003685161553e-06,
+      "valid": true
+    },
+    {
+      "segment": 64,
+      "from_point": 64,
+      "to_point": 65,
+      "type": "target_face_connector",
+      "target_face": 46634,
+      "mesh_vertex": 40102,
+      "target_projection_error_mm": 5.369003685161553e-06,
+      "valid": true
+    },
+    {
+      "segment": 65,
+      "from_point": 65,
+      "to_point": 66,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40102,
+        40101
+      ],
+      "valid": true
+    },
+    {
+      "segment": 66,
+      "from_point": 66,
+      "to_point": 67,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40101,
+        40099
+      ],
+      "valid": true
+    },
+    {
+      "segment": 67,
+      "from_point": 67,
+      "to_point": 68,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40099,
+        40098
+      ],
+      "valid": true
+    },
+    {
+      "segment": 68,
+      "from_point": 68,
+      "to_point": 69,
+      "type": "target_face_connector",
+      "target_face": 47772,
+      "mesh_vertex": 40098,
+      "target_projection_error_mm": 2.4055801252346054e-05,
+      "valid": true
+    },
+    {
+      "segment": 69,
+      "from_point": 69,
+      "to_point": 70,
+      "type": "target_face_connector",
+      "target_face": 47772,
+      "mesh_vertex": 40096,
+      "target_projection_error_mm": 2.4055801252346054e-05,
+      "valid": true
+    },
+    {
+      "segment": 70,
+      "from_point": 70,
+      "to_point": 71,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40096,
+        40095
+      ],
+      "valid": true
+    },
+    {
+      "segment": 71,
+      "from_point": 71,
+      "to_point": 72,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40095,
+        40093
+      ],
+      "valid": true
+    },
+    {
+      "segment": 72,
+      "from_point": 72,
+      "to_point": 73,
+      "type": "target_face_connector",
+      "target_face": 48484,
+      "mesh_vertex": 40093,
+      "target_projection_error_mm": 2.898284255034203e-05,
+      "valid": true
+    },
+    {
+      "segment": 73,
+      "from_point": 73,
+      "to_point": 74,
+      "type": "target_face_connector",
+      "target_face": 48484,
+      "mesh_vertex": 40092,
+      "target_projection_error_mm": 2.898284255034203e-05,
+      "valid": true
+    },
+    {
+      "segment": 74,
+      "from_point": 74,
+      "to_point": 75,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40092,
+        40090
+      ],
+      "valid": true
+    },
+    {
+      "segment": 75,
+      "from_point": 75,
+      "to_point": 76,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40090,
+        40089
+      ],
+      "valid": true
+    },
+    {
+      "segment": 76,
+      "from_point": 76,
+      "to_point": 77,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40089,
+        40087
+      ],
+      "valid": true
+    },
+    {
+      "segment": 77,
+      "from_point": 77,
+      "to_point": 78,
+      "type": "target_face_connector",
+      "target_face": 47809,
+      "mesh_vertex": 40087,
+      "target_projection_error_mm": 2.1091101971527486e-05,
+      "valid": true
+    },
+    {
+      "segment": 78,
+      "from_point": 78,
+      "to_point": 79,
+      "type": "target_face_connector",
+      "target_face": 47809,
+      "mesh_vertex": 39690,
+      "target_projection_error_mm": 2.1091101971527486e-05,
+      "valid": true
+    },
+    {
+      "segment": 79,
+      "from_point": 79,
+      "to_point": 80,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        39690,
+        7132
+      ],
+      "valid": true
+    },
+    {
+      "segment": 80,
+      "from_point": 80,
+      "to_point": 81,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        7132,
+        40084
+      ],
+      "valid": true
+    },
+    {
+      "segment": 81,
+      "from_point": 81,
+      "to_point": 82,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        40084,
+        40083
+      ],
+      "valid": true
+    },
+    {
+      "segment": 82,
+      "from_point": 82,
+      "to_point": 83,
+      "type": "target_face_connector",
+      "target_face": 47186,
+      "mesh_vertex": 40083,
+      "target_projection_error_mm": 4.001490009510835e-06,
+      "valid": true
+    },
+    {
+      "segment": 83,
+      "from_point": 83,
+      "to_point": 84,
+      "type": "target_face_connector",
+      "target_face": 47186,
+      "mesh_vertex": 7131,
+      "target_projection_error_mm": 4.001490009510835e-06,
+      "valid": true
+    },
+    {
+      "segment": 84,
+      "from_point": 84,
+      "to_point": 85,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        7131,
+        39684
+      ],
+      "valid": true
+    },
+    {
+      "segment": 85,
+      "from_point": 85,
+      "to_point": 86,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        39684,
+        7130
+      ],
+      "valid": true
+    },
+    {
+      "segment": 86,
+      "from_point": 86,
+      "to_point": 87,
+      "type": "target_face_connector",
+      "target_face": 46270,
+      "mesh_vertex": 7130,
+      "target_projection_error_mm": 2.665345178806619e-06,
+      "valid": true
+    },
+    {
+      "segment": 87,
+      "from_point": 87,
+      "to_point": 88,
+      "type": "target_face_connector",
+      "target_face": 46270,
+      "mesh_vertex": 39681,
+      "target_projection_error_mm": 2.665345178806619e-06,
+      "valid": true
+    },
+    {
+      "segment": 88,
+      "from_point": 88,
+      "to_point": 89,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        39681,
+        7129
+      ],
+      "valid": true
+    },
+    {
+      "segment": 89,
+      "from_point": 89,
+      "to_point": 90,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        7129,
+        39675
+      ],
+      "valid": true
+    },
+    {
+      "segment": 90,
+      "from_point": 90,
+      "to_point": 91,
+      "type": "target_face_connector",
+      "target_face": 45944,
+      "mesh_vertex": 39675,
+      "target_projection_error_mm": 2.5753248675436382e-05,
+      "valid": true
+    },
+    {
+      "segment": 91,
+      "from_point": 91,
+      "to_point": 92,
+      "type": "target_face_connector",
+      "target_face": 45944,
+      "mesh_vertex": 7020,
+      "target_projection_error_mm": 2.5753248675436382e-05,
+      "valid": true
+    },
+    {
+      "segment": 92,
+      "from_point": 92,
+      "to_point": 93,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        7020,
+        39349
+      ],
+      "valid": true
+    },
+    {
+      "segment": 93,
+      "from_point": 93,
+      "to_point": 94,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        39349,
+        5682
+      ],
+      "valid": true
+    },
+    {
+      "segment": 94,
+      "from_point": 94,
+      "to_point": 95,
+      "type": "target_face_connector",
+      "target_face": 45701,
+      "mesh_vertex": 5682,
+      "target_projection_error_mm": 1.7693462531653066e-05,
+      "valid": true
+    },
+    {
+      "segment": 95,
+      "from_point": 95,
+      "to_point": 96,
+      "type": "target_face_connector",
+      "target_face": 45701,
+      "mesh_vertex": 35592,
+      "target_projection_error_mm": 1.7693462531653066e-05,
+      "valid": true
+    },
+    {
+      "segment": 96,
+      "from_point": 96,
+      "to_point": 97,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        35592,
+        35595
+      ],
+      "valid": true
+    },
+    {
+      "segment": 97,
+      "from_point": 97,
+      "to_point": 98,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        35595,
+        35905
+      ],
+      "valid": true
+    },
+    {
+      "segment": 98,
+      "from_point": 98,
+      "to_point": 99,
+      "type": "target_face_connector",
+      "target_face": 45711,
+      "mesh_vertex": 35905,
+      "target_projection_error_mm": 5.3923878983992695e-06,
+      "valid": true
+    },
+    {
+      "segment": 99,
+      "from_point": 99,
+      "to_point": 100,
+      "type": "target_face_connector",
+      "target_face": 45711,
+      "mesh_vertex": 35908,
+      "target_projection_error_mm": 5.3923878983992695e-06,
+      "valid": true
+    },
+    {
+      "segment": 100,
+      "from_point": 100,
+      "to_point": 101,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        35908,
+        5892
+      ],
+      "valid": true
+    },
+    {
+      "segment": 101,
+      "from_point": 101,
+      "to_point": 102,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        5892,
+        35904
+      ],
+      "valid": true
+    },
+    {
+      "segment": 102,
+      "from_point": 102,
+      "to_point": 103,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        35904,
+        5891
+      ],
+      "valid": true
+    },
+    {
+      "segment": 103,
+      "from_point": 103,
+      "to_point": 104,
+      "type": "target_face_connector",
+      "target_face": 45724,
+      "mesh_vertex": 5891,
+      "target_projection_error_mm": 4.631684733737894e-06,
+      "valid": true
+    },
+    {
+      "segment": 104,
+      "from_point": 104,
+      "to_point": 105,
+      "type": "target_face_connector",
+      "target_face": 45724,
+      "mesh_vertex": 35900,
+      "target_projection_error_mm": 4.631684733737894e-06,
+      "valid": true
+    },
+    {
+      "segment": 105,
+      "from_point": 105,
+      "to_point": 106,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        35900,
+        5890
+      ],
+      "valid": true
+    },
+    {
+      "segment": 106,
+      "from_point": 106,
+      "to_point": 107,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        5890,
+        36236
+      ],
+      "valid": true
+    },
+    {
+      "segment": 107,
+      "from_point": 107,
+      "to_point": 108,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36236,
+        36235
+      ],
+      "valid": true
+    },
+    {
+      "segment": 108,
+      "from_point": 108,
+      "to_point": 109,
+      "type": "target_face_connector",
+      "target_face": 45739,
+      "mesh_vertex": 36235,
+      "target_projection_error_mm": 1.1863415055449116e-05,
+      "valid": true
+    },
+    {
+      "segment": 109,
+      "from_point": 109,
+      "to_point": 110,
+      "type": "target_face_connector",
+      "target_face": 45739,
+      "mesh_vertex": 36233,
+      "target_projection_error_mm": 1.1863415055449116e-05,
+      "valid": true
+    },
+    {
+      "segment": 110,
+      "from_point": 110,
+      "to_point": 111,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36233,
+        36232
+      ],
+      "valid": true
+    },
+    {
+      "segment": 111,
+      "from_point": 111,
+      "to_point": 112,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36232,
+        36230
+      ],
+      "valid": true
+    },
+    {
+      "segment": 112,
+      "from_point": 112,
+      "to_point": 113,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36230,
+        36229
+      ],
+      "valid": true
+    },
+    {
+      "segment": 113,
+      "from_point": 113,
+      "to_point": 114,
+      "type": "target_face_connector",
+      "target_face": 45755,
+      "mesh_vertex": 36229,
+      "target_projection_error_mm": 3.560950830935722e-05,
+      "valid": true
+    },
+    {
+      "segment": 114,
+      "from_point": 114,
+      "to_point": 115,
+      "type": "target_face_connector",
+      "target_face": 45755,
+      "mesh_vertex": 36227,
+      "target_projection_error_mm": 3.560950830935722e-05,
+      "valid": true
+    },
+    {
+      "segment": 115,
+      "from_point": 115,
+      "to_point": 116,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36227,
+        36226
+      ],
+      "valid": true
+    },
+    {
+      "segment": 116,
+      "from_point": 116,
+      "to_point": 117,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36226,
+        36224
+      ],
+      "valid": true
+    },
+    {
+      "segment": 117,
+      "from_point": 117,
+      "to_point": 118,
+      "type": "mesh_edge",
+      "mesh_vertices": [
+        36224,
+        36223
+      ],
+      "valid": true
+    },
+    {
+      "segment": 118,
+      "from_point": 118,
+      "to_point": 119,
+      "type": "target_face_connector",
+      "target_face": 45771,
+      "mesh_vertex": 36223,
+      "target_projection_error_mm": 7.783854426577118e-06,
+      "valid": true
+    }
+  ],
+  "limitations": [
+    "This stage does not split triangles or modify the mesh.",
+    "Face-centroid shortlist is used for target triangle location.",
+    "A valid segment classification does not prove the contour is an anatomical seam.",
+    "A closed curve on a surface does not alone prove a valid head/body separation.",
+    "Actual cut simulation must subdivide target triangles and construct a constrained mesh."
+  ],
+  "precut_representation_pass": true,
+  "ready_for_cut_simulation": true
+}

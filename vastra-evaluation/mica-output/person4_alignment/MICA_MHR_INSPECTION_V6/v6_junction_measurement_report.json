@@ -1,0 +1,121 @@
+{
+  "version": "V6_MICA_MHR_LOCAL_JUNCTION_INSPECTION",
+  "status": "MEASURED_REQUIRES_REVIEW",
+  "coordinate_system": "Person 4 native MHR coordinates",
+  "mica_boundary": {
+    "vertex_count": 30,
+    "distance_to_original_mhr_mm": {
+      "min": 2.524057389066566,
+      "mean": 16.724728025136024,
+      "median": 16.384966633062106,
+      "p95": 32.211751841408145,
+      "max": 33.31667444359744
+    },
+    "normal_dot_signed": {
+      "min": 0.9106445266652848,
+      "mean": 0.967561718963143,
+      "median": 0.9711519901836854,
+      "p95": 0.9960574715643139,
+      "max": 0.9996535507316235
+    },
+    "normal_dot_absolute": {
+      "min": 0.9106445266652848,
+      "mean": 0.967561718963143,
+      "median": 0.9711519901836854,
+      "p95": 0.9960574715643139,
+      "max": 0.9996535507316235
+    },
+    "closest_mhr_face_ids": [
+      11442,
+      11446,
+      11450,
+      11452,
+      11623,
+      11622,
+      11738,
+      11741,
+      11743,
+      11745,
+      11744,
+      11632,
+      11634,
+      11637,
+      11542,
+      11472,
+      11474,
+      11556,
+      11658,
+      11943,
+      12121,
+      11952,
+      11796,
+      11567,
+      11486,
+      11425,
+      11427,
+      11431,
+      11434,
+      11438
+    ]
+  },
+  "v4_projected_anchors": {
+    "count": 30,
+    "distance_to_original_mhr_mm": {
+      "min": 3.092104800802463e-06,
+      "mean": 1.888419494561194e-05,
+      "median": 1.5045333852546505e-05,
+      "p95": 4.640663173230634e-05,
+      "max": 4.942989569446539e-05
+    },
+    "closest_mhr_face_ids": [
+      11442,
+      11446,
+      11450,
+      11452,
+      11623,
+      11622,
+      11738,
+      11741,
+      11743,
+      11745,
+      11630,
+      11632,
+      11634,
+      11637,
+      11542,
+      11472,
+      11474,
+      11556,
+      11658,
+      11943,
+      12121,
+      11952,
+      11796,
+      11567,
+      11486,
+      11425,
+      11427,
+      11431,
+      11434,
+      11438
+    ]
+  },
+  "local_mhr_patch": {
+    "radius_from_route_mm": 45.0,
+    "vertices": 483,
+    "faces": 857
+  },
+  "preservation": {
+    "original_person4_body_modified": false,
+    "original_mica_head_modified": false,
+    "skeleton_modified": false,
+    "mesh_cutting": false,
+    "welding": false
+  },
+  "interpretation_limits": [
+    "Nearest surface distance does not prove anatomical compatibility.",
+    "Normal comparison is local surface orientation evidence, not a seam test.",
+    "The local patch is a visualization subset, not a replacement body mesh.",
+    "No head or neck geometry was deleted."
+  ]
+}

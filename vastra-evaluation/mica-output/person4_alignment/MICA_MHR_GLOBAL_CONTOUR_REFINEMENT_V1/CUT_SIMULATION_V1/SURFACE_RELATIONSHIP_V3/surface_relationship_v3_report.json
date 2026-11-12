@@ -1,0 +1,89 @@
+{
+  "units": "millimetres",
+  "sample_count_per_direction": 30000,
+  "mica_mesh": {
+    "vertices": 5023,
+    "faces": 9976,
+    "watertight": false,
+    "winding_consistent": true,
+    "is_volume": false,
+    "euler_number": 4
+  },
+  "mhr_mesh": {
+    "vertices": 23176,
+    "faces": 46231,
+    "watertight": false,
+    "winding_consistent": true,
+    "is_volume": false,
+    "euler_number": 1
+  },
+  "mica_to_mhr": {
+    "source": "MICA",
+    "target": "MHR",
+    "distance_mm": {
+      "mean": 7.271918406536572,
+      "median": 5.923575583746878,
+      "p05": 0.6961233884025333,
+      "p95": 15.994356710286144,
+      "min": 8.882920274024512e-05,
+      "max": 33.500145952901114
+    },
+    "signed_target_normal_offset_mm": {
+      "mean": 3.876376840825975,
+      "median": 4.459143720275682,
+      "p05": -13.983163994507644,
+      "p95": 14.473119462885638,
+      "min": -33.42434512581162,
+      "max": 19.092546576072678
+    },
+    "normal_dot": {
+      "mean": 0.9130936184074014,
+      "median": 0.9879848623566404,
+      "p05": 0.46234103940629384,
+      "p95": 0.9992801445226525,
+      "min": -0.9998590922608667,
+      "max": 0.9999966494962574
+    },
+    "positive_signed_count": 24254,
+    "negative_signed_count": 5746,
+    "near_parallel_percent": 88.42333333333333,
+    "similarly_oriented_percent": 88.16000000000001,
+    "oppositely_oriented_percent": 0.26333333333333336
+  },
+  "mhr_to_mica": {
+    "source": "MHR",
+    "target": "MICA",
+    "distance_mm": {
+      "mean": 7.105231229160123,
+      "median": 5.462772325903789,
+      "p05": 0.622157827093108,
+      "p95": 16.61492993954991,
+      "min": 0.0006162536334291533,
+      "max": 33.59915945556287
+    },
+    "signed_target_normal_offset_mm": {
+      "mean": -3.4422527313727804,
+      "median": -4.1541821519647675,
+      "p05": -14.173234987775029,
+      "p95": 16.22526169135421,
+      "min": -18.441065769743417,
+      "max": 33.59915945556287
+    },
+    "normal_dot": {
+      "mean": 0.9520529250991783,
+      "median": 0.9878988363136655,
+      "p05": 0.8625948870450826,
+      "p95": 0.9992773831812329,
+      "min": -0.9995852623829246,
+      "max": 0.9999994512869399
+    },
+    "positive_signed_count": 5854,
+    "negative_signed_count": 24146,
+    "near_parallel_percent": 92.56666666666666,
+    "similarly_oriented_percent": 92.43666666666667,
+    "oppositely_oriented_percent": 0.13
+  },
+  "intersection_status": "NOT_DETERMINED: signed normal offsets and proximity do not prove triangle intersection or penetration.",
+  "source_geometry_modified": false,
+  "skeleton_modified": false
+}

@@ -1,0 +1,28 @@
+{
+  "method": "Exact closest point on target triangles using trimesh proximity",
+  "units": "mm",
+  "mica_to_mhr": {
+    "mean_mm": 7.246020220112702,
+    "median_mm": 5.973272298086091,
+    "p95_mm": 15.879486020674848,
+    "maximum_mm": 33.46014343939735,
+    "within_2mm_percent": 13.965,
+    "within_5mm_percent": 43.830000000000005,
+    "within_10mm_percent": 71.82
+  },
+  "mhr_to_mica": {
+    "mean_mm": 7.072441031783747,
+    "median_mm": 5.427721238083145,
+    "p95_mm": 16.51769960017516,
+    "maximum_mm": 34.127558608918044,
+    "within_2mm_percent": 15.235000000000001,
+    "within_5mm_percent": 46.955000000000005,
+    "within_10mm_percent": 73.65
+  },
+  "intersection_test": {
+    "performed": false,
+    "reason": "Surface proximity alone does not prove mesh intersection."
+  },
+  "source_geometry_modified": false,
+  "skeleton_modified": false
+}

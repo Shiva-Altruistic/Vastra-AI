@@ -1,0 +1,122 @@
+{
+  "direct_indexed_pairing": {
+    "mean_mm": 16.80572227353309,
+    "median_mm": 16.53975344374662,
+    "p95_mm": 32.34603506687429,
+    "max_mm": 33.78399565555871
+  },
+  "nearest_boundary_pairing": {
+    "mean_mm": 16.80572227353309,
+    "median_mm": 16.53975344374662,
+    "max_mm": 33.78399565555871
+  },
+  "segment_length_ratio": {
+    "min": 0.9382288881209608,
+    "median": 1.019321065749606,
+    "max": 1.4020589222496969,
+    "segments_over_1_25": 4,
+    "segments_under_0_80": 0
+  },
+  "largest_paired_mismatches": [
+    {
+      "target_id": 3,
+      "mica_boundary_vertex_id": 3272,
+      "paired_distance_mm": 33.78399565555871,
+      "nearest_mica_boundary_id": 3,
+      "nearest_mica_distance_mm": 33.78399565555871,
+      "mica_segment_length_mm": 21.969440039954687,
+      "optimized_segment_length_mm": 30.80244942484821,
+      "segment_length_ratio": 1.4020589222496969
+    },
+    {
+      "target_id": 4,
+      "mica_boundary_vertex_id": 3273,
+      "paired_distance_mm": 33.08998398971177,
+      "nearest_mica_boundary_id": 4,
+      "nearest_mica_distance_mm": 33.08998398971177,
+      "mica_segment_length_mm": 18.915653940236425,
+      "optimized_segment_length_mm": 24.673078163726537,
+      "segment_length_ratio": 1.3043735226749529
+    },
+    {
+      "target_id": 5,
+      "mica_boundary_vertex_id": 3229,
+      "paired_distance_mm": 31.43676416118405,
+      "nearest_mica_boundary_id": 5,
+      "nearest_mica_distance_mm": 31.43676416118405,
+      "mica_segment_length_mm": 17.556081347027853,
+      "optimized_segment_length_mm": 21.517770057156913,
+      "segment_length_ratio": 1.2256590540804115
+    },
+    {
+      "target_id": 6,
+      "mica_boundary_vertex_id": 3228,
+      "paired_distance_mm": 30.793812972376056,
+      "nearest_mica_boundary_id": 6,
+      "nearest_mica_distance_mm": 30.793812972376056,
+      "mica_segment_length_mm": 17.815996470439703,
+      "optimized_segment_length_mm": 19.508023863609896,
+      "segment_length_ratio": 1.0949723691278006
+    },
+    {
+      "target_id": 7,
+      "mica_boundary_vertex_id": 3261,
+      "paired_distance_mm": 30.416677272301488,
+      "nearest_mica_boundary_id": 7,
+      "nearest_mica_distance_mm": 30.416677272301488,
+      "mica_segment_length_mm": 22.120814394483137,
+      "optimized_segment_length_mm": 22.865834214094974,
+      "segment_length_ratio": 1.033679583686469
+    },
+    {
+      "target_id": 8,
+      "mica_boundary_vertex_id": 3260,
+      "paired_distance_mm": 29.324789300269305,
+      "nearest_mica_boundary_id": 8,
+      "nearest_mica_distance_mm": 29.324789300269305,
+      "mica_segment_length_mm": 21.18426737825771,
+      "optimized_segment_length_mm": 20.265405949997426,
+      "segment_length_ratio": 0.9566252912194946
+    },
+    {
+      "target_id": 2,
+      "mica_boundary_vertex_id": 3226,
+      "paired_distance_mm": 27.748406998823025,
+      "nearest_mica_boundary_id": 2,
+      "nearest_mica_distance_mm": 27.748406998823025,
+      "mica_segment_length_mm": 26.951570857419547,
+      "optimized_segment_length_mm": 36.775210389645444,
+      "segment_length_ratio": 1.3644922807726263
+    },
+    {
+      "target_id": 9,
+      "mica_boundary_vertex_id": 3248,
+      "paired_distance_mm": 26.11496973905946,
+      "nearest_mica_boundary_id": 9,
+      "nearest_mica_distance_mm": 26.11496973905946,
+      "mica_segment_length_mm": 21.478447032583947,
+      "optimized_segment_length_mm": 22.109738752719007,
+      "segment_length_ratio": 1.029391869867377
+    },
+    {
+      "target_id": 10,
+      "mica_boundary_vertex_id": 3359,
+      "paired_distance_mm": 25.079579620879308,
+      "nearest_mica_boundary_id": 10,
+      "nearest_mica_distance_mm": 25.079579620879308,
+      "mica_segment_length_mm": 21.801071842582626,
+      "optimized_segment_length_mm": 22.878038516470998,
+      "segment_length_ratio": 1.049399712163913
+    },
+    {
+      "target_id": 11,
+      "mica_boundary_vertex_id": 3360,
+      "paired_distance_mm": 21.117471214677174,
+      "nearest_mica_boundary_id": 11,
+      "nearest_mica_distance_mm": 21.117471214677174,
+      "mica_segment_length_mm": 18.12964368819549,
+      "optimized_segment_length_mm": 18.68604241090594,
+      "segment_length_ratio": 1.0306899976789246
+    }
+  ]
+}

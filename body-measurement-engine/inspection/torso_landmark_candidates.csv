@@ -1,0 +1,2 @@
+fraction,offset_cm,perimeter_cm,smoothed_perimeter_cm,width_cm,depth_cm,smoothed_width_cm,smoothed_depth_cm,geometric_extremum,anatomical_label
+0.5,25.860163369645168,86.58083824602589,86.70935170424957,23.260548039856996,30.361612455831313,23.2590788264039,30.46016453974474,MINIMUM,UNVALIDATED

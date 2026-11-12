@@ -1,0 +1,1345 @@
+{
+  "MHR_face_count": 36874,
+  "MHR_connected_component_count": 1,
+  "unique_projected_triangle_count": 30,
+  "projected_triangle_ids": [
+    11425,
+    11427,
+    11431,
+    11434,
+    11438,
+    11442,
+    11446,
+    11450,
+    11452,
+    11472,
+    11474,
+    11486,
+    11542,
+    11556,
+    11567,
+    11622,
+    11623,
+    11630,
+    11632,
+    11634,
+    11637,
+    11658,
+    11738,
+    11741,
+    11743,
+    11745,
+    11796,
+    11943,
+    11952,
+    12121
+  ],
+  "projected_triangle_occurrences": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "projected_face_component_ids": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "consecutive_triangle_adjacency_count": 3,
+  "consecutive_triangle_pair_count": 30,
+  "consecutive_triangle_adjacency_ratio": 0.1,
+  "projection_distance_mean_mm": 16.724725808913256,
+  "projection_distance_p95_mm": 32.21175189153418,
+  "nearest_joint_distance_mean_mm": 87.56479032029611,
+  "nearest_facial_landmark_distance_mean_mm": 148.8861199632806,
+  "normal_alignment_mean": -0.13333333333333333,
+  "normal_alignment_min": -1.0000000000000002,
+  "normal_alignment_max": 1.0000000000000002,
+  "consecutive_pairs": [
+    {
+      "point_a": 0,
+      "point_b": 1,
+      "triangle_a": 11442,
+      "triangle_b": 11446,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 33.8452718612606,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 1,
+      "point_b": 2,
+      "triangle_a": 11446,
+      "triangle_b": 11450,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 43.726326379073306,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 2,
+      "point_b": 3,
+      "triangle_a": 11450,
+      "triangle_b": 11452,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 21.323297052147876,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 3,
+      "point_b": 4,
+      "triangle_a": 11452,
+      "triangle_b": 11623,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 48.3233798995202,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 4,
+      "point_b": 5,
+      "triangle_a": 11623,
+      "triangle_b": 11622,
+      "same_triangle_or_adjacent": true,
+      "center_distance_mm": 9.792454715531989,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 5,
+      "point_b": 6,
+      "triangle_a": 11622,
+      "triangle_b": 11738,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 29.946948013412953,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 6,
+      "point_b": 7,
+      "triangle_a": 11738,
+      "triangle_b": 11741,
+      "same_triangle_or_adjacent": true,
+      "center_distance_mm": 17.73239529171448,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 7,
+      "point_b": 8,
+      "triangle_a": 11741,
+      "triangle_b": 11743,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 25.291675304933626,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 8,
+      "point_b": 9,
+      "triangle_a": 11743,
+      "triangle_b": 11745,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 26.298176188041932,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 9,
+      "point_b": 10,
+      "triangle_a": 11745,
+      "triangle_b": 11630,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 13.418436862925375,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 10,
+      "point_b": 11,
+      "triangle_a": 11630,
+      "triangle_b": 11632,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 33.45963047473921,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 11,
+      "point_b": 12,
+      "triangle_a": 11632,
+      "triangle_b": 11634,
+      "same_triangle_or_adjacent": true,
+      "center_distance_mm": 18.05159401502617,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 12,
+      "point_b": 13,
+      "triangle_a": 11634,
+      "triangle_b": 11637,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 26.45700552864636,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 13,
+      "point_b": 14,
+      "triangle_a": 11637,
+      "triangle_b": 11542,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 16.106872337882518,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 14,
+      "point_b": 15,
+      "triangle_a": 11542,
+      "triangle_b": 11472,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 29.253033815334074,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 15,
+      "point_b": 16,
+      "triangle_a": 11472,
+      "triangle_b": 11474,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 28.184513657429147,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 16,
+      "point_b": 17,
+      "triangle_a": 11474,
+      "triangle_b": 11556,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 29.67580766150461,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 17,
+      "point_b": 18,
+      "triangle_a": 11556,
+      "triangle_b": 11658,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 26.416485825423685,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 18,
+      "point_b": 19,
+      "triangle_a": 11658,
+      "triangle_b": 11943,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 33.44376560006115,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 19,
+      "point_b": 20,
+      "triangle_a": 11943,
+      "triangle_b": 12121,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 23.91302198439058,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 20,
+      "point_b": 21,
+      "triangle_a": 12121,
+      "triangle_b": 11952,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 26.31344372142225,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 21,
+      "point_b": 22,
+      "triangle_a": 11952,
+      "triangle_b": 11796,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 16.72149102593487,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 22,
+      "point_b": 23,
+      "triangle_a": 11796,
+      "triangle_b": 11567,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 19.078058646630243,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 23,
+      "point_b": 24,
+      "triangle_a": 11567,
+      "triangle_b": 11486,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 11.346368615163856,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 24,
+      "point_b": 25,
+      "triangle_a": 11486,
+      "triangle_b": 11425,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 22.88544407491523,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 25,
+      "point_b": 26,
+      "triangle_a": 11425,
+      "triangle_b": 11427,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 15.618436643285532,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 26,
+      "point_b": 27,
+      "triangle_a": 11427,
+      "triangle_b": 11431,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 22.777100613254643,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 27,
+      "point_b": 28,
+      "triangle_a": 11431,
+      "triangle_b": 11434,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 20.136357984379213,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 28,
+      "point_b": 29,
+      "triangle_a": 11434,
+      "triangle_b": 11438,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 27.199035357437335,
+      "same_connected_component": true
+    },
+    {
+      "point_a": 29,
+      "point_b": 0,
+      "triangle_a": 11438,
+      "triangle_b": 11442,
+      "same_triangle_or_adjacent": false,
+      "center_distance_mm": 29.46273734510711,
+      "same_connected_component": true
+    }
+  ],
+  "per_point": [
+    {
+      "boundary_point": 0,
+      "mica_vertex_id": 3218,
+      "mhr_triangle_id": 11442,
+      "mhr_triangle_vertices": [
+        5885,
+        6013,
+        6012
+      ],
+      "mhr_triangle_center": [
+        0.08478695154190063,
+        -1.4540849526723225,
+        -0.11529967933893204
+      ],
+      "mhr_triangle_normal": [
+        0.269199333476321,
+        -0.4376865700727605,
+        -0.8578823842659592
+      ],
+      "projected_point": [
+        0.08444586615775325,
+        -1.4535296916279252,
+        -0.11569000121315352
+      ],
+      "projection_distance_mm": 8.539298789104972,
+      "nearest_joint_id": 74,
+      "nearest_joint_distance_mm": 93.48989356415737,
+      "nearest_facial_landmark_id": 173,
+      "nearest_facial_landmark_distance_mm": 125.58945309568412,
+      "normal_alignment": -0.9999999999999999,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 1,
+      "mica_vertex_id": 3219,
+      "mhr_triangle_id": 11446,
+      "mhr_triangle_vertices": [
+        5883,
+        6011,
+        6010
+      ],
+      "mhr_triangle_center": [
+        0.09608428180217743,
+        -1.4809192419052124,
+        -0.09804297983646393
+      ],
+      "mhr_triangle_normal": [
+        0.3583473142612858,
+        -0.47350544555203244,
+        -0.8045991519970017
+      ],
+      "projected_point": [
+        0.09714019545819474,
+        -1.47560229173905,
+        -0.10070172118533506
+      ],
+      "projection_distance_mm": 16.4231079617294,
+      "nearest_joint_id": 75,
+      "nearest_joint_distance_mm": 97.43663635696127,
+      "nearest_facial_landmark_id": 172,
+      "nearest_facial_landmark_distance_mm": 115.14855759520485,
+      "normal_alignment": -0.9999999999999998,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 2,
+      "mica_vertex_id": 3226,
+      "mhr_triangle_id": 11450,
+      "mhr_triangle_vertices": [
+        6009,
+        6008,
+        5880
+      ],
+      "mhr_triangle_center": [
+        0.0928177461028099,
+        -1.5082757472991943,
+        -0.0640879658361276
+      ],
+      "mhr_triangle_normal": [
+        0.1992236473186269,
+        -0.9096556666289922,
+        -0.3644674286117032
+      ],
+      "projected_point": [
+        0.09626508075070489,
+        -1.5043852124970778,
+        -0.07191378571184483
+      ],
+      "projection_distance_mm": 27.5484301011813,
+      "nearest_joint_id": 75,
+      "nearest_joint_distance_mm": 104.60409716086828,
+      "nearest_facial_landmark_id": 172,
+      "nearest_facial_landmark_distance_mm": 110.28969408034793,
+      "normal_alignment": -0.9999999999999999,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 3,
+      "mica_vertex_id": 3272,
+      "mhr_triangle_id": 11452,
+      "mhr_triangle_vertices": [
+        6007,
+        6006,
+        5880
+      ],
+      "mhr_triangle_center": [
+        0.08652154107888539,
+        -1.5140403906504314,
+        -0.04454801479975382
+      ],
+      "mhr_triangle_normal": [
+        0.20437132523787196,
+        -0.9747071155569165,
+        -0.09043450836507062
+      ],
+      "projected_point": [
+        0.0832483911950465,
+        -1.5149369955726917,
+        -0.04228130022570393
+      ],
+      "projection_distance_mm": 33.316674063551524,
+      "nearest_joint_id": 75,
+      "nearest_joint_distance_mm": 119.79277433686349,
+      "nearest_facial_landmark_id": 164,
+      "nearest_facial_landmark_distance_mm": 125.00485999948447,
+      "normal_alignment": -1.0000000000000002,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 4,
+      "mica_vertex_id": 3273,
+      "mhr_triangle_id": 11623,
+      "mhr_triangle_vertices": [
+        6245,
+        6127,
+        6128
+      ],
+      "mhr_triangle_center": [
+        0.0545176366964976,
+        -1.5089606841405232,
+        -0.008699782891198993
+      ],
+      "mhr_triangle_normal": [
+        0.005135463817285205,
+        -0.9030148754442495,
+        0.42957858621885203
+      ],
+      "projected_point": [
+        0.060374931590261936,
+        -1.5097995613160622,
+        -0.010533204107812132
+      ],
+      "projection_distance_mm": 32.86502030004596,
+      "nearest_joint_id": 112,
+      "nearest_joint_distance_mm": 131.49888323012823,
+      "nearest_facial_landmark_id": 163,
+      "nearest_facial_landmark_distance_mm": 154.11741366685968,
+      "normal_alignment": -1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 5,
+      "mica_vertex_id": 3229,
+      "mhr_triangle_id": 11622,
+      "mhr_triangle_vertices": [
+        6245,
+        6126,
+        6127
+      ],
+      "mhr_triangle_center": [
+        0.04699981212615967,
+        -1.5057811737060547,
+        -0.0032900512451305985
+      ],
+      "mhr_triangle_normal": [
+        -0.03696399939523057,
+        -0.8348037709397558,
+        0.549305312893907
+      ],
+      "projected_point": [
+        0.042115507885235666,
+        -1.5031327929925278,
+        0.0004061350830742701
+      ],
+      "projection_distance_mm": 31.41331272557534,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 125.39067610296212,
+      "nearest_facial_landmark_id": 163,
+      "nearest_facial_landmark_distance_mm": 168.87873562806365,
+      "normal_alignment": -1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 6,
+      "mica_vertex_id": 3228,
+      "mhr_triangle_id": 11738,
+      "mhr_triangle_vertices": [
+        6125,
+        5979,
+        5980
+      ],
+      "mhr_triangle_center": [
+        0.023152664303779602,
+        -1.492951234181722,
+        0.009497672862683734
+      ],
+      "mhr_triangle_normal": [
+        -0.12963049489777526,
+        -0.6999029997107206,
+        0.702375772495388
+      ],
+      "projected_point": [
+        0.022169740681892917,
+        -1.4952850166149496,
+        0.00699069829124578
+      ],
+      "projection_distance_mm": 30.697008485916196,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 118.03319173607463,
+      "nearest_facial_landmark_id": 164,
+      "nearest_facial_landmark_distance_mm": 182.40446265923578,
+      "normal_alignment": -1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 7,
+      "mica_vertex_id": 3261,
+      "mhr_triangle_id": 11741,
+      "mhr_triangle_vertices": [
+        5979,
+        5873,
+        5980
+      ],
+      "mhr_triangle_center": [
+        0.0058299268906315165,
+        -1.493148644765218,
+        0.005713278544135392
+      ],
+      "mhr_triangle_normal": [
+        -0.16157822999104574,
+        -0.6945735009355426,
+        0.7010421723342358
+      ],
+      "projected_point": [
+        0.003584378867847428,
+        -1.4936383030187614,
+        0.00471057806469567
+      ],
+      "projection_distance_mm": 30.365538763546343,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 109.79201582924377,
+      "nearest_facial_landmark_id": 164,
+      "nearest_facial_landmark_distance_mm": 186.83421955730145,
+      "normal_alignment": -1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 8,
+      "mica_vertex_id": 3260,
+      "mhr_triangle_id": 11743,
+      "mhr_triangle_vertices": [
+        5872,
+        5766,
+        5873
+      ],
+      "mhr_triangle_center": [
+        -0.018992017023265362,
+        -1.4887603521347046,
+        0.0036437791228915253
+      ],
+      "mhr_triangle_normal": [
+        -0.19821433173658803,
+        -0.6613407024954765,
+        0.7234221132347334
+      ],
+      "projected_point": [
+        -0.019241498367103278,
+        -1.489986561158846,
+        0.00245444208226063
+      ],
+      "projection_distance_mm": 29.23474232616974,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 103.24326757678432,
+      "nearest_facial_landmark_id": 164,
+      "nearest_facial_landmark_distance_mm": 195.80196780640836,
+      "normal_alignment": -1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 9,
+      "mica_vertex_id": 3248,
+      "mhr_triangle_id": 11745,
+      "mhr_triangle_vertices": [
+        6937,
+        5766,
+        5765
+      ],
+      "mhr_triangle_center": [
+        -0.04451210672656695,
+        -1.4824107090632122,
+        0.003610234862814347
+      ],
+      "mhr_triangle_normal": [
+        -0.09303854358562849,
+        -0.6600420877923974,
+        0.7454450159133925
+      ],
+      "projected_point": [
+        -0.037038812757463825,
+        -1.4877442261336018,
+        -0.00017950320697781783
+      ],
+      "projection_distance_mm": 26.114978761808416,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 101.07811010879757,
+      "nearest_facial_landmark_id": 190,
+      "nearest_facial_landmark_distance_mm": 200.03224181481949,
+      "normal_alignment": -0.9999999999999999,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 10,
+      "mica_vertex_id": 3359,
+      "mhr_triangle_id": 11630,
+      "mhr_triangle_vertices": [
+        5767,
+        5766,
+        6936
+      ],
+      "mhr_triangle_center": [
+        -0.043755472948153816,
+        -1.492508331934611,
+        -0.005194307460139195
+      ],
+      "mhr_triangle_normal": [
+        -0.09461166679822944,
+        -0.6528439956049389,
+        0.7515606096039357
+      ],
+      "projected_point": [
+        -0.05805068171946928,
+        -1.4892941658439067,
+        -0.004201898471989158
+      ],
+      "projection_distance_mm": 25.070736311232558,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 103.70833886014067,
+      "nearest_facial_landmark_id": 190,
+      "nearest_facial_landmark_distance_mm": 191.29794027855183,
+      "normal_alignment": -1.0000000000000002,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 11,
+      "mica_vertex_id": 3360,
+      "mhr_triangle_id": 11632,
+      "mhr_triangle_vertices": [
+        7041,
+        7040,
+        6935
+      ],
+      "mhr_triangle_center": [
+        -0.07601979374885559,
+        -1.4952958822250366,
+        -0.013607989065349102
+      ],
+      "mhr_triangle_normal": [
+        -0.16519949906727652,
+        -0.7422904194035551,
+        0.6493951484032007
+      ],
+      "projected_point": [
+        -0.0804886920682578,
+        -1.492541620322948,
+        -0.01159657511821285
+      ],
+      "projection_distance_mm": 21.11441572325683,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 109.58874852866455,
+      "nearest_facial_landmark_id": 190,
+      "nearest_facial_landmark_distance_mm": 180.82113818302017,
+      "normal_alignment": -1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 12,
+      "mica_vertex_id": 3329,
+      "mhr_triangle_id": 11634,
+      "mhr_triangle_vertices": [
+        7040,
+        7041,
+        7167
+      ],
+      "mhr_triangle_center": [
+        -0.093718687693278,
+        -1.492078423500061,
+        -0.015110373497009277
+      ],
+      "mhr_triangle_normal": [
+        -0.21168076256377236,
+        -0.7444719863135238,
+        0.6332082724939846
+      ],
+      "projected_point": [
+        -0.0981393030451598,
+        -1.4922589801588309,
+        -0.016800462918723343
+      ],
+      "projection_distance_mm": 16.112209877212255,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 116.60477886089073,
+      "nearest_facial_landmark_id": 190,
+      "nearest_facial_landmark_distance_mm": 176.50700185807892,
+      "normal_alignment": -1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 13,
+      "mica_vertex_id": 3330,
+      "mhr_triangle_id": 11637,
+      "mhr_triangle_vertices": [
+        7290,
+        7166,
+        7167
+      ],
+      "mhr_triangle_center": [
+        -0.11849855879942577,
+        -1.4911492268244426,
+        -0.024333590020736057
+      ],
+      "mhr_triangle_normal": [
+        -0.252573925338825,
+        -0.8200108695942055,
+        0.5136035299589482
+      ],
+      "projected_point": [
+        -0.11330503657027774,
+        -1.494387375023473,
+        -0.026949554176821537
+      ],
+      "projection_distance_mm": 11.239516702013686,
+      "nearest_joint_id": 110,
+      "nearest_joint_distance_mm": 122.46438854342512,
+      "nearest_facial_landmark_id": 190,
+      "nearest_facial_landmark_distance_mm": 168.31033983986126,
+      "normal_alignment": -0.9999999999999999,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 14,
+      "mica_vertex_id": 3372,
+      "mhr_triangle_id": 11542,
+      "mhr_triangle_vertices": [
+        7166,
+        7289,
+        7288
+      ],
+      "mhr_triangle_center": [
+        -0.11951052397489548,
+        -1.4974168141682942,
+        -0.039136448254187904
+      ],
+      "mhr_triangle_normal": [
+        -0.24662475357852812,
+        -0.9168323736024859,
+        0.31399781788535047
+      ],
+      "projected_point": [
+        -0.12658668090397368,
+        -1.4963896760255937,
+        -0.04169519838480366
+      ],
+      "projection_distance_mm": 6.8130318877855816,
+      "nearest_joint_id": 112,
+      "nearest_joint_distance_mm": 127.09774861500628,
+      "nearest_facial_landmark_id": 198,
+      "nearest_facial_landmark_distance_mm": 157.52643545454248,
+      "normal_alignment": -0.9999999999999998,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 15,
+      "mica_vertex_id": 3371,
+      "mhr_triangle_id": 11472,
+      "mhr_triangle_vertices": [
+        7288,
+        7287,
+        7141
+      ],
+      "mhr_triangle_center": [
+        -0.13214741150538126,
+        -1.497505823771159,
+        -0.06551903982957204
+      ],
+      "mhr_triangle_normal": [
+        -0.19274429089624784,
+        -0.9784452233574208,
+        -0.07412545592405946
+      ],
+      "projected_point": [
+        -0.13774350281066505,
+        -1.496698906838737,
+        -0.06161902156122504
+      ],
+      "projection_distance_mm": 2.6322439526632864,
+      "nearest_joint_id": 69,
+      "nearest_joint_distance_mm": 127.36691678840509,
+      "nearest_facial_landmark_id": 198,
+      "nearest_facial_landmark_distance_mm": 145.07264144039303,
+      "normal_alignment": -1.0000000000000002,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 16,
+      "mica_vertex_id": 3327,
+      "mhr_triangle_id": 11474,
+      "mhr_triangle_vertices": [
+        7286,
+        7285,
+        7141
+      ],
+      "mhr_triangle_center": [
+        -0.15125161409378052,
+        -1.4882514079411824,
+        -0.08405959109465282
+      ],
+      "mhr_triangle_normal": [
+        -0.34060850528292685,
+        -0.9031361349246607,
+        -0.26140192792379185
+      ],
+      "projected_point": [
+        -0.14577802513637392,
+        -1.4899013101186236,
+        -0.08549135053403419
+      ],
+      "projection_distance_mm": 2.9908665343111984,
+      "nearest_joint_id": 69,
+      "nearest_joint_distance_mm": 112.17878385832198,
+      "nearest_facial_landmark_id": 198,
+      "nearest_facial_landmark_distance_mm": 136.25158739886558,
+      "normal_alignment": 0.9999999999999999,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 17,
+      "mica_vertex_id": 3322,
+      "mhr_triangle_id": 11556,
+      "mhr_triangle_vertices": [
+        7139,
+        7140,
+        7284
+      ],
+      "mhr_triangle_center": [
+        -0.1382021109263102,
+        -1.4799830913543701,
+        -0.10939728965361913
+      ],
+      "mhr_triangle_normal": [
+        -0.19998268625840582,
+        -0.7439886710443856,
+        -0.6375639438946347
+      ],
+      "projected_point": [
+        -0.1423157746964555,
+        -1.4787613757086595,
+        -0.10953261893212526
+      ],
+      "projection_distance_mm": 2.629265188233231,
+      "nearest_joint_id": 69,
+      "nearest_joint_distance_mm": 105.17622292268824,
+      "nearest_facial_landmark_id": 198,
+      "nearest_facial_landmark_distance_mm": 130.31135501648745,
+      "normal_alignment": 1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 18,
+      "mica_vertex_id": 3321,
+      "mhr_triangle_id": 11658,
+      "mhr_triangle_vertices": [
+        7283,
+        7282,
+        7138
+      ],
+      "mhr_triangle_center": [
+        -0.13529724876085916,
+        -1.4597796201705933,
+        -0.12616667399803796
+      ],
+      "mhr_triangle_normal": [
+        -0.16877538244634097,
+        -0.449935084979308,
+        -0.876968237500512
+      ],
+      "projected_point": [
+        -0.13093377966356476,
+        -1.4600860057371967,
+        -0.1268492443855911
+      ],
+      "projection_distance_mm": 3.035595120263792,
+      "nearest_joint_id": 69,
+      "nearest_joint_distance_mm": 103.95657550578277,
+      "nearest_facial_landmark_id": 198,
+      "nearest_facial_landmark_distance_mm": 135.73740318012912,
+      "normal_alignment": 1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 19,
+      "mica_vertex_id": 3355,
+      "mhr_triangle_id": 11943,
+      "mhr_triangle_vertices": [
+        7136,
+        7281,
+        7280
+      ],
+      "mhr_triangle_center": [
+        -0.11550989498694737,
+        -1.4363263845443726,
+        -0.13946674267450967
+      ],
+      "mhr_triangle_normal": [
+        -0.08433118391043051,
+        -0.4413056949663851,
+        -0.8933854347427549
+      ],
+      "projected_point": [
+        -0.11564578172064786,
+        -1.438922735849197,
+        -0.13817139571553863
+      ],
+      "projection_distance_mm": 8.149149827256398,
+      "nearest_joint_id": 38,
+      "nearest_joint_distance_mm": 93.2353310123948,
+      "nearest_facial_landmark_id": 199,
+      "nearest_facial_landmark_distance_mm": 146.2290462754644,
+      "normal_alignment": 1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 20,
+      "mica_vertex_id": 3354,
+      "mhr_triangle_id": 12121,
+      "mhr_triangle_vertices": [
+        7279,
+        7134,
+        7135
+      ],
+      "mhr_triangle_center": [
+        -0.09531643489996593,
+        -1.4254649480183919,
+        -0.14625540872414908
+      ],
+      "mhr_triangle_normal": [
+        -0.013254654093371471,
+        -0.48665615136133683,
+        -0.8734930477611351
+      ],
+      "projected_point": [
+        -0.09611858857219498,
+        -1.4231488547634918,
+        -0.14753362011121185
+      ],
+      "projection_distance_mm": 12.209920004574458,
+      "nearest_joint_id": 38,
+      "nearest_joint_distance_mm": 69.38741936538315,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 145.11535659426661,
+      "normal_alignment": 0.9999999999999999,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 21,
+      "mica_vertex_id": 3356,
+      "mhr_triangle_id": 11952,
+      "mhr_triangle_vertices": [
+        7132,
+        7133,
+        7277
+      ],
+      "mhr_triangle_center": [
+        -0.07274922728538513,
+        -1.4129561980565388,
+        -0.15141773720582327
+      ],
+      "mhr_triangle_normal": [
+        0.06315371083723706,
+        -0.34531507352048996,
+        -0.9363594976327337
+      ],
+      "projected_point": [
+        -0.07520048496368288,
+        -1.4139595852661655,
+        -0.15121303088315174
+      ],
+      "projection_distance_mm": 16.346824903425812,
+      "nearest_joint_id": 38,
+      "nearest_joint_distance_mm": 48.764047538648825,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 135.69422389578514,
+      "normal_alignment": 1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 22,
+      "mica_vertex_id": 3357,
+      "mhr_triangle_id": 11796,
+      "mhr_triangle_vertices": [
+        7276,
+        7275,
+        7131
+      ],
+      "mhr_triangle_center": [
+        -0.05845630541443825,
+        -1.4044677416483562,
+        -0.1532251536846161
+      ],
+      "mhr_triangle_normal": [
+        0.07987112694617199,
+        -0.2942550819817253,
+        -0.9523836148360998
+      ],
+      "projected_point": [
+        -0.05554547604109453,
+        -1.4073810623538008,
+        -0.1520809187057266
+      ],
+      "projection_distance_mm": 19.213483601982396,
+      "nearest_joint_id": 38,
+      "nearest_joint_distance_mm": 32.432838747681764,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 130.5135651640507,
+      "normal_alignment": 1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 23,
+      "mica_vertex_id": 3379,
+      "mhr_triangle_id": 11567,
+      "mhr_triangle_vertices": [
+        7274,
+        7129,
+        7130
+      ],
+      "mhr_triangle_center": [
+        -0.03957668443520864,
+        -1.4020378192265828,
+        -0.1519493361314138
+      ],
+      "mhr_triangle_normal": [
+        0.14974490806274252,
+        -0.27830799980045556,
+        -0.9487471316195639
+      ],
+      "projected_point": [
+        -0.04020450463391457,
+        -1.403577338513973,
+        -0.15159682106765632
+      ],
+      "projection_distance_mm": 16.785470467732956,
+      "nearest_joint_id": 38,
+      "nearest_joint_distance_mm": 24.89902669271201,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 128.61170650661896,
+      "normal_alignment": 0.9999999999999998,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 24,
+      "mica_vertex_id": 3285,
+      "mhr_triangle_id": 11486,
+      "mhr_triangle_vertices": [
+        7020,
+        7129,
+        7128
+      ],
+      "mhr_triangle_center": [
+        -0.02840840754409631,
+        -1.4003984530766804,
+        -0.15079948802789053
+      ],
+      "mhr_triangle_normal": [
+        0.15425215969369585,
+        -0.33181016284244513,
+        -0.9306493899768594
+      ],
+      "projected_point": [
+        -0.02583378320107188,
+        -1.4002328662451622,
+        -0.15043178997160175
+      ],
+      "projection_distance_mm": 14.873147141744969,
+      "nearest_joint_id": 38,
+      "nearest_joint_distance_mm": 25.53655403606717,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 128.9430792514426,
+      "normal_alignment": 1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 25,
+      "mica_vertex_id": 3289,
+      "mhr_triangle_id": 11425,
+      "mhr_triangle_vertices": [
+        5790,
+        5682,
+        5683
+      ],
+      "mhr_triangle_center": [
+        -0.005696814546051125,
+        -1.398272713025411,
+        -0.14895332356293997
+      ],
+      "mhr_triangle_normal": [
+        0.036252011376053425,
+        -0.3269485548758353,
+        -0.9443465646338708
+      ],
+      "projected_point": [
+        -0.008978947781666077,
+        -1.4007237496349176,
+        -0.148230729791134
+      ],
+      "projection_distance_mm": 16.72611331865617,
+      "nearest_joint_id": 74,
+      "nearest_joint_distance_mm": 34.47900187934199,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 129.04893984941154,
+      "normal_alignment": 1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 26,
+      "mica_vertex_id": 3258,
+      "mhr_triangle_id": 11427,
+      "mhr_triangle_vertices": [
+        5789,
+        5893,
+        5892
+      ],
+      "mhr_triangle_center": [
+        0.008914937847293913,
+        -1.4033414125442505,
+        -0.14677604536215463
+      ],
+      "mhr_triangle_normal": [
+        -0.0038504517915783736,
+        -0.33976696194960393,
+        -0.9405017733043022
+      ],
+      "projected_point": [
+        0.008388446005913586,
+        -1.403749065463061,
+        -0.14662662063038157
+      ],
+      "projection_distance_mm": 17.899776790458517,
+      "nearest_joint_id": 74,
+      "nearest_joint_distance_mm": 24.755869922732302,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 129.33440655813249,
+      "normal_alignment": 0.9999999999999998,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 27,
+      "mica_vertex_id": 3257,
+      "mhr_triangle_id": 11431,
+      "mhr_triangle_vertices": [
+        5891,
+        6018,
+        5890
+      ],
+      "mhr_triangle_center": [
+        0.03012385219335556,
+        -1.4108093579610188,
+        -0.14314175645510355
+      ],
+      "mhr_triangle_normal": [
+        0.0891238667057854,
+        -0.33143182042062364,
+        -0.9392602859676762
+      ],
+      "projected_point": [
+        0.0269465065553522,
+        -1.4105368953174946,
+        -0.1435393886393225
+      ],
+      "projection_distance_mm": 12.822247063458274,
+      "nearest_joint_id": 74,
+      "nearest_joint_distance_mm": 27.829708477362367,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 131.18017052337223,
+      "normal_alignment": 1.0,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 28,
+      "mica_vertex_id": 3255,
+      "mhr_triangle_id": 11434,
+      "mhr_triangle_vertices": [
+        5889,
+        6017,
+        6016
+      ],
+      "mhr_triangle_center": [
+        0.04834071174263954,
+        -1.418065865834554,
+        -0.13856332500775656
+      ],
+      "mhr_triangle_normal": [
+        0.08770841653926531,
+        -0.3487773171458839,
+        -0.9330925016913889
+      ],
+      "projected_point": [
+        0.04912306437116856,
+        -1.419813240162408,
+        -0.13783664095541126
+      ],
+      "projection_distance_mm": 6.035590504950706,
+      "nearest_joint_id": 74,
+      "nearest_joint_distance_mm": 45.14495993619711,
+      "nearest_facial_landmark_id": 7,
+      "nearest_facial_landmark_distance_mm": 138.17710311154121,
+      "normal_alignment": 1.0000000000000002,
+      "face_component": 0
+    },
+    {
+      "boundary_point": 29,
+      "mica_vertex_id": 3256,
+      "mhr_triangle_id": 11438,
+      "mhr_triangle_vertices": [
+        5887,
+        6015,
+        6014
+      ],
+      "mhr_triangle_center": [
+        0.06823131069540977,
+        -1.434151331583659,
+        -0.1293216049671173
+      ],
+      "mhr_triangle_normal": [
+        0.14817826507415569,
+        -0.44460995330470904,
+        -0.883382811233045
+      ],
+      "projected_point": [
+        0.06895280115146604,
+        -1.4335846470446665,
+        -0.12948579695787094
+      ],
+      "projection_distance_mm": 2.5240570675553258,
+      "nearest_joint_id": 74,
+      "nearest_joint_distance_mm": 67.97690351419513,
+      "nearest_facial_landmark_id": 173,
+      "nearest_facial_landmark_distance_mm": 137.79855261499182,
+      "normal_alignment": -1.0,
+      "face_component": 0
+    }
+  ]
+}

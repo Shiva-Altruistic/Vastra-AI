@@ -1,0 +1,60 @@
+{
+  "status": "FULL_FACE_SURFACE_ALIGNMENT_DIAGNOSTIC",
+  "read_only": true,
+  "sample_count_per_surface": 30000,
+  "mhr_selected_region": {
+    "vertices": 3153,
+    "faces": 6126,
+    "bounds": [
+      [
+        -0.12945588906328478,
+        0.5898204436605232,
+        -2.2042621663224997
+      ],
+      [
+        0.009039027196957677,
+        0.7711803307836311,
+        -2.1317304065835776
+      ]
+    ]
+  },
+  "mica": {
+    "vertices": 5023,
+    "faces": 9976,
+    "connected_components": 3,
+    "bounds": [
+      [
+        -0.2047020216411313,
+        0.510668171722779,
+        -2.408134358364599
+      ],
+      [
+        0.03334804635886869,
+        0.8584209237227791,
+        -2.1308711233645985
+      ]
+    ]
+  },
+  "mica_to_mhr": {
+    "mean_mm": 85.71739346343362,
+    "median_mm": 84.71082761129567,
+    "p95_mm": 181.4334609879553,
+    "p99_mm": 206.72998731375824,
+    "max_mm": 216.5349984171509,
+    "within_5mm_percent": 13.569999999999999,
+    "within_10mm_percent": 16.5,
+    "within_20mm_percent": 21.336666666666666
+  },
+  "mhr_to_mica": {
+    "mean_mm": 2.411289929252942,
+    "median_mm": 2.4084789745944852,
+    "p95_mm": 4.057581034806324,
+    "p99_mm": 4.55735650416535,
+    "max_mm": 5.321324552195064,
+    "within_5mm_percent": 99.96000000000001,
+    "within_10mm_percent": 100.0,
+    "within_20mm_percent": 100.0
+  },
+  "combined_symmetric_mean_mm": 44.064341696343284,
+  "warning": "Nearest-surface distances are approximate sampled diagnostics. They do not prove facial identity, anatomical correspondence, absence of intersections, or valid stitching."
+}

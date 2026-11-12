@@ -1,0 +1,2 @@
+subject_id,height_reading_1_cm,height_reading_2_cm,height_reading_3_cm,actual_height_cm,measurement_method,measured_at,measuring_equipment,measurement_notes,verification_status
+subject_001,175.1,175.3,175.2,175.2,STADIOMETER,2026-11-06,Stadiometer / height scale,Without footwear; standing upright; measured by another person; three physical readings supplied by user.,PENDING_REVIEW

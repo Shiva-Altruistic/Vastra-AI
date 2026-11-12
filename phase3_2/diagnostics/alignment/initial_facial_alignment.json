@@ -1,0 +1,64 @@
+{
+  "image_size": [
+    963,
+    1280
+  ],
+  "mediapipe_points": {
+    "nose": [
+      646.2595272064209,
+      586.6786593198776
+    ],
+    "left_eye": [
+      640.2070951461792,
+      579.6390455961227
+    ],
+    "right_eye": [
+      660.3520321846008,
+      578.5361218452454
+    ]
+  },
+  "mhr_anchor_indices": {
+    "nose": 2767,
+    "left_eye": 1734,
+    "right_eye": 4620,
+    "left_ear": 330,
+    "right_ear": 3120
+  },
+  "mhr_anchor_positions": {
+    "nose": [
+      -0.12429988384246826,
+      0.9014810919761658,
+      -4.255730628967285
+    ],
+    "left_eye": [
+      -0.16591355204582214,
+      0.939019501209259,
+      -4.234711170196533
+    ],
+    "right_eye": [
+      -0.1097753494977951,
+      0.9315059781074524,
+      -4.206029891967773
+    ],
+    "left_ear": [
+      -0.2571147084236145,
+      0.903830349445343,
+      -4.171809196472168
+    ],
+    "right_ear": [
+      -0.11948863416910172,
+      0.8849417567253113,
+      -4.1064252853393555
+    ]
+  },
+  "mediapipe_eye_distance_px": 20.175106668422377,
+  "mediapipe_nose_offset_px": [
+    -4.020036458969116,
+    7.591075599193573
+  ],
+  "mhr_eye_distance": 0.063486747443676,
+  "mhr_nose_eye_mid_distance": 0.05074453726410866,
+  "mediapipe_nose_eye_ratio": 0.42576362998148193,
+  "mhr_nose_eye_ratio": 0.7992933988571167,
+  "warning": "Three anchors are insufficient to validate a full 3D camera pose or identity likeness."
+}

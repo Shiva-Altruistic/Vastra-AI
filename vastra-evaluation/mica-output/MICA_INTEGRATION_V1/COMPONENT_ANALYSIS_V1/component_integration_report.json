@@ -1,0 +1,145 @@
+{
+  "stage": "V3_COMPONENT_AWARE_INTEGRATION_PREPARATION",
+  "source_cut_candidate": "mica_head_surface_cut_candidate_v2.npz",
+  "source_seam": "ordered_seam_correspondence.npz",
+  "coordinate_frame": "SAM-3D exported",
+  "component_count": 4,
+  "total_faces": 9976,
+  "components": [
+    {
+      "component_id": 0,
+      "face_count": 4222,
+      "vertex_count": 2179,
+      "surface_area_m2": 0.17733129006495163,
+      "centroid_export": [
+        -0.06859221278569316,
+        0.7051376225667442,
+        -2.254497588483005
+      ],
+      "bounds_min_export": [
+        -0.2047020216411313,
+        0.510668171722779,
+        -2.408134358364599
+      ],
+      "bounds_max_export": [
+        0.03334804635886869,
+        0.8584209237227791,
+        -2.1418707863645987
+      ],
+      "boundary_edge_count": 136,
+      "boundary_vertex_count": 136,
+      "distance_to_v3_mica_seam_mm": {
+        "mean": 3.1054810817621634,
+        "p95": 5.527944995399685,
+        "max": 7.121716296615196
+      },
+      "distance_to_mhr_boundary_mm": {
+        "mean": 4.24849425118635,
+        "p95": 6.3422676303601255,
+        "max": 8.133689357947977
+      }
+    },
+    {
+      "component_id": 1,
+      "face_count": 3578,
+      "vertex_count": 1858,
+      "surface_area_m2": 0.02614303061391726,
+      "centroid_export": [
+        -0.05896590717503876,
+        0.6894603073664819,
+        -2.162424524465786
+      ],
+      "bounds_min_export": [
+        -0.13265569764113133,
+        0.5918545967227791,
+        -2.2040642923645986
+      ],
+      "bounds_max_export": [
+        0.013401111358868692,
+        0.7711608417227791,
+        -2.1308711233645985
+      ],
+      "boundary_edge_count": 138,
+      "boundary_vertex_count": 138,
+      "distance_to_v3_mica_seam_mm": {
+        "mean": 3.1056567360260514,
+        "p95": 5.527944995399685,
+        "max": 7.121716296615196
+      },
+      "distance_to_mhr_boundary_mm": {
+        "mean": 4.24865076861882,
+        "p95": 6.3422676303601255,
+        "max": 8.133689357947977
+      }
+    },
+    {
+      "component_id": 2,
+      "face_count": 1088,
+      "vertex_count": 546,
+      "surface_area_m2": 0.002241656614031037,
+      "centroid_export": [
+        -0.024863632262010424,
+        0.7162421472209473,
+        -2.1769879849433535
+      ],
+      "bounds_min_export": [
+        -0.038266516641131315,
+        0.7034141607227791,
+        -2.191832553364599
+      ],
+      "bounds_max_export": [
+        -0.011726225641131315,
+        0.7299840227227792,
+        -2.1643361303645987
+      ],
+      "boundary_edge_count": 0,
+      "boundary_vertex_count": 0,
+      "distance_to_v3_mica_seam_mm": {
+        "mean": 67.05184596644129,
+        "p95": 111.88268057078686,
+        "max": 123.21877030224728
+      },
+      "distance_to_mhr_boundary_mm": {
+        "mean": 66.26778566920217,
+        "p95": 111.71693164924721,
+        "max": 123.92387943214104
+      }
+    },
+    {
+      "component_id": 3,
+      "face_count": 1088,
+      "vertex_count": 546,
+      "surface_area_m2": 0.0022419379296417692,
+      "centroid_export": [
+        -0.09217178194332913,
+        0.7205475847630721,
+        -2.170432076903063
+      ],
+      "bounds_min_export": [
+        -0.10558370964113131,
+        0.707720753722779,
+        -2.1852761983645985
+      ],
+      "bounds_max_export": [
+        -0.07903901064113131,
+        0.7342912877227792,
+        -2.157786088364599
+      ],
+      "boundary_edge_count": 0,
+      "boundary_vertex_count": 0,
+      "distance_to_v3_mica_seam_mm": {
+        "mean": 66.28178722464274,
+        "p95": 112.58406404825651,
+        "max": 123.0413478049169
+      },
+      "distance_to_mhr_boundary_mm": {
+        "mean": 65.55606847504654,
+        "p95": 112.15141997368079,
+        "max": 124.36477771591854
+      }
+    }
+  ],
+  "integration_status": "NOT_STITCHED",
+  "source_assets_modified": false,
+  "next_operation": "Select anatomically valid head components, establish the neck opening, then stitch the MICA and MHR boundaries with topology validation."
+}

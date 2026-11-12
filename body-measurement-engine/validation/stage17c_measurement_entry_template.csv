@@ -1,0 +1,9 @@
+subject_id,measurement_type,predicted_cm,repeat_1_cm,repeat_2_cm,repeat_3_cm,median_reference_cm,measurement_location_notes,measurement_session,measurement_datetime,same_body_state_confirmed,pose,clothing,image_view,collector_id,collector_notes
+subject_001,upper_thigh_right,64.4395,,,,,,,,,,,,,
+subject_001,upper_thigh_left,64.7879,,,,,,,,,,,,,
+subject_001,upper_arm_midpoint_right,32.0952,,,,,,,,,,,,,
+subject_001,upper_arm_midpoint_left,32.3517,,,,,,,,,,,,,
+subject_001,forearm_midpoint_right,22.8109,,,,,,,,,,,,,
+subject_001,forearm_midpoint_left,22.7157,,,,,,,,,,,,,
+subject_001,calf_maximum_right,37.9952,,,,,,,,,,,,,
+subject_001,calf_maximum_left,38.0854,,,,,,,,,,,,,

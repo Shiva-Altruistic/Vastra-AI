@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual Environments
+.venv/
+.venv*/
+venv/
+env/
+**/.venv/
+**/.venv*/
+**/.venv-linux/
+**/.venv-mica/
+
+# Large Pretrained Weights & Checkpoints (>100MB rejected by GitHub)
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.tar
+*.tar.gz
+mica/data/pretrained/
+mica/data/FLAME2023Open/
+
+# Frontend dependencies and builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+*.local
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Transient outputs and job caches
+reconstruction-api/outputs/jobs/
+body-measurement-engine/outputs/api_jobs/
+**/.cache/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,132 @@
+from pathlib import Path
+import sys
+import tempfile
+import logging
+import dataclasses
+
+import numpy as np
+from fastapi import FastAPI, UploadFile, File, Form, HTTPException
+from starlette.concurrency import run_in_threadpool
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+ENGINE_SRC = PROJECT_ROOT / "body-measurement-engine" / "src"
+
+sys.path.insert(0, str(ENGINE_SRC))
+
+from measurement_engine.run import run_engine
+
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
+
+MAX_UPLOAD_SIZE = 25 * 1024 * 1024  # 25 MB
+
+app = FastAPI(
+    title="AI Body Measurement API",
+    description="SAM 3D Body Measurement Service",
+    version="0.2.0",
+)
+
+
+def json_safe(value):
+    if dataclasses.is_dataclass(value):
+        return json_safe(dataclasses.asdict(value))
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, np.generic):
+        return value.item()
+    if isinstance(value, dict):
+        return {str(k): json_safe(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_safe(v) for v in value]
+    if isinstance(value, Path):
+        return str(value)
+    if value is None or isinstance(value, (str, int, float, bool)):
+        return value
+    return str(value)
+
+
+@app.get("/")
+def root():
+    return {
+        "service": "AI Body Measurement API",
+        "status": "running",
+        "version": "0.2.0",
+        "documentation": "/docs",
+    }
+
+
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy",
+        "measurement_engine": "configured",
+    }
+
+
+@app.post("/measure")
+async def measure_body(
+    file: UploadFile = File(...),
+    height_cm: float = Form(...),
+    height_verified: bool = Form(False),
+    height_source: str | None = Form(None),
+):
+    if not file.filename or not file.filename.lower().endswith(".npz"):
+        raise HTTPException(
+            status_code=400,
+            detail="Upload a valid SAM 3D .npz reconstruction file.",
+        )
+
+    if not 50 <= height_cm <= 250:
+        raise HTTPException(
+            status_code=400,
+            detail="Height must be between 50 and 250 cm.",
+        )
+
+    if height_verified and not height_source:
+        raise HTTPException(
+            status_code=400,
+            detail="height_source is required when height_verified is true.",
+        )
+
+    contents = await file.read(MAX_UPLOAD_SIZE + 1)
+
+    if len(contents) > MAX_UPLOAD_SIZE:
+        raise HTTPException(
+            status_code=413,
+            detail="Upload exceeds the 25 MB limit.",
+        )
+
+    try:
+        with tempfile.TemporaryDirectory(prefix="body_measurement_") as temp_dir:
+            temp_path = Path(temp_dir)
+            input_path = temp_path / "input.npz"
+            output_dir = temp_path / "output"
+
+            input_path.write_bytes(contents)
+
+            report = await run_in_threadpool(
+                run_engine,
+                input_path=str(input_path),
+                height_cm=height_cm,
+                output_dir=str(output_dir),
+                height_verified=height_verified,
+                height_source=height_source,
+            )
+
+            return {
+                "status": "success",
+                "filename": file.filename,
+                "height_cm": height_cm,
+                "measurements": json_safe(report),
+            }
+
+    except HTTPException:
+        raise
+    except Exception:
+        logger.exception("Body measurement pipeline failed")
+        raise HTTPException(
+            status_code=500,
+            detail="Measurement pipeline failed. Check the server logs.",
+        )
+    finally:
+        await file.close()

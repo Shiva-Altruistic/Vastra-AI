@@ -1,0 +1,88 @@
+{
+  "version": "V5_MICA_PERSON4_MHR_ANATOMICAL_OVERLAY",
+  "status": "OVERLAY_EXPORTED_REQUIRES_VISUAL_REVIEW",
+  "coordinate_system": "Person 4 native MHR coordinates",
+  "body": {
+    "source": "vastra-evaluation/vastra.npz",
+    "vertices": 18439,
+    "faces": 36874,
+    "bounds": {
+      "min": [
+        -0.3184313178062439,
+        -1.7403241395950317,
+        -0.33440375328063965
+      ],
+      "max": [
+        0.29088959097862244,
+        -0.031030552461743355,
+        0.1584051549434662
+      ],
+      "center": [
+        0.0322852741582593,
+        -1.0440610091518294,
+        -0.13269857637029353
+      ]
+    }
+  },
+  "mica_head": {
+    "source": "vastra-evaluation/mica-output/person4_alignment/mica_head_person4_fresh_aligned.obj",
+    "vertices": 5023,
+    "faces": 9976,
+    "bounds": {
+      "min": [
+        -0.14679674,
+        -1.752939738,
+        -0.291869248
+      ],
+      "max": [
+        0.091255019,
+        -1.405167928,
+        -0.014570137
+      ],
+      "center": [
+        -0.005067263552458707,
+        -1.5972023216360753,
+        -0.2181204474427636
+      ]
+    }
+  },
+  "v4_boundary": {
+    "source": "vastra-evaluation/mica-output/person4_alignment/CONSTRAINED_SURFACE_PATHS_V4/surface_paths_v4.npz",
+    "route_points": 120,
+    "anchors": 30,
+    "bounds": {
+      "min": [
+        -0.1480591893196106,
+        -1.516109585762024,
+        -0.15279936790466309
+      ],
+      "max": [
+        0.10249421745538712,
+        -1.3996624946594238,
+        0.007818936370313168
+      ],
+      "center": [
+        -0.021534559279098177,
+        -1.4580447236696878,
+        -0.089194265762247
+      ]
+    },
+    "minimum_distance_to_original_body_mm": 0.0,
+    "mean_distance_to_original_body_mm": 1.8240979719148085e-05,
+    "maximum_distance_to_original_body_mm": 5.9578320138451655e-05
+  },
+  "color_legend": {
+    "body": "Translucent blue",
+    "mica_head": "Cyan",
+    "v4_boundary": "Orange/red",
+    "anchors": "Green"
+  },
+  "preservation": {
+    "original_body_modified": false,
+    "mica_source_modified": false,
+    "skeleton_modified": false,
+    "mesh_cutting_performed": false,
+    "welding_performed": false
+  },
+  "glb": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_OVERLAY_V5/person4_mica_mhr_overlay_v5.glb"
+}

@@ -1,0 +1,2 @@
+subject_id,height_reading_1_cm,height_reading_2_cm,height_reading_3_cm,actual_height_cm,measurement_method,measured_at,measuring_equipment,measurement_notes,verification_status
+subject_001,174.8,175.0,174.9,174.9,SYNTHETIC_TEST_DATA,2026-11-06,NOT_APPLICABLE,Synthetic values for software testing only,TEST_ONLY

@@ -1,0 +1,7 @@
+check,status,details
+Subject ID present,PASS,subject_id='subject_001'
+Three positive numeric readings,PASS,"readings_cm=[175.1, 175.3, 175.2]"
+Recorded height matches median,PASS,calculated_median=175.2; recorded_height=175.2
+Reading spread within screening threshold,PASS,spread_cm=0.20000000000001705; threshold_cm=0.5
+Physical measurement metadata complete,PASS,method='STADIOMETER'; date='2026-11-06'; equipment='Stadiometer / height scale'; notes_present=True
+Height remains pending manual review,PASS,The script does not independently verify physical measurements.

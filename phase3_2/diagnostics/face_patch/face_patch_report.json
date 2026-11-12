@@ -1,0 +1,68 @@
+[
+  {
+    "radius": {
+      "nose": 3.0,
+      "left_eye": 3.0,
+      "right_eye": 3.0
+    },
+    "selected_vertices": 1475,
+    "selected_faces": 2776,
+    "connected_components": 3,
+    "bounds_min": [
+      -5.35960578918457,
+      156.96194458007812,
+      10.423418998718262
+    ],
+    "bounds_max": [
+      5.35960578918457,
+      165.01345825195312,
+      15.56787395477295
+    ],
+    "is_watertight": false,
+    "file": "/mnt/c/Users/karet/sam3d-project/phase3_2/diagnostics/face_patch/central_face_patch_r3.glb"
+  },
+  {
+    "radius": {
+      "nose": 4.0,
+      "left_eye": 4.0,
+      "right_eye": 4.0
+    },
+    "selected_vertices": 1963,
+    "selected_faces": 3784,
+    "connected_components": 1,
+    "bounds_min": [
+      -6.000700950622559,
+      156.1339111328125,
+      9.727251052856445
+    ],
+    "bounds_max": [
+      6.000700950622559,
+      165.75823974609375,
+      15.56787395477295
+    ],
+    "is_watertight": false,
+    "file": "/mnt/c/Users/karet/sam3d-project/phase3_2/diagnostics/face_patch/central_face_patch_r4.glb"
+  },
+  {
+    "radius": {
+      "nose": 5.0,
+      "left_eye": 5.0,
+      "right_eye": 5.0
+    },
+    "selected_vertices": 2325,
+    "selected_faces": 4504,
+    "connected_components": 1,
+    "bounds_min": [
+      -6.534534931182861,
+      155.71749877929688,
+      8.950489044189453
+    ],
+    "bounds_max": [
+      6.534534931182861,
+      166.698486328125,
+      15.56787395477295
+    ],
+    "is_watertight": false,
+    "file": "/mnt/c/Users/karet/sam3d-project/phase3_2/diagnostics/face_patch/central_face_patch_r5.glb"
+  }
+]

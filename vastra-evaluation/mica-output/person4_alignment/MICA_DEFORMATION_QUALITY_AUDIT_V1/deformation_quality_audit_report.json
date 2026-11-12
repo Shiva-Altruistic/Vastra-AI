@@ -1,0 +1,107 @@
+{
+  "status": "DEFORMATION_QUALITY_AUDIT_COMPLETED",
+  "source": "vastra-evaluation/mica-output/person4_alignment/mica_head_person4_fresh_aligned.obj",
+  "candidate": "vastra-evaluation/mica-output/person4_alignment/MICA_LOWER_HEAD_DEFORMATION_V1/mica_lower_head_deformed_candidate.obj",
+  "counts": {
+    "vertices": 5023,
+    "faces": 9976,
+    "unique_edges": 14995,
+    "boundary_vertices": 30
+  },
+  "vertex_displacement_mm": {
+    "min": 0.0,
+    "mean": 0.4503362091377553,
+    "median": 5.099019402042564e-06,
+    "p95": 0.6240476737295144,
+    "max": 33.31671748256793
+  },
+  "deformation_footprint": {
+    "vertices_over_1mm": 236,
+    "vertices_over_5mm": 147,
+    "vertices_over_10mm": 87,
+    "unchanged_vertices": 4728
+  },
+  "facial_landmark_preservation": {
+    "available": true,
+    "source_file": "vastra-evaluation/mica-output/person4_alignment/mica_landmarks_person4_fresh_aligned.npy",
+    "landmark_count": 68,
+    "nearest_source_vertex_distance_mm": {
+      "min": 0.052109362651288085,
+      "mean": 1.844864264660151,
+      "median": 1.1322823866280811,
+      "p95": 6.119158376157296,
+      "max": 7.751012180045166
+    },
+    "nearest_vertex_deformation_mm": {
+      "min": 1.4142136205071839e-06,
+      "mean": 4.808207879008204e-06,
+      "median": 4.9494897400062836e-06,
+      "p95": 7.0710678625816275e-06,
+      "max": 8.660254001236632e-06
+    },
+    "landmarks_with_nearest_vertex_motion_over_1mm": 0,
+    "note": "This measures deformation at each landmark's nearest source vertex. It is not a re-detection of facial landmarks on the deformed surface."
+  },
+  "displacement_smoothness": {
+    "edge_displacement_difference_mm": {
+      "min": 0.0,
+      "mean": 0.12040453303905287,
+      "median": 6.782330041963479e-06,
+      "p95": 0.27214668337746595,
+      "max": 18.584572022108162
+    },
+    "edge_displacement_gradient": {
+      "min": 0.0,
+      "mean": 0.007035842501754973,
+      "median": 2.0503727492549082e-06,
+      "p95": 0.018953657856498277,
+      "max": 0.8459283435676722
+    },
+    "vertex_displacement_laplacian_mm": {
+      "min": 1.6666666542246263e-07,
+      "mean": 0.040188841113550304,
+      "median": 5.304610097928825e-06,
+      "p95": 0.11817407636585277,
+      "max": 9.648397585375568
+    }
+  },
+  "triangle_quality": {
+    "area_ratio": {
+      "min": 0.8710028305286499,
+      "mean": 1.0029556259260188,
+      "median": 1.000000060706248,
+      "p95": 1.0000135083722745,
+      "max": 1.6679626866168815
+    },
+    "face_normal_dot": {
+      "min": 0.7847090226027487,
+      "mean": 0.9992095538725306,
+      "median": 0.9999999999981528,
+      "p95": 0.9999999999999665,
+      "max": 1.0
+    },
+    "flipped_faces": 0,
+    "degenerate_faces": 0,
+    "faces_area_increase_over_25_percent": 14,
+    "faces_area_decrease_over_25_percent": 0,
+    "faces_normal_dot_below_0_9": 5,
+    "faces_normal_dot_below_0_8": 1
+  },
+  "self_intersection": {
+    "available": false,
+    "status": "NOT_TESTED",
+    "reason": "ValueError: No FCL Available! Please install the python-fcl library"
+  },
+  "limitations": [
+    "No source or candidate geometry was modified.",
+    "Nearest-vertex landmark movement is a proxy, not semantic landmark re-detection.",
+    "Self-intersections are not certified absent if the collision backend is unavailable.",
+    "This audit does not validate anatomical correctness of the V4 target contour.",
+    "This audit does not weld the MICA and MHR meshes."
+  ],
+  "outputs": {
+    "report": "vastra-evaluation/mica-output/person4_alignment/MICA_DEFORMATION_QUALITY_AUDIT_V1/deformation_quality_audit_report.json",
+    "landmark_csv": "vastra-evaluation/mica-output/person4_alignment/MICA_DEFORMATION_QUALITY_AUDIT_V1/facial_landmark_vertex_audit.csv",
+    "triangle_csv": "vastra-evaluation/mica-output/person4_alignment/MICA_DEFORMATION_QUALITY_AUDIT_V1/worst_triangle_distortion.csv"
+  }
+}

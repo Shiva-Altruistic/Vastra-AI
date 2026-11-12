@@ -1,0 +1,59 @@
+{
+  "status": "ANATOMICAL_TARGET_INSPECTION_PACKAGE_CREATED",
+  "purpose": "Inspection only; no geometry, topology, or skeleton was modified.",
+  "sources": {
+    "mhr": "vastra-evaluation/vastra.npz",
+    "mica": "vastra-evaluation/mica-output/person4_alignment/mica_head_person4_fresh_aligned.obj",
+    "boundary_indices": "vastra-evaluation/mica-output/person4_alignment/BOUNDARY_RECOVERY_V1/mica_lower_boundary_ordered_indices.npy",
+    "v4_correspondence": "vastra-evaluation/mica-output/person4_alignment/CONSTRAINED_SURFACE_PATHS_V4/surface_paths_v4.npz"
+  },
+  "counts": {
+    "mhr_vertices": 18439,
+    "mhr_faces": 36874,
+    "mica_vertices": 5023,
+    "mica_faces": 9976,
+    "boundary_points": 30,
+    "joint_coordinates": 127,
+    "v4_route_points": 120
+  },
+  "paired_boundary_displacement_mm": {
+    "min": 2.524079636608553,
+    "mean": 16.724726361628456,
+    "median": 16.384951792760386,
+    "p95": 32.211780995884084,
+    "max": 33.31672093359891
+  },
+  "nearest_mhr_vertex_distance_mm": {
+    "min": 1.8067384838551581,
+    "mean": 6.329237497090787,
+    "median": 6.0289729533404595,
+    "p95": 12.860108789563215,
+    "max": 15.448111017026685
+  },
+  "signed_normal_dot": {
+    "min": 0.9175663744362066,
+    "mean": 0.9660095674491077,
+    "median": 0.9696051000828486,
+    "p95": 0.9896360987770957,
+    "max": 0.9960334215910048
+  },
+  "nearest_unlabeled_joint_distance_mm": {
+    "min": 39.01408330250346,
+    "mean": 82.98069178771719,
+    "median": 90.98219653683455,
+    "p95": 118.54265147717399,
+    "max": 125.78026474828158
+  },
+  "normal_dot_interpretation": "Near +1 means similarly oriented; near -1 means opposite orientation. Vertex-normal comparison is approximate and is not proof of anatomical pairing.",
+  "limitations": [
+    "The 30 target points are existing V4 projected correspondences, not a proven anatomical neck seam.",
+    "Nearest joint indices are intentionally unlabeled.",
+    "Nearest-vertex distances and vertex normals are local diagnostics, not exact point-to-triangle measurements.",
+    "Visual inspection is required before any deformation or mesh joining."
+  ],
+  "outputs": {
+    "glb": "vastra-evaluation/mica-output/person4_alignment/ANATOMICAL_TARGET_AUDIT_V1/person4_mica_mhr_anatomical_target_audit.glb",
+    "csv": "vastra-evaluation/mica-output/person4_alignment/ANATOMICAL_TARGET_AUDIT_V1/boundary_correspondence.csv",
+    "report": "vastra-evaluation/mica-output/person4_alignment/ANATOMICAL_TARGET_AUDIT_V1/anatomical_target_audit_report.json"
+  }
+}

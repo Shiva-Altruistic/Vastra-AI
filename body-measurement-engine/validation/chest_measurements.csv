@@ -1,0 +1,2 @@
+subject_id,predicted_cm,reference_cm,height_cm,measurement_protocol,image_view,pose,clothing,reconstruction_notes
+subject_001,96.78,94.00,175,standing_relaxed,front,neutral,,

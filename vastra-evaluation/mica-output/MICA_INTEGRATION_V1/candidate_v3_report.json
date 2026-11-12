@@ -1,0 +1,18 @@
+{
+  "candidate": "Vastra MICA-MHR V3",
+  "status": "VISUAL_TRANSITION_CANDIDATE",
+  "coordinate_frame": "SAM-3D exported coordinate frame",
+  "coordinate_transform_max_error": 1.2399112601157483e-07,
+  "mhr_remaining_faces": 30748,
+  "mica_faces": 9976,
+  "collar_faces": 356,
+  "seam_correspondence_points": 178,
+  "projection_distance_mean_mm": 0.002665997034551591,
+  "projection_distance_max_mm": 0.004453920904202703,
+  "original_assets_modified": false,
+  "transition_collar_created": true,
+  "mica_surface_cut": false,
+  "watertight_manifold_verified": false,
+  "skinning_transferred_to_mica": false,
+  "next_required_operation": "Cut MICA surface along projected seam, stitch boundary loops, validate manifold topology, then transfer head skinning."
+}

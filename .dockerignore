@@ -1,0 +1,13 @@
+.git
+.venv
+.venv-linux
+**/__pycache__
+**/*.pyc
+**/outputs/**
+sam-3d-body
+*.npz
+*.glb
+*.obj
+*.pt
+*.ckpt
+.cache

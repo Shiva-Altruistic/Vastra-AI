@@ -1,0 +1,285 @@
+{
+  "version": "V10_CORRESPONDENCE_CONSTRAINED_RIGID_FIT",
+  "correspondences": 30,
+  "method": "Kabsch rigid least-squares fit",
+  "rotation_matrix": [
+    [
+      0.9983126416395196,
+      0.055531961370755355,
+      0.016972648851689212
+    ],
+    [
+      -0.05243054497955542,
+      0.9876608248328776,
+      -0.1475707729992208
+    ],
+    [
+      -0.02495811483010332,
+      0.14643188299259724,
+      0.9889058580812282
+    ]
+  ],
+  "translation_mm": [
+    81.67755862822727,
+    -39.68995849439949,
+    220.29381365024153
+  ],
+  "rotation_angle_degrees": 9.090628557203441,
+  "residual_metrics": {
+    "mean_mm": 9.527682755141747,
+    "median_mm": 7.8443441794563995,
+    "p95_mm": 17.659334140002205,
+    "max_mm": 19.60634336575852,
+    "within_2mm": 1,
+    "within_5mm": 10,
+    "within_10mm": 18
+  },
+  "per_point_residuals": [
+    {
+      "boundary_order": 0,
+      "mica_vertex_id": 3218,
+      "residual_mm": 16.12140628847392,
+      "dx_mm": 3.10885485650772,
+      "dy_mm": 6.378773856286601,
+      "dz_mm": -14.475703999791145
+    },
+    {
+      "boundary_order": 1,
+      "mica_vertex_id": 3219,
+      "residual_mm": 19.60634336575852,
+      "dx_mm": 7.357742333487765,
+      "dy_mm": 5.675712474243921,
+      "dz_mm": -17.264374180367415
+    },
+    {
+      "boundary_order": 2,
+      "mica_vertex_id": 3226,
+      "residual_mm": 16.201384669614693,
+      "dx_mm": 7.163916952834998,
+      "dy_mm": -7.994517077628549,
+      "dz_mm": -12.1346963621351
+    },
+    {
+      "boundary_order": 3,
+      "mica_vertex_id": 3272,
+      "residual_mm": 16.004924714351166,
+      "dx_mm": 8.250961094999912,
+      "dy_mm": -12.863555717856912,
+      "dz_mm": -4.754807084881296
+    },
+    {
+      "boundary_order": 4,
+      "mica_vertex_id": 3273,
+      "residual_mm": 14.721481799259344,
+      "dx_mm": 1.2052807605380176,
+      "dy_mm": -8.73233812344032,
+      "dz_mm": 11.79048750273337
+    },
+    {
+      "boundary_order": 5,
+      "mica_vertex_id": 3229,
+      "residual_mm": 14.979422908067914,
+      "dx_mm": -0.46407282216338885,
+      "dy_mm": -4.975311806990623,
+      "dz_mm": 14.121402887025736
+    },
+    {
+      "boundary_order": 6,
+      "mica_vertex_id": 3228,
+      "residual_mm": 17.935039570892677,
+      "dx_mm": -3.522400634624022,
+      "dy_mm": -0.75958471968951,
+      "dz_mm": 17.56933035810701
+    },
+    {
+      "boundary_order": 7,
+      "mica_vertex_id": 3261,
+      "residual_mm": 17.322360835580522,
+      "dx_mm": -4.514852644144321,
+      "dy_mm": -1.5722283444847829,
+      "dz_mm": 16.64957622741539
+    },
+    {
+      "boundary_order": 8,
+      "mica_vertex_id": 3260,
+      "residual_mm": 16.650729811937584,
+      "dx_mm": -5.509482467036849,
+      "dy_mm": -1.254582079993627,
+      "dz_mm": 15.66264441338433
+    },
+    {
+      "boundary_order": 9,
+      "mica_vertex_id": 3248,
+      "residual_mm": 13.601548879452114,
+      "dx_mm": -2.1720486123284615,
+      "dy_mm": -0.4057248450726192,
+      "dz_mm": 13.420868976929096
+    },
+    {
+      "boundary_order": 10,
+      "mica_vertex_id": 3359,
+      "residual_mm": 12.791692040829082,
+      "dx_mm": -1.9578535050201324,
+      "dy_mm": -1.1719262818965515,
+      "dz_mm": 12.586531838043813
+    },
+    {
+      "boundary_order": 11,
+      "mica_vertex_id": 3360,
+      "residual_mm": 8.242579412735921,
+      "dx_mm": -2.852618128874815,
+      "dy_mm": -1.978390834927346,
+      "dz_mm": 7.475871513766691
+    },
+    {
+      "boundary_order": 12,
+      "mica_vertex_id": 3329,
+      "residual_mm": 4.790174871557269,
+      "dx_mm": -2.5877756930660496,
+      "dy_mm": 0.4780821593914908,
+      "dz_mm": 4.002577883233105
+    },
+    {
+      "boundary_order": 13,
+      "mica_vertex_id": 3330,
+      "residual_mm": 2.271030435089797,
+      "dx_mm": -1.6729336498186171,
+      "dy_mm": 1.5269896462959398,
+      "dz_mm": -0.16484799214341872
+    },
+    {
+      "boundary_order": 14,
+      "mica_vertex_id": 3372,
+      "residual_mm": 4.097784547918579,
+      "dx_mm": -0.07401159831255111,
+      "dy_mm": 2.038861102823697,
+      "dz_mm": -3.5537875411830733
+    },
+    {
+      "boundary_order": 15,
+      "mica_vertex_id": 3371,
+      "residual_mm": 6.491318278743367,
+      "dx_mm": 1.5976542489533063,
+      "dy_mm": 2.418512352575064,
+      "dz_mm": -5.808227948108701
+    },
+    {
+      "boundary_order": 16,
+      "mica_vertex_id": 3327,
+      "residual_mm": 7.446108946176878,
+      "dx_mm": 3.44487941684668,
+      "dy_mm": 3.5456095993502412,
+      "dz_mm": -5.56830286628851
+    },
+    {
+      "boundary_order": 17,
+      "mica_vertex_id": 3322,
+      "residual_mm": 7.15120473690665,
+      "dx_mm": 2.721881699927542,
+      "dy_mm": -0.5252417211309979,
+      "dz_mm": -6.592056608914931
+    },
+    {
+      "boundary_order": 18,
+      "mica_vertex_id": 3321,
+      "residual_mm": 9.078449745472037,
+      "dx_mm": 1.9684184433084728,
+      "dy_mm": -2.9811972149325072,
+      "dz_mm": -8.346019517038227
+    },
+    {
+      "boundary_order": 19,
+      "mica_vertex_id": 3355,
+      "residual_mm": 6.777067395092025,
+      "dx_mm": 1.3879843199231106,
+      "dy_mm": -2.077123872412878,
+      "dz_mm": -6.299817332583501
+    },
+    {
+      "boundary_order": 20,
+      "mica_vertex_id": 3354,
+      "residual_mm": 4.5542003354606955,
+      "dx_mm": 0.3670913731034092,
+      "dy_mm": -0.39539697727186685,
+      "dz_mm": -4.522128464525044
+    },
+    {
+      "boundary_order": 21,
+      "mica_vertex_id": 3356,
+      "residual_mm": 1.566277714512468,
+      "dx_mm": -1.1753742731904353,
+      "dy_mm": -0.6441128285057385,
+      "dz_mm": -0.8104565756749671
+    },
+    {
+      "boundary_order": 22,
+      "mica_vertex_id": 3357,
+      "residual_mm": 2.569331043118595,
+      "dx_mm": -1.9429148631226885,
+      "dy_mm": -0.06691213214993219,
+      "dz_mm": 1.6799007739628502
+    },
+    {
+      "boundary_order": 23,
+      "mica_vertex_id": 3379,
+      "residual_mm": 3.360091008095026,
+      "dx_mm": -3.2085834912881364,
+      "dy_mm": 0.28736314092303594,
+      "dz_mm": -0.9553146012456493
+    },
+    {
+      "boundary_order": 24,
+      "mica_vertex_id": 3285,
+      "residual_mm": 4.803926002983271,
+      "dx_mm": -3.1916068824119623,
+      "dy_mm": 1.8102061138194347,
+      "dz_mm": -3.10072642710868
+    },
+    {
+      "boundary_order": 25,
+      "mica_vertex_id": 3289,
+      "residual_mm": 3.523535211403297,
+      "dx_mm": -1.4254678415931283,
+      "dy_mm": 3.1629174538145843,
+      "dz_mm": -0.6158693034546969
+    },
+    {
+      "boundary_order": 26,
+      "mica_vertex_id": 3258,
+      "residual_mm": 4.916829161637393,
+      "dx_mm": -0.5295555655239204,
+      "dy_mm": 4.68959196489771,
+      "dz_mm": 1.3793139999714876
+    },
+    {
+      "boundary_order": 27,
+      "mica_vertex_id": 3257,
+      "residual_mm": 5.642972372695978,
+      "dx_mm": -1.5664024606429487,
+      "dy_mm": 4.995629174537886,
+      "dz_mm": -2.1055188626102894
+    },
+    {
+      "boundary_order": 28,
+      "mica_vertex_id": 3255,
+      "residual_mm": 8.890900294636033,
+      "dx_mm": -0.726197580324224,
+      "dy_mm": 5.681261822604755,
+      "dz_mm": -6.800294789676697
+    },
+    {
+      "boundary_order": 29,
+      "mica_vertex_id": 3256,
+      "residual_mm": 13.720366255799673,
+      "dx_mm": 0.519487213056169,
+      "dy_mm": 5.70863371682262,
+      "dz_mm": -12.465555916841954
+    }
+  ],
+  "warnings": [
+    "This fit uses boundary points only.",
+    "A low boundary residual does not establish facial identity preservation.",
+    "The transform is a diagnostic candidate and must not be applied to the production head without facial landmark validation.",
+    "No source geometry or skeleton was modified."
+  ]
+}

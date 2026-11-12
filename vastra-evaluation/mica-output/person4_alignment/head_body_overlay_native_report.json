@@ -1,0 +1,13 @@
+{
+  "status": "NATIVE_COORDINATE_DIAGNOSTIC",
+  "coordinate_frame": "MHR original_vertices / native MICA alignment",
+  "body_vertices": 18439,
+  "body_remaining_faces": 30748,
+  "mica_vertices": 5023,
+  "mica_faces": 9976,
+  "coordinate_transform_applied": false,
+  "neck_stitched": false,
+  "skinning_transferred": false,
+  "original_assets_modified": false,
+  "output": "/mnt/c/Users/karet/sam3d-project/vastra-evaluation/mica-output/person4_alignment/mica_mhr_head_body_overlay_native.glb"
+}

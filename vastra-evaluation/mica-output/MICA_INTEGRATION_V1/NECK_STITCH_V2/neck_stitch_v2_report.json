@@ -1,0 +1,59 @@
+{
+  "status": "V2_GEOMETRY_VALIDATION_PASSED",
+  "selected_mica_component": 1,
+  "selected_mica_faces": 3578,
+  "mhr_boundary_vertices": 178,
+  "mica_boundary_vertices": 106,
+  "bridge_triangles": 284,
+  "seam_alignment_mm": {
+    "mean": 3.1058845519703517,
+    "p95": 5.527944995399685,
+    "max": 7.121716296615196
+  },
+  "progression": {
+    "forward": 103,
+    "backward": 3,
+    "large_jumps": 0
+  },
+  "bridge_direction_checks": {
+    "mhr_reversed_edges": 178,
+    "mica_reversed_edges": 106
+  },
+  "mesh_validation": {
+    "vertices": 23568,
+    "faces": 34610,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "boundary_edges": 32,
+    "winding_consistent": true,
+    "watertight": false,
+    "connected_face_components": 1
+  },
+  "preserved_mica_components": [
+    {
+      "component_id": 0,
+      "faces": 4222,
+      "scene_name": "MICA_PRESERVED_COMPONENT_0"
+    },
+    {
+      "component_id": 2,
+      "faces": 1088,
+      "scene_name": "MICA_PRESERVED_COMPONENT_2"
+    },
+    {
+      "component_id": 3,
+      "faces": 1088,
+      "scene_name": "MICA_PRESERVED_COMPONENT_3"
+    }
+  ],
+  "rig": {
+    "mhr_rig_source_preserved": true,
+    "rig_in_glb": false,
+    "mica_skin_weights_transferred": false
+  },
+  "outputs": {
+    "glb": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/NECK_STITCH_V2/vastra_neck_stitched_v2.glb",
+    "obj": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/NECK_STITCH_V2/vastra_neck_stitched_v2.obj",
+    "report": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/NECK_STITCH_V2/neck_stitch_v2_report.json"
+  }
+}

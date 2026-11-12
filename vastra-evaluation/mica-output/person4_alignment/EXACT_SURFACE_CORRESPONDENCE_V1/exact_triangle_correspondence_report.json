@@ -1,0 +1,90 @@
+{
+  "status": "EXACT_TRIANGLE_SURFACE_CORRESPONDENCE_ANALYZED",
+  "method": "For each MICA boundary point, query 128 nearest MHR triangle centroids, then calculate exact closest point on each candidate triangle.",
+  "source_mesh": {
+    "mhr_vertices": 18439,
+    "mhr_faces": 36874,
+    "mica_vertices": 5023,
+    "mica_faces": 9976
+  },
+  "correspondence": {
+    "point_count": 30,
+    "distance_to_mhr_triangle_mm": {
+      "min": 2.524057389066566,
+      "mean": 16.724725830597322,
+      "median": 16.384966633062106,
+      "p95": 32.211751841408145,
+      "max": 33.31667444359744
+    },
+    "normal_dot": {
+      "min": 0.9126032978597476,
+      "mean": 0.966976860204303,
+      "median": 0.9736458165609649,
+      "p95": 0.996424135740503,
+      "max": 0.9993967933766391
+    },
+    "unique_target_triangle_count": 30,
+    "target_triangle_connected_components": 27,
+    "target_component_sizes_faces": [
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cyclic_face_adjacency_jump_counts": {
+      "same_face": 0,
+      "adjacent_faces": 3,
+      "non_adjacent_faces": 27
+    },
+    "candidate_triangle_count_per_point": 128
+  },
+  "loop_geometry": {
+    "mica_boundary_perimeter_mm": 678.0687824387874,
+    "exact_projected_loop_perimeter_mm": 717.701858117646,
+    "projected_to_mica_perimeter_ratio": 1.0584499341443085,
+    "projected_loop_centroid_shift_mm": 11.379633957170746
+  },
+  "comparison_with_v4": {
+    "exact_projection_to_v4_anchor_distance_mm": {
+      "min": 5.912952139426531e-06,
+      "mean": 2.9807646021746248e-05,
+      "median": 2.652728137422321e-05,
+      "p95": 5.237593404874109e-05,
+      "max": 5.914365069325075e-05
+    }
+  },
+  "interpretation_limits": [
+    "The closest point on a triangle is a geometric correspondence, not an anatomical label.",
+    "A coherent connected target patch does not by itself prove the contour is a neck seam.",
+    "Centroid candidate search is approximate globally; it uses exact point-to-triangle distance within the 128 selected candidate faces.",
+    "No MICA or MHR geometry, topology, or skeleton was modified."
+  ],
+  "outputs": {
+    "glb": "vastra-evaluation/mica-output/person4_alignment/EXACT_SURFACE_CORRESPONDENCE_V1/exact_triangle_correspondence_inspection.glb",
+    "csv": "vastra-evaluation/mica-output/person4_alignment/EXACT_SURFACE_CORRESPONDENCE_V1/exact_triangle_correspondence.csv",
+    "report": "vastra-evaluation/mica-output/person4_alignment/EXACT_SURFACE_CORRESPONDENCE_V1/exact_triangle_correspondence_report.json"
+  }
+}

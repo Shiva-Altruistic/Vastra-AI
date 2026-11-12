@@ -1,0 +1,722 @@
+{
+  "status": "V2_BACKTRACKING_DIAGNOSTIC",
+  "route": {
+    "closed": true,
+    "route_node_count": 120,
+    "unique_node_count": 116,
+    "repeated_node_count": 3
+  },
+  "repeated_nodes": [
+    {
+      "node_id": 5766,
+      "route_indices": [
+        33,
+        35
+      ],
+      "coordinate": [
+        -0.03541334718465805,
+        -1.4894821643829346,
+        -0.0015154588036239147
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": 39753,
+      "route_indices": [
+        43,
+        45
+      ],
+      "coordinate": [
+        -0.09739307314157486,
+        -1.493462860584259,
+        -0.017966418527066708
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": 40087,
+      "route_indices": [
+        77,
+        79
+      ],
+      "coordinate": [
+        -0.07689980417490005,
+        -1.4133403301239014,
+        -0.15155601501464844
+      ],
+      "repeat_count": 2
+    }
+  ],
+  "immediate_reversals": [
+    {
+      "route_indices": [
+        33,
+        34,
+        35
+      ],
+      "node_ids": [
+        5766,
+        73759,
+        5766
+      ],
+      "coordinate_A": [
+        -0.03541334718465805,
+        -1.4894821643829346,
+        -0.0015154588036239147
+      ],
+      "coordinate_B": [
+        -0.037038812757463825,
+        -1.4877442261336018,
+        -0.00017950320697781783
+      ]
+    },
+    {
+      "route_indices": [
+        43,
+        44,
+        45
+      ],
+      "node_ids": [
+        39753,
+        73762,
+        39753
+      ],
+      "coordinate_A": [
+        -0.09739307314157486,
+        -1.493462860584259,
+        -0.017966418527066708
+      ],
+      "coordinate_B": [
+        -0.0981393030451598,
+        -1.4922589801588309,
+        -0.016800462918723343
+      ]
+    },
+    {
+      "route_indices": [
+        77,
+        78,
+        79
+      ],
+      "node_ids": [
+        40087,
+        73771,
+        40087
+      ],
+      "coordinate_A": [
+        -0.07689980417490005,
+        -1.4133403301239014,
+        -0.15155601501464844
+      ],
+      "coordinate_B": [
+        -0.07520048496368288,
+        -1.4139595852661655,
+        -0.15121303088315174
+      ]
+    }
+  ],
+  "reused_undirected_edges": [],
+  "shared_node_edge_intersections": [
+    {
+      "route_edges": [
+        32,
+        34
+      ],
+      "shared_node_ids": [
+        5766
+      ],
+      "first_anchor_segment": [
+        8,
+        9
+      ],
+      "second_anchor_segment": null
+    },
+    {
+      "route_edges": [
+        32,
+        35
+      ],
+      "shared_node_ids": [
+        5766
+      ],
+      "first_anchor_segment": [
+        8,
+        9
+      ],
+      "second_anchor_segment": [
+        9,
+        10
+      ]
+    },
+    {
+      "route_edges": [
+        33,
+        35
+      ],
+      "shared_node_ids": [
+        5766
+      ],
+      "first_anchor_segment": [
+        8,
+        9
+      ],
+      "second_anchor_segment": [
+        9,
+        10
+      ]
+    },
+    {
+      "route_edges": [
+        42,
+        44
+      ],
+      "shared_node_ids": [
+        39753
+      ],
+      "first_anchor_segment": [
+        11,
+        12
+      ],
+      "second_anchor_segment": null
+    },
+    {
+      "route_edges": [
+        42,
+        45
+      ],
+      "shared_node_ids": [
+        39753
+      ],
+      "first_anchor_segment": [
+        11,
+        12
+      ],
+      "second_anchor_segment": [
+        12,
+        13
+      ]
+    },
+    {
+      "route_edges": [
+        43,
+        45
+      ],
+      "shared_node_ids": [
+        39753
+      ],
+      "first_anchor_segment": [
+        11,
+        12
+      ],
+      "second_anchor_segment": [
+        12,
+        13
+      ]
+    },
+    {
+      "route_edges": [
+        76,
+        78
+      ],
+      "shared_node_ids": [
+        40087
+      ],
+      "first_anchor_segment": [
+        20,
+        21
+      ],
+      "second_anchor_segment": null
+    },
+    {
+      "route_edges": [
+        76,
+        79
+      ],
+      "shared_node_ids": [
+        40087
+      ],
+      "first_anchor_segment": [
+        20,
+        21
+      ],
+      "second_anchor_segment": [
+        21,
+        22
+      ]
+    },
+    {
+      "route_edges": [
+        77,
+        79
+      ],
+      "shared_node_ids": [
+        40087
+      ],
+      "first_anchor_segment": [
+        20,
+        21
+      ],
+      "second_anchor_segment": [
+        21,
+        22
+      ]
+    }
+  ],
+  "segment_paths": [
+    {
+      "anchor_segment": [
+        0,
+        1
+      ],
+      "route_index_start": 0,
+      "route_index_end": 5,
+      "path_node_ids": [
+        73750,
+        36221,
+        36220,
+        36218,
+        6011,
+        73751
+      ]
+    },
+    {
+      "anchor_segment": [
+        1,
+        2
+      ],
+      "route_index_start": 6,
+      "route_index_end": 10,
+      "path_node_ids": [
+        73751,
+        36219,
+        6010,
+        36216,
+        6009,
+        73752
+      ]
+    },
+    {
+      "anchor_segment": [
+        2,
+        3
+      ],
+      "route_index_start": 11,
+      "route_index_end": 14,
+      "path_node_ids": [
+        73752,
+        36210,
+        5880,
+        36204,
+        73753
+      ]
+    },
+    {
+      "anchor_segment": [
+        3,
+        4
+      ],
+      "route_index_start": 15,
+      "route_index_end": 18,
+      "path_node_ids": [
+        73753,
+        6006,
+        36574,
+        6128,
+        73754
+      ]
+    },
+    {
+      "anchor_segment": [
+        4,
+        5
+      ],
+      "route_index_start": 19,
+      "route_index_end": 22,
+      "path_node_ids": [
+        73754,
+        36931,
+        6245,
+        36929,
+        73755
+      ]
+    },
+    {
+      "anchor_segment": [
+        5,
+        6
+      ],
+      "route_index_start": 23,
+      "route_index_end": 26,
+      "path_node_ids": [
+        73755,
+        6126,
+        36567,
+        36563,
+        73756
+      ]
+    },
+    {
+      "anchor_segment": [
+        6,
+        7
+      ],
+      "route_index_start": 27,
+      "route_index_end": 28,
+      "path_node_ids": [
+        73756,
+        36166,
+        73757
+      ]
+    },
+    {
+      "anchor_segment": [
+        7,
+        8
+      ],
+      "route_index_start": 29,
+      "route_index_end": 31,
+      "path_node_ids": [
+        73757,
+        36162,
+        35844,
+        73758
+      ]
+    },
+    {
+      "anchor_segment": [
+        8,
+        9
+      ],
+      "route_index_start": 32,
+      "route_index_end": 34,
+      "path_node_ids": [
+        73758,
+        35842,
+        5766,
+        73759
+      ]
+    },
+    {
+      "anchor_segment": [
+        9,
+        10
+      ],
+      "route_index_start": 35,
+      "route_index_end": 37,
+      "path_node_ids": [
+        73759,
+        5766,
+        39095,
+        73760
+      ]
+    },
+    {
+      "anchor_segment": [
+        10,
+        11
+      ],
+      "route_index_start": 38,
+      "route_index_end": 41,
+      "path_node_ids": [
+        73760,
+        6936,
+        39097,
+        39413,
+        73761
+      ]
+    },
+    {
+      "anchor_segment": [
+        11,
+        12
+      ],
+      "route_index_start": 42,
+      "route_index_end": 44,
+      "path_node_ids": [
+        73761,
+        39415,
+        39753,
+        73762
+      ]
+    },
+    {
+      "anchor_segment": [
+        12,
+        13
+      ],
+      "route_index_start": 45,
+      "route_index_end": 47,
+      "path_node_ids": [
+        73762,
+        39753,
+        39755,
+        73763
+      ]
+    },
+    {
+      "anchor_segment": [
+        13,
+        14
+      ],
+      "route_index_start": 48,
+      "route_index_end": 50,
+      "path_node_ids": [
+        73763,
+        40125,
+        40122,
+        73764
+      ]
+    },
+    {
+      "anchor_segment": [
+        14,
+        15
+      ],
+      "route_index_start": 51,
+      "route_index_end": 53,
+      "path_node_ids": [
+        73764,
+        40124,
+        40121,
+        73765
+      ]
+    },
+    {
+      "anchor_segment": [
+        15,
+        16
+      ],
+      "route_index_start": 54,
+      "route_index_end": 56,
+      "path_node_ids": [
+        73765,
+        40115,
+        40113,
+        73766
+      ]
+    },
+    {
+      "anchor_segment": [
+        16,
+        17
+      ],
+      "route_index_start": 57,
+      "route_index_end": 60,
+      "path_node_ids": [
+        73766,
+        40111,
+        40109,
+        40108,
+        73767
+      ]
+    },
+    {
+      "anchor_segment": [
+        17,
+        18
+      ],
+      "route_index_start": 61,
+      "route_index_end": 64,
+      "path_node_ids": [
+        73767,
+        40107,
+        40105,
+        40104,
+        73768
+      ]
+    },
+    {
+      "anchor_segment": [
+        18,
+        19
+      ],
+      "route_index_start": 65,
+      "route_index_end": 69,
+      "path_node_ids": [
+        73768,
+        40102,
+        40101,
+        40099,
+        40098,
+        73769
+      ]
+    },
+    {
+      "anchor_segment": [
+        19,
+        20
+      ],
+      "route_index_start": 70,
+      "route_index_end": 73,
+      "path_node_ids": [
+        73769,
+        40096,
+        40095,
+        40093,
+        73770
+      ]
+    },
+    {
+      "anchor_segment": [
+        20,
+        21
+      ],
+      "route_index_start": 74,
+      "route_index_end": 78,
+      "path_node_ids": [
+        73770,
+        40092,
+        40090,
+        40089,
+        40087,
+        73771
+      ]
+    },
+    {
+      "anchor_segment": [
+        21,
+        22
+      ],
+      "route_index_start": 79,
+      "route_index_end": 83,
+      "path_node_ids": [
+        73771,
+        40087,
+        40086,
+        40084,
+        40083,
+        73772
+      ]
+    },
+    {
+      "anchor_segment": [
+        22,
+        23
+      ],
+      "route_index_start": 84,
+      "route_index_end": 87,
+      "path_node_ids": [
+        73772,
+        7131,
+        39684,
+        7130,
+        73773
+      ]
+    },
+    {
+      "anchor_segment": [
+        23,
+        24
+      ],
+      "route_index_start": 88,
+      "route_index_end": 91,
+      "path_node_ids": [
+        73773,
+        39681,
+        7129,
+        39675,
+        73774
+      ]
+    },
+    {
+      "anchor_segment": [
+        24,
+        25
+      ],
+      "route_index_start": 92,
+      "route_index_end": 95,
+      "path_node_ids": [
+        73774,
+        7020,
+        39349,
+        5682,
+        73775
+      ]
+    },
+    {
+      "anchor_segment": [
+        25,
+        26
+      ],
+      "route_index_start": 96,
+      "route_index_end": 99,
+      "path_node_ids": [
+        73775,
+        35592,
+        35595,
+        35905,
+        73776
+      ]
+    },
+    {
+      "anchor_segment": [
+        26,
+        27
+      ],
+      "route_index_start": 100,
+      "route_index_end": 104,
+      "path_node_ids": [
+        73776,
+        35903,
+        5892,
+        35904,
+        5891,
+        73777
+      ]
+    },
+    {
+      "anchor_segment": [
+        27,
+        28
+      ],
+      "route_index_start": 105,
+      "route_index_end": 109,
+      "path_node_ids": [
+        73777,
+        35900,
+        5890,
+        35897,
+        36235,
+        73778
+      ]
+    },
+    {
+      "anchor_segment": [
+        28,
+        29
+      ],
+      "route_index_start": 110,
+      "route_index_end": 114,
+      "path_node_ids": [
+        73778,
+        36233,
+        36232,
+        36230,
+        36229,
+        73779
+      ]
+    },
+    {
+      "anchor_segment": [
+        29,
+        0
+      ],
+      "route_index_start": 115,
+      "route_index_end": 119,
+      "path_node_ids": [
+        73779,
+        36227,
+        36226,
+        36224,
+        36223,
+        73750
+      ]
+    }
+  ],
+  "interpretation": [
+    "Repeated nodes may indicate route self-contact or backtracking.",
+    "Immediate A-B-A patterns are definite local reversals.",
+    "Reused undirected edges indicate overlapping route sections.",
+    "This diagnostic does not alter or approve the seam."
+  ]
+}

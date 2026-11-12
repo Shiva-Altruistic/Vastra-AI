@@ -1,0 +1,14 @@
+{
+  "candidate": "Vastra MICA-MHR Geometry Candidate V1",
+  "source_mhr_vertices": 18439,
+  "source_mhr_faces": 36874,
+  "removed_mhr_faces": 6126,
+  "remaining_mhr_faces": 30748,
+  "mica_vertices": 5023,
+  "mica_faces": 9976,
+  "combined_scene_meshes": 2,
+  "original_source_modified": false,
+  "watertight_stitching": false,
+  "skinning_transferred": false,
+  "status": "EXPERIMENTAL_GEOMETRY_CANDIDATE"
+}

@@ -1,0 +1,576 @@
+{
+  "status": "CORRESPONDENCE_CONTINUITY_ANALYSIS",
+  "point_count": 30,
+  "mica_perimeter_mm": 678.0687823725442,
+  "mhr_projected_loop_chord_length_mm": 717.7018579897498,
+  "mhr_projected_loop_closure_error_mm": 28.777836036560902,
+  "mica_segment_length_mm": {
+    "min": 14.84274553497394,
+    "mean": 22.602292745751477,
+    "median": 21.84864504206314,
+    "p95": 29.002654444309965,
+    "max": 29.05168917116587
+  },
+  "mhr_projected_segment_length_mm": {
+    "min": 14.800690075533046,
+    "mean": 23.92339526632499,
+    "median": 22.98945784665448,
+    "p95": 37.0249600332961,
+    "max": 40.71814806618793
+  },
+  "mhr_to_mica_segment_length_ratio": {
+    "min": 0.8558410297185777,
+    "mean": 1.0606817120450567,
+    "median": 1.0068903149988744,
+    "p95": 1.372240815971593,
+    "max": 1.7963841765980832
+  },
+  "segment_length_error_mm": {
+    "min": -3.053902130203092,
+    "mean": 1.3211025205735143,
+    "median": 0.12266157104576757,
+    "p95": 10.140841749083263,
+    "max": 17.496114436677146
+  },
+  "segment_direction_difference_degrees": {
+    "min": 0.9355597105112128,
+    "mean": 10.388636164545783,
+    "median": 10.74206284832176,
+    "p95": 17.608072882017375,
+    "max": 20.81464230521656
+  },
+  "mhr_turn_angle_degrees": {
+    "min": 2.880417395058832,
+    "mean": 15.17976278186972,
+    "median": 13.910863052180837,
+    "p95": 28.850498392826683,
+    "max": 32.56824299855216
+  },
+  "mhr_surface_distance_mm": {
+    "min": 2.5240570675553258,
+    "mean": 16.724725808913256,
+    "median": 16.384966432577606,
+    "p95": 32.21175189153418,
+    "max": 33.316674063551524
+  },
+  "triangle_adjacency": {
+    "adjacent_or_same": 3,
+    "total": 30,
+    "ratio": 0.1
+  },
+  "flagged_segment_count": 0,
+  "flagged_segments": [],
+  "segments": [
+    {
+      "segment": [
+        0,
+        1
+      ],
+      "mica_length_mm": 29.05168917116587,
+      "mhr_projected_chord_mm": 29.546475428483504,
+      "length_ratio": 1.0170312388516367,
+      "length_error_mm": 0.4947862573176365,
+      "direction_difference_degrees": 15.644815372353815,
+      "mhr_turn_angle_degrees": 7.140926356560144,
+      "surface_distance_at_start_mm": 8.539298789104972,
+      "surface_distance_at_end_mm": 16.4231079617294,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11442,
+      "end_triangle": 11446
+    },
+    {
+      "segment": [
+        1,
+        2
+      ],
+      "mica_length_mm": 28.08152346238559,
+      "mhr_projected_chord_mm": 40.71814806618793,
+      "length_ratio": 1.4499978293816125,
+      "length_error_mm": 12.636624603802337,
+      "direction_difference_degrees": 20.81464230521656,
+      "mhr_turn_angle_degrees": 28.65916437665465,
+      "surface_distance_at_start_mm": 16.4231079617294,
+      "surface_distance_at_end_mm": 27.5484301011813,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11446,
+      "end_triangle": 11450
+    },
+    {
+      "segment": [
+        2,
+        3
+      ],
+      "mica_length_mm": 26.95157075611034,
+      "mhr_projected_chord_mm": 34.04201123831477,
+      "length_ratio": 1.2630807883654394,
+      "length_error_mm": 7.090440482204429,
+      "direction_difference_degrees": 14.169752294183818,
+      "mhr_turn_angle_degrees": 32.56824299855216,
+      "surface_distance_at_start_mm": 27.5484301011813,
+      "surface_distance_at_end_mm": 33.316674063551524,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11450,
+      "end_triangle": 11452
+    },
+    {
+      "segment": [
+        3,
+        4
+      ],
+      "mica_length_mm": 21.969440065240065,
+      "mhr_projected_chord_mm": 39.46555450191721,
+      "length_ratio": 1.7963841765980832,
+      "length_error_mm": 17.496114436677146,
+      "direction_difference_degrees": 12.21713239357577,
+      "mhr_turn_angle_degrees": 28.174446319818763,
+      "surface_distance_at_start_mm": 33.316674063551524,
+      "surface_distance_at_end_mm": 32.86502030004596,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11452,
+      "end_triangle": 11623
+    },
+    {
+      "segment": [
+        4,
+        5
+      ],
+      "mica_length_mm": 18.915654583275632,
+      "mhr_projected_chord_mm": 22.305189886047156,
+      "length_ratio": 1.1791920701368905,
+      "length_error_mm": 3.389535302771522,
+      "direction_difference_degrees": 9.694679651786974,
+      "mhr_turn_angle_degrees": 24.783696016836952,
+      "surface_distance_at_start_mm": 32.86502030004596,
+      "surface_distance_at_end_mm": 31.41331272557534,
+      "same_or_adjacent_triangle": true,
+      "start_triangle": 11623,
+      "end_triangle": 11622
+    },
+    {
+      "segment": [
+        5,
+        6
+      ],
+      "mica_length_mm": 17.556080890039652,
+      "mhr_projected_chord_mm": 22.42270492257397,
+      "length_ratio": 1.2772044662482371,
+      "length_error_mm": 4.866624032534319,
+      "direction_difference_degrees": 14.550570300432199,
+      "mhr_turn_angle_degrees": 12.361107187596875,
+      "surface_distance_at_start_mm": 31.41331272557534,
+      "surface_distance_at_end_mm": 30.697008485916196,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11622,
+      "end_triangle": 11738
+    },
+    {
+      "segment": [
+        6,
+        7
+      ],
+      "mica_length_mm": 17.815996716463324,
+      "mhr_projected_chord_mm": 18.79697549273218,
+      "length_ratio": 1.0550616837149704,
+      "length_error_mm": 0.9809787762688551,
+      "direction_difference_degrees": 1.116112013554307,
+      "mhr_turn_angle_degrees": 29.00704440605835,
+      "surface_distance_at_start_mm": 30.697008485916196,
+      "surface_distance_at_end_mm": 30.365538763546343,
+      "same_or_adjacent_triangle": true,
+      "start_triangle": 11738,
+      "end_triangle": 11741
+    },
+    {
+      "segment": [
+        7,
+        8
+      ],
+      "mica_length_mm": 22.120814727196738,
+      "mhr_projected_chord_mm": 23.225977691536194,
+      "length_ratio": 1.0499603191821274,
+      "length_error_mm": 1.1051629643394554,
+      "direction_difference_degrees": 4.134285052003002,
+      "mhr_turn_angle_degrees": 4.237235763548239,
+      "surface_distance_at_start_mm": 30.365538763546343,
+      "surface_distance_at_end_mm": 29.23474232616974,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11741,
+      "end_triangle": 11743
+    },
+    {
+      "segment": [
+        8,
+        9
+      ],
+      "mica_length_mm": 21.184267092372867,
+      "mhr_projected_chord_mm": 18.130364962169775,
+      "length_ratio": 0.8558410297185777,
+      "length_error_mm": -3.053902130203092,
+      "direction_difference_degrees": 8.887877503484617,
+      "mhr_turn_angle_degrees": 3.3630243916360762,
+      "surface_distance_at_start_mm": 29.23474232616974,
+      "surface_distance_at_end_mm": 26.114978761808416,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11743,
+      "end_triangle": 11745
+    },
+    {
+      "segment": [
+        9,
+        10
+      ],
+      "mica_length_mm": 21.478446521020878,
+      "mhr_projected_chord_mm": 21.44948983192966,
+      "length_ratio": 0.9986518257238541,
+      "length_error_mm": -0.028956689091214766,
+      "direction_difference_degrees": 2.8624481963403268,
+      "mhr_turn_angle_degrees": 11.504383745719768,
+      "surface_distance_at_start_mm": 26.114978761808416,
+      "surface_distance_at_end_mm": 25.070736311232558,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11745,
+      "end_triangle": 11630
+    },
+    {
+      "segment": [
+        10,
+        11
+      ],
+      "mica_length_mm": 21.801072354236194,
+      "mhr_projected_chord_mm": 23.84725375610349,
+      "length_ratio": 1.0938569153214017,
+      "length_error_mm": 2.0461814018672975,
+      "direction_difference_degrees": 12.298925016235112,
+      "mhr_turn_angle_degrees": 8.23107884230672,
+      "surface_distance_at_start_mm": 25.070736311232558,
+      "surface_distance_at_end_mm": 21.11441572325683,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11630,
+      "end_triangle": 11632
+    },
+    {
+      "segment": [
+        11,
+        12
+      ],
+      "mica_length_mm": 18.12964370594942,
+      "mhr_projected_chord_mm": 18.403923537132172,
+      "length_ratio": 1.0151288042738944,
+      "length_error_mm": 0.2742798311827499,
+      "direction_difference_degrees": 15.97568991875306,
+      "mhr_turn_angle_degrees": 8.892424083466612,
+      "surface_distance_at_start_mm": 21.11441572325683,
+      "surface_distance_at_end_mm": 16.112209877212255,
+      "same_or_adjacent_triangle": true,
+      "start_triangle": 11632,
+      "end_triangle": 11634
+    },
+    {
+      "segment": [
+        12,
+        13
+      ],
+      "mica_length_mm": 17.448794632519753,
+      "mhr_projected_chord_mm": 18.372087290776914,
+      "length_ratio": 1.0529144091441365,
+      "length_error_mm": 0.9232926582571632,
+      "direction_difference_degrees": 16.63009998976572,
+      "mhr_turn_angle_degrees": 18.895462647637718,
+      "surface_distance_at_start_mm": 16.112209877212255,
+      "surface_distance_at_end_mm": 11.239516702013686,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11634,
+      "end_triangle": 11637
+    },
+    {
+      "segment": [
+        13,
+        14
+      ],
+      "mica_length_mm": 18.887205018172775,
+      "mhr_projected_chord_mm": 19.94605997730598,
+      "length_ratio": 1.0560620249589285,
+      "length_error_mm": 1.0588549591332015,
+      "direction_difference_degrees": 13.956993606116537,
+      "mhr_turn_angle_degrees": 14.143498455392328,
+      "surface_distance_at_start_mm": 11.239516702013686,
+      "surface_distance_at_end_mm": 6.8130318877855816,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11637,
+      "end_triangle": 11542
+    },
+    {
+      "segment": [
+        14,
+        15
+      ],
+      "mica_length_mm": 21.84609437567039,
+      "mhr_projected_chord_mm": 22.83701006521501,
+      "length_ratio": 1.0453589402528713,
+      "length_error_mm": 0.9909156895446213,
+      "direction_difference_degrees": 11.29297862333756,
+      "mhr_turn_angle_degrees": 13.678227648969346,
+      "surface_distance_at_start_mm": 6.8130318877855816,
+      "surface_distance_at_end_mm": 2.6322439526632864,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11542,
+      "end_triangle": 11472
+    },
+    {
+      "segment": [
+        15,
+        16
+      ],
+      "mica_length_mm": 26.668407335454173,
+      "mhr_projected_chord_mm": 26.089249907914844,
+      "length_ratio": 0.9782830140452606,
+      "length_error_mm": -0.5791574275393272,
+      "direction_difference_degrees": 12.075626977259576,
+      "mhr_turn_angle_degrees": 19.05151637008137,
+      "surface_distance_at_start_mm": 2.6322439526632864,
+      "surface_distance_at_end_mm": 2.9908665343111984,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11472,
+      "end_triangle": 11474
+    },
+    {
+      "segment": [
+        16,
+        17
+      ],
+      "mica_length_mm": 27.904984952640017,
+      "mhr_projected_chord_mm": 26.722049003698608,
+      "length_ratio": 0.9576084362364262,
+      "length_error_mm": -1.1829359489414077,
+      "direction_difference_degrees": 0.9355597105112128,
+      "mhr_turn_angle_degrees": 26.881039033608864,
+      "surface_distance_at_start_mm": 2.9908665343111984,
+      "surface_distance_at_end_mm": 2.629265188233231,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11474,
+      "end_triangle": 11556
+    },
+    {
+      "segment": [
+        17,
+        18
+      ],
+      "mica_length_mm": 28.91370351068563,
+      "mhr_projected_chord_mm": 27.895963356646863,
+      "length_ratio": 0.9648007681318778,
+      "length_error_mm": -1.017740154038764,
+      "direction_difference_degrees": 1.0763917831680376,
+      "mhr_turn_angle_degrees": 27.072058454059604,
+      "surface_distance_at_start_mm": 2.629265188233231,
+      "surface_distance_at_end_mm": 3.035595120263792,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11556,
+      "end_triangle": 11658
+    },
+    {
+      "segment": [
+        18,
+        19
+      ],
+      "mica_length_mm": 28.999188240937755,
+      "mhr_projected_chord_mm": 28.456949664241634,
+      "length_ratio": 0.9813015946449615,
+      "length_error_mm": -0.5422385766961219,
+      "direction_difference_degrees": 10.19114707330596,
+      "mhr_turn_angle_degrees": 15.408279269296175,
+      "surface_distance_at_start_mm": 3.035595120263792,
+      "surface_distance_at_end_mm": 8.149149827256398,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11658,
+      "end_triangle": 11943
+    },
+    {
+      "segment": [
+        19,
+        20
+      ],
+      "mica_length_mm": 27.293052911122683,
+      "mhr_projected_chord_mm": 26.79137626920068,
+      "length_ratio": 0.9816188887496144,
+      "length_error_mm": -0.5016766419220047,
+      "direction_difference_degrees": 8.740799430959141,
+      "mhr_turn_angle_degrees": 14.427023885667024,
+      "surface_distance_at_start_mm": 8.149149827256398,
+      "surface_distance_at_end_mm": 12.209920004574458,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11943,
+      "end_triangle": 12121
+    },
+    {
+      "segment": [
+        20,
+        21
+      ],
+      "mica_length_mm": 25.45939140998822,
+      "mhr_projected_chord_mm": 23.141905628093948,
+      "length_ratio": 0.908973245095518,
+      "length_error_mm": -2.3174857818942725,
+      "direction_difference_degrees": 9.938992909761794,
+      "mhr_turn_angle_degrees": 18.527422103974562,
+      "surface_distance_at_start_mm": 12.209920004574458,
+      "surface_distance_at_end_mm": 16.346824903425812,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 12121,
+      "end_triangle": 11952
+    },
+    {
+      "segment": [
+        21,
+        22
+      ],
+      "mica_length_mm": 21.549354361288092,
+      "mhr_projected_chord_mm": 20.744868491463357,
+      "length_ratio": 0.962667750674241,
+      "length_error_mm": -0.8044858698247371,
+      "direction_difference_degrees": 7.933745846380271,
+      "mhr_turn_angle_degrees": 8.509620927019117,
+      "surface_distance_at_start_mm": 16.346824903425812,
+      "surface_distance_at_end_mm": 19.213483601982396,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11952,
+      "end_triangle": 11796
+    },
+    {
+      "segment": [
+        22,
+        23
+      ],
+      "mica_length_mm": 17.245560116847145,
+      "mhr_projected_chord_mm": 15.812908312159816,
+      "length_ratio": 0.9169263395923121,
+      "length_error_mm": -1.4326518046873273,
+      "direction_difference_degrees": 8.14645407230201,
+      "mhr_turn_angle_degrees": 6.181102824775629,
+      "surface_distance_at_start_mm": 19.213483601982396,
+      "surface_distance_at_end_mm": 16.785470467732956,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11796,
+      "end_triangle": 11567
+    },
+    {
+      "segment": [
+        23,
+        24
+      ],
+      "mica_length_mm": 14.84274553497394,
+      "mhr_projected_chord_mm": 14.800690075533046,
+      "length_ratio": 0.9971665983667375,
+      "length_error_mm": -0.04205545944089423,
+      "direction_difference_degrees": 8.167665889579974,
+      "mhr_turn_angle_degrees": 2.880417395058832,
+      "surface_distance_at_start_mm": 16.785470467732956,
+      "surface_distance_at_end_mm": 14.873147141744969,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11567,
+      "end_triangle": 11486
+    },
+    {
+      "segment": [
+        24,
+        25
+      ],
+      "mica_length_mm": 15.203545660737007,
+      "mhr_projected_chord_mm": 17.005031885757667,
+      "length_ratio": 1.1184911904907142,
+      "length_error_mm": 1.8014862250206598,
+      "direction_difference_degrees": 6.862615739862841,
+      "mhr_turn_angle_degrees": 14.974916234665109,
+      "surface_distance_at_start_mm": 14.873147141744969,
+      "surface_distance_at_end_mm": 16.72611331865617,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11486,
+      "end_triangle": 11425
+    },
+    {
+      "segment": [
+        25,
+        26
+      ],
+      "mica_length_mm": 17.093393835416357,
+      "mhr_projected_chord_mm": 17.701753275664135,
+      "length_ratio": 1.0355903249000966,
+      "length_error_mm": 0.6083594402477785,
+      "direction_difference_degrees": 4.091702292804501,
+      "mhr_turn_angle_degrees": 8.463950372043596,
+      "surface_distance_at_start_mm": 16.72611331865617,
+      "surface_distance_at_end_mm": 17.899776790458517,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11425,
+      "end_triangle": 11427
+    },
+    {
+      "segment": [
+        26,
+        27
+      ],
+      "mica_length_mm": 21.851195708455894,
+      "mhr_projected_chord_mm": 20.0001811705791,
+      "length_ratio": 0.9152900114678624,
+      "length_error_mm": -1.8510145378767933,
+      "direction_difference_degrees": 13.557473540207951,
+      "mhr_turn_angle_degrees": 10.777997264529839,
+      "surface_distance_at_start_mm": 17.899776790458517,
+      "surface_distance_at_end_mm": 12.822247063458274,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11427,
+      "end_triangle": 11431
+    },
+    {
+      "segment": [
+        27,
+        28
+      ],
+      "mica_length_mm": 25.74083020414989,
+      "mhr_projected_chord_mm": 24.705700180046534,
+      "length_ratio": 0.9597864553748358,
+      "length_error_mm": -1.035130024103357,
+      "direction_difference_degrees": 15.288816504317452,
+      "mhr_turn_angle_degrees": 5.147312281432607,
+      "surface_distance_at_start_mm": 12.822247063458274,
+      "surface_distance_at_end_mm": 6.035590504950706,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11431,
+      "end_triangle": 11434
+    },
+    {
+      "segment": [
+        28,
+        29
+      ],
+      "mica_length_mm": 27.059644089140797,
+      "mhr_projected_chord_mm": 25.546168083762687,
+      "length_ratio": 0.9440688872184585,
+      "length_error_mm": -1.5134760053781073,
+      "direction_difference_degrees": 18.408232521132373,
+      "mhr_turn_angle_degrees": 12.932682105237369,
+      "surface_distance_at_start_mm": 6.035590504950706,
+      "surface_distance_at_end_mm": 2.5240570675553258,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11434,
+      "end_triangle": 11438
+    },
+    {
+      "segment": [
+        29,
+        0
+      ],
+      "mica_length_mm": 29.005490428887228,
+      "mhr_projected_chord_mm": 28.777836036560902,
+      "length_ratio": 0.9921513344901213,
+      "length_error_mm": -0.22765439232632495,
+      "direction_difference_degrees": 11.996858407681033,
+      "mhr_turn_angle_degrees": 18.517581693887166,
+      "surface_distance_at_start_mm": 2.5240570675553258,
+      "surface_distance_at_end_mm": 8.539298789104972,
+      "same_or_adjacent_triangle": false,
+      "start_triangle": 11438,
+      "end_triangle": 11442
+    }
+  ],
+  "interpretation_limit": "MHR projected segment lengths are straight 3D chords, not surface geodesic distances. This report diagnoses correspondence ordering and local jumps; it does not validate an anatomical seam."
+}

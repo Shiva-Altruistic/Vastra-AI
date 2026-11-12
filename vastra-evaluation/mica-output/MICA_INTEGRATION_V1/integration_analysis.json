@@ -1,0 +1,33 @@
+{
+  "source_mesh": {
+    "vertices": 18439,
+    "faces": 36874
+  },
+  "full_face_candidate": {
+    "selected_vertices": 3154,
+    "selected_triangles": 6126,
+    "unique_vertices_used_by_selected_triangles": 3153,
+    "mask_vertices_unused_by_selected_triangles": 1,
+    "boundary_edges": 178,
+    "boundary_vertices": 178
+  },
+  "mica_mesh": {
+    "vertices": 5023,
+    "faces": 9976,
+    "watertight": false,
+    "connected_components": 3,
+    "bounds": [
+      [
+        -0.146800473,
+        -1.752905385,
+        -0.291856699
+      ],
+      [
+        0.091249595,
+        -1.405152633,
+        -0.014593464
+      ]
+    ]
+  },
+  "status": "ANALYSIS_ONLY_NO_GEOMETRY_MODIFIED"
+}

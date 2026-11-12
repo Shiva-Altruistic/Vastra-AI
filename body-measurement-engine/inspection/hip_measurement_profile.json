@@ -1,0 +1,89 @@
+{
+  "status": "PROVISIONAL_GEOMETRIC_PROFILE",
+  "known_height_cm": 170.0,
+  "mesh_height_model_units": 1.7735384702682495,
+  "scale_cm_per_model_unit": 95.8535734351944,
+  "hip_landmark_y": 0.019137412309646606,
+  "references": {
+    "hip_landmark_plane": {
+      "y_model_units": 0.019137412309646606,
+      "height_relative_to_hip_landmark_cm": 0.0,
+      "perimeter_cm": 102.91676572253085,
+      "width_cm": 37.09517852317411,
+      "depth_cm": 26.252648387365557,
+      "area_model_units_squared": 0.08577749408608135,
+      "center_distance_model_units": 0.0025455369356066444,
+      "selection_score": 0.9646546473963226
+    },
+    "maximum_width_plane": {
+      "y_model_units": -0.045862587690353396,
+      "height_relative_to_hip_landmark_cm": -6.230482273287636,
+      "perimeter_cm": 104.71870475238303,
+      "width_cm": 38.422014391414685,
+      "depth_cm": 22.56922504026823,
+      "area_model_units_squared": 0.07800041923913287,
+      "center_distance_model_units": 0.004883904953628177,
+      "selection_score": 0.8036110207082436
+    },
+    "maximum_perimeter_plane": {
+      "y_model_units": -0.045862587690353396,
+      "height_relative_to_hip_landmark_cm": -6.230482273287636,
+      "perimeter_cm": 104.71870475238303,
+      "width_cm": 38.422014391414685,
+      "depth_cm": 22.56922504026823,
+      "area_model_units_squared": 0.07800041923913287,
+      "center_distance_model_units": 0.004883904953628177,
+      "selection_score": 0.8036110207082436
+    },
+    "maximum_depth_plane": {
+      "y_model_units": 0.04413741230964661,
+      "height_relative_to_hip_landmark_cm": 2.39633933587986,
+      "perimeter_cm": 101.40938365536437,
+      "width_cm": 36.213029147001436,
+      "depth_cm": 26.50567202867389,
+      "area_model_units_squared": 0.0842325976166111,
+      "center_distance_model_units": 0.0038747466902726113,
+      "selection_score": 0.8242772964586902
+    },
+    "weighted_consensus": {
+      "y": 0.0002130424146694048,
+      "perimeter": 1.0787391497932697,
+      "width": 0.39146562111707245,
+      "depth": 0.2615298476074036,
+      "area": 0.08398147385270847,
+      "compactness": 0.9073858136733262,
+      "center_distance": 0.001881067838638078
+    }
+  },
+  "accepted_candidate_band": {
+    "score_tolerance": 0.01,
+    "candidate_count": 8,
+    "y_min": -0.036862587690353395,
+    "y_max": 0.04013741230964661,
+    "vertical_span_cm": 7.38072515450997,
+    "variation_cm": {
+      "perimeter_cm": {
+        "minimum": 101.68456151452278,
+        "maximum": 104.43802263896349,
+        "range": 2.7534611244407046
+      },
+      "width_cm": {
+        "minimum": 36.36082992651732,
+        "maximum": 38.34089472676521,
+        "range": 1.980064800247888
+      },
+      "depth_cm": {
+        "minimum": 23.055360252322366,
+        "maximum": 26.498338251956795,
+        "range": 3.4429779996344294
+      }
+    }
+  },
+  "limitations": [
+    "A geometric cross-section is not a validated tape measurement.",
+    "Hip joint landmarks do not define the maximum hip circumference plane.",
+    "Single-view reconstruction may distort body depth and surface shape.",
+    "Height calibration assumes reconstructed mesh height equals true stature.",
+    "No physical tape-measure reference has been supplied."
+  ]
+}

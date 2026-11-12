@@ -1,0 +1,190 @@
+{
+  "status": "V2_ROUTE_INTEGRITY_AUDIT",
+  "route": {
+    "closed": true,
+    "point_count": 120,
+    "segment_count": 119,
+    "zero_length_steps": [],
+    "total_length_mm": 809.0871835536467
+  },
+  "anchor_order": {
+    "expected_anchor_count": 30,
+    "foreign_anchor_events": [],
+    "foreign_anchor_event_count": 0
+  },
+  "self_intersection": {
+    "non_adjacent_intersections": [
+      {
+        "route_segment_indices": [
+          32,
+          34
+        ],
+        "distance_mm": 6.505213034913027e-16
+      },
+      {
+        "route_segment_indices": [
+          32,
+          35
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "route_segment_indices": [
+          33,
+          35
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "route_segment_indices": [
+          42,
+          44
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "route_segment_indices": [
+          42,
+          45
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "route_segment_indices": [
+          43,
+          45
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "route_segment_indices": [
+          76,
+          78
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "route_segment_indices": [
+          76,
+          79
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "route_segment_indices": [
+          77,
+          79
+        ],
+        "distance_mm": 0.0
+      },
+      {
+        "route_segment_indices": [
+          108,
+          110
+        ],
+        "distance_mm": 0.6705446247009711
+      }
+    ],
+    "intersection_count": 10,
+    "near_pairs_below_3mm": [
+      {
+        "route_segment_indices": [
+          3,
+          5
+        ],
+        "distance_mm": 2.9154279423714513
+      },
+      {
+        "route_segment_indices": [
+          36,
+          38
+        ],
+        "distance_mm": 2.5955526024423965
+      },
+      {
+        "route_segment_indices": [
+          55,
+          57
+        ],
+        "distance_mm": 2.2897974119472635
+      },
+      {
+        "route_segment_indices": [
+          67,
+          69
+        ],
+        "distance_mm": 1.025567173704944
+      },
+      {
+        "route_segment_indices": [
+          72,
+          74
+        ],
+        "distance_mm": 1.8640584331384307
+      },
+      {
+        "route_segment_indices": [
+          82,
+          84
+        ],
+        "distance_mm": 2.1223218170137694
+      },
+      {
+        "route_segment_indices": [
+          86,
+          88
+        ],
+        "distance_mm": 2.7955188861455924
+      },
+      {
+        "route_segment_indices": [
+          89,
+          91
+        ],
+        "distance_mm": 2.4244026573802175
+      },
+      {
+        "route_segment_indices": [
+          93,
+          95
+        ],
+        "distance_mm": 1.8066930523070646
+      },
+      {
+        "route_segment_indices": [
+          97,
+          99
+        ],
+        "distance_mm": 2.2772175081595845
+      },
+      {
+        "route_segment_indices": [
+          98,
+          100
+        ],
+        "distance_mm": 1.7375438072772489
+      },
+      {
+        "route_segment_indices": [
+          103,
+          105
+        ],
+        "distance_mm": 1.8850045407597047
+      }
+    ],
+    "near_pair_count": 12
+  },
+  "curvature": {
+    "maximum_turn_angle_degrees": 180.0,
+    "mean_turn_angle_degrees": 39.38514860395524,
+    "turns_over_45_degrees": 39,
+    "turns_over_90_degrees": 12
+  },
+  "degenerate_segments": [],
+  "decision": "REJECT_FOR_CUTTING",
+  "limitations": [
+    "This is a geometric route audit, not anatomical approval.",
+    "Near-pair distances are measured in 3D, not along the surface.",
+    "A basic integrity pass does not establish a production-ready seam."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "status": "CANDIDATE_CREATED_GEOMETRY_CHECKS_PASSED",
+  "method": "Geodesic Gaussian interpolation of 30 boundary displacement vectors with smooth radial falloff and exact boundary constraints.",
+  "parameters": {
+    "gaussian_sigma_mm": 35.0,
+    "fade_radius_mm": 120.0,
+    "boundary_constraint_count": 30
+  },
+  "source": {
+    "mica_obj": "vastra-evaluation/mica-output/person4_alignment/mica_head_person4_fresh_aligned.obj",
+    "mhr_npz": "vastra-evaluation/vastra.npz",
+    "v4_correspondence": "vastra-evaluation/mica-output/person4_alignment/CONSTRAINED_SURFACE_PATHS_V4/surface_paths_v4.npz"
+  },
+  "counts": {
+    "mica_vertices": 5023,
+    "mica_faces": 9976,
+    "mhr_vertices": 18439,
+    "mhr_faces": 36874,
+    "boundary_vertices": 30
+  },
+  "boundary_displacement_mm": {
+    "min": 2.524079636608553,
+    "mean": 16.724726361628456,
+    "median": 16.384951792760386,
+    "p95": 32.211780995884084,
+    "max": 33.31672093359891
+  },
+  "boundary_fit_residual_mm": {
+    "min": 0.0,
+    "mean": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "all_vertex_displacement_mm": {
+    "min": 0.0,
+    "mean": 0.45033167694104603,
+    "median": 0.0,
+    "p95": 0.6240464772269301,
+    "max": 33.31672093359891
+  },
+  "protected_region": {
+    "vertices_at_or_beyond_fade_radius": 4728,
+    "maximum_displacement_mm": 0.0,
+    "vertices_with_negligible_motion": 4728
+  },
+  "mesh_quality": {
+    "degenerate_face_count": 0,
+    "flipped_face_count": 0,
+    "severe_area_change_face_count": 0,
+    "area_ratio_min": 0.8710027557643395,
+    "area_ratio_p05": 1.0,
+    "area_ratio_median": 1.0,
+    "area_ratio_p95": 1.0,
+    "area_ratio_max": 1.6679630994858032,
+    "minimum_face_normal_dot": 0.7847089996583376
+  },
+  "limitations": [
+    "This is a deformation candidate, not a welded head-body mesh.",
+    "The boundary targets are the existing V4 projected correspondences.",
+    "The fade radius is a controlled test parameter, not an anatomical guarantee.",
+    "Self-intersection testing is not performed by this script.",
+    "Facial landmark preservation must be visually and numerically validated.",
+    "The original MICA OBJ, MHR NPZ, and skeleton were not modified."
+  ],
+  "outputs": {
+    "candidate_obj": "vastra-evaluation/mica-output/person4_alignment/MICA_LOWER_HEAD_DEFORMATION_V1/mica_lower_head_deformed_candidate.obj",
+    "inspection_glb": "vastra-evaluation/mica-output/person4_alignment/MICA_LOWER_HEAD_DEFORMATION_V1/mica_lower_head_deformation_inspection.glb",
+    "report": "vastra-evaluation/mica-output/person4_alignment/MICA_LOWER_HEAD_DEFORMATION_V1/deformation_candidate_report.json"
+  }
+}

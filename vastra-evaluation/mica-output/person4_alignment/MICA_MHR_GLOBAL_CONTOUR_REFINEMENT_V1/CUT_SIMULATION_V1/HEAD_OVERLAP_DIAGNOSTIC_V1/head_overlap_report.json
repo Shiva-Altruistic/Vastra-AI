@@ -1,0 +1,89 @@
+{
+  "units": "millimetres",
+  "method": "surface samples to nearest mesh vertex; approximate proximity, not exact triangle distance",
+  "mica_to_mhr_head": {
+    "mean_mm": 7.749048066021176,
+    "median_mm": 6.417430360937553,
+    "p05_mm": 1.2954422145023154,
+    "p95_mm": 16.635130061231525,
+    "max_mm": 33.87582951593645,
+    "within_2mm_percent": 10.22,
+    "within_5mm_percent": 40.489999999999995,
+    "within_10mm_percent": 69.27
+  },
+  "mhr_head_to_mica": {
+    "mean_mm": 9.36035673288402,
+    "median_mm": 8.334286686502987,
+    "p05_mm": 2.2647898905476938,
+    "p95_mm": 19.093513428359877,
+    "max_mm": 34.17239670782311,
+    "within_2mm_percent": 3.81,
+    "within_5mm_percent": 24.23,
+    "within_10mm_percent": 61.09
+  },
+  "mica_to_mhr_body": {
+    "mean_mm": 152.712008229206,
+    "median_mm": 153.91118044092917,
+    "p05_mm": 23.896388010153263,
+    "p95_mm": 277.9511778727688,
+    "max_mm": 295.9741516881689,
+    "within_2mm_percent": 0.02,
+    "within_5mm_percent": 0.29,
+    "within_10mm_percent": 1.0
+  },
+  "mhr_body_to_mica": {
+    "mean_mm": 572.8453178990692,
+    "median_mm": 508.7768290482984,
+    "p05_mm": 95.86456223195785,
+    "p95_mm": 1301.420404820445,
+    "max_mm": 1386.2535682168777,
+    "within_2mm_percent": 0.0,
+    "within_5mm_percent": 0.0,
+    "within_10mm_percent": 0.03
+  },
+  "bounds_mm": {
+    "mica": [
+      [
+        -146.79674,
+        -1752.939738,
+        -291.869248
+      ],
+      [
+        91.255019,
+        -1405.167928,
+        -14.570137
+      ]
+    ],
+    "mhr_head": [
+      [
+        -148.0591893196106,
+        -1740.3241395950317,
+        -290.9974157810211
+      ],
+      [
+        102.49421745538712,
+        -1399.6624946594238,
+        7.818936370313168
+      ]
+    ],
+    "mhr_body": [
+      [
+        -318.4313178062439,
+        -1516.109585762024,
+        -334.40375328063965
+      ],
+      [
+        290.88959097862244,
+        -31.030552461743355,
+        158.4051549434662
+      ]
+    ]
+  },
+  "source_meshes_modified": false,
+  "skeleton_modified": false,
+  "limitations": [
+    "Nearest-vertex distances approximate surface distance.",
+    "This does not prove mesh intersection or watertight attachment.",
+    "No geometry is modified."
+  ]
+}

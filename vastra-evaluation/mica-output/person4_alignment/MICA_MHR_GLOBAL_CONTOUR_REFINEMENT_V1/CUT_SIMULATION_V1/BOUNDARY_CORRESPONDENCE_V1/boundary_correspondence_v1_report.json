@@ -1,0 +1,68 @@
+{
+  "stage": "Boundary Correspondence Audit V1",
+  "mica_mesh": "vastra-evaluation/mica-output/person4_alignment/mica_head_person4_fresh_aligned.obj",
+  "mica_boundary_indices": "vastra-evaluation/mica-output/person4_alignment/BOUNDARY_RECOVERY_V1/mica_lower_boundary_ordered_indices.npy",
+  "mhr_region": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/CUT_SIMULATION_V1/region_00.ply",
+  "mica_boundary_vertex_count": 30,
+  "mhr_cut_boundary_vertex_count": 119,
+  "mica_boundary_perimeter_mm": 678.0687824387874,
+  "mhr_cut_boundary_perimeter_mm": 809.8321220630767,
+  "perimeter_difference_mm": 131.76333962428933,
+  "perimeter_difference_percent": 19.43214951592087,
+  "mica_to_mhr_cut_sampled_distance": {
+    "mean_mm": 16.852912166512624,
+    "median_mm": 16.26711251957371,
+    "p90_mm": 31.30345743605962,
+    "p95_mm": 32.98044226412909,
+    "max_mm": 33.983973281830266,
+    "min_mm": 0.08963647275249258
+  },
+  "mhr_cut_to_mica_sampled_distance": {
+    "mean_mm": 16.320944365785213,
+    "median_mm": 15.875672902879241,
+    "p90_mm": 31.468460330062584,
+    "p95_mm": 33.37272030857264,
+    "max_mm": 36.031622536834355,
+    "min_mm": 0.7685139220038028
+  },
+  "mica_to_mhr_cut_vertex_distance": {
+    "mean_mm": 16.74844318516305,
+    "median_mm": 16.43587961931038,
+    "p90_mm": 30.77583928590014,
+    "p95_mm": 32.2602778885344,
+    "max_mm": 33.53754306084562,
+    "min_mm": 2.5537272113279763
+  },
+  "mhr_cut_to_mica_vertex_distance": {
+    "mean_mm": 16.383069239074835,
+    "median_mm": 15.917113899504432,
+    "p90_mm": 31.45384865682787,
+    "p95_mm": 33.228757238945555,
+    "max_mm": 36.031622536834355,
+    "min_mm": 1.280016007686467
+  },
+  "optimized_targets_to_mhr_cut_distance": {
+    "mean_mm": 3.254297407163275e-05,
+    "median_mm": 2.7837201469502534e-05,
+    "p90_mm": 6.073750137811147e-05,
+    "p95_mm": 6.220603055184761e-05,
+    "max_mm": 6.52478298111926e-05,
+    "min_mm": 3.842596810129858e-06
+  },
+  "optimized_targets_to_mica_boundary_distance": {
+    "mean_mm": 16.644471845189077,
+    "median_mm": 16.24576649501144,
+    "p90_mm": 30.858108091256856,
+    "p95_mm": 32.34603506687429,
+    "max_mm": 33.78399565555871,
+    "min_mm": 2.5295688937179714
+  },
+  "sample_count_per_direction": 150,
+  "anatomical_fit_pass": false,
+  "limitations": [
+    "This audit measures geometric boundary proximity only.",
+    "It does not prove one-to-one anatomical correspondence.",
+    "It does not evaluate normals, curvature compatibility, or skin overlap.",
+    "No mesh geometry is modified."
+  ]
+}

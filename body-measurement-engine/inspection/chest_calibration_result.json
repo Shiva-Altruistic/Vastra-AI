@@ -1,0 +1,137 @@
+{
+  "status": "GEOMETRY_VALID_UNCALIBRATED",
+  "measurement_type": "TORSO_CROSS_SECTION_PERIMETER",
+  "anatomical_validation": "NOT_TAPE_VALIDATED",
+  "target_height_above_hip_cm": 38.0,
+  "selected_offset_cm": -1.1102230246251565e-16,
+  "selected_height_above_hip_cm": 38.0,
+  "perimeter_cm": 96.77807505617744,
+  "width_cm": 29.324752829351272,
+  "depth_cm": 33.26230013610278,
+  "area_cm2": 677.9373998634625,
+  "centre_distance_cm": 1.5679934388811394,
+  "local_perimeter_spread_cm": 0.2930313536767102,
+  "samples": [
+    {
+      "offset_cm": -0.5,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.5244066454265888,
+      "perimeter_cm": 96.02647794321197,
+      "area_cm2": 669.3015439031283,
+      "width_cm": 29.218831619474585,
+      "depth_cm": 32.92733254933027
+    },
+    {
+      "offset_cm": -0.4,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.5010437448265666,
+      "perimeter_cm": 96.1831734637193,
+      "area_cm2": 671.0900978435083,
+      "width_cm": 29.240015861449905,
+      "depth_cm": 32.99170642977371
+    },
+    {
+      "offset_cm": -0.30000000000000004,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.4724319651871587,
+      "perimeter_cm": 96.33814899411183,
+      "area_cm2": 672.8540562027994,
+      "width_cm": 29.261200103425267,
+      "depth_cm": 33.05771341901166
+    },
+    {
+      "offset_cm": -0.20000000000000007,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.4330392471143927,
+      "perimeter_cm": 96.48670211526778,
+      "area_cm2": 674.5792631905368,
+      "width_cm": 29.282384345400587,
+      "depth_cm": 33.12372040824961
+    },
+    {
+      "offset_cm": -0.10000000000000009,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.265687849144811,
+      "perimeter_cm": 96.63188061282133,
+      "area_cm2": 676.2696660014507,
+      "width_cm": 29.303568587375953,
+      "depth_cm": 33.19210752607953
+    },
+    {
+      "offset_cm": -1.1102230246251565e-16,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.5679934388811394,
+      "perimeter_cm": 96.77807505617744,
+      "area_cm2": 677.9373998634625,
+      "width_cm": 29.324752829351272,
+      "depth_cm": 33.26230013610278
+    },
+    {
+      "offset_cm": 0.09999999999999987,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.5454404475210601,
+      "perimeter_cm": 96.92491196649804,
+      "area_cm2": 679.5906758422286,
+      "width_cm": 29.345937071326635,
+      "depth_cm": 33.33249274612603
+    },
+    {
+      "offset_cm": 0.19999999999999984,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.5375335376240051,
+      "perimeter_cm": 97.07267957872938,
+      "area_cm2": 681.2319686386834,
+      "width_cm": 29.367121313301954,
+      "depth_cm": 33.40268535614927
+    },
+    {
+      "offset_cm": 0.2999999999999998,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 1.5779909920833746,
+      "perimeter_cm": 97.22226779726616,
+      "area_cm2": 682.8504689227123,
+      "width_cm": 29.388305555277316,
+      "depth_cm": 33.47287796617252
+    },
+    {
+      "offset_cm": 0.3999999999999998,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 2.1598653086864883,
+      "perimeter_cm": 97.36834777427374,
+      "area_cm2": 684.3562855479316,
+      "width_cm": 29.409489797252636,
+      "depth_cm": 33.54307057619576
+    },
+    {
+      "offset_cm": 0.4999999999999998,
+      "loop_count": 3,
+      "valid": true,
+      "reason": "GEOMETRY_VALID",
+      "centre_distance_cm": 2.138008377366586,
+      "perimeter_cm": 97.51211718544695,
+      "area_cm2": 685.8159500396156,
+      "width_cm": 29.430674039228002,
+      "depth_cm": 33.61326318621901
+    }
+  ]
+}

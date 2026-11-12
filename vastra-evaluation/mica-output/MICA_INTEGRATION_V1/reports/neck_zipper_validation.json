@@ -1,0 +1,52 @@
+{
+  "artifact": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/neck_zipper_candidate.npz",
+  "vertices": 284,
+  "triangles": 284,
+  "unique_edges": 568,
+  "boundary_edges": 284,
+  "nonmanifold_edges": 0,
+  "topology_valid": true,
+  "euler_characteristic": 0,
+  "winding_consistent": true,
+  "opposing_normal_pairs": 65,
+  "triangle_quality": {
+    "min_area": 7.885335593646187e-07,
+    "mean_area": 1.3742504725665405e-05,
+    "degenerate_count": 0,
+    "min_angle_degrees": 0.87011642086774,
+    "mean_min_angle_degrees": 21.615882449985634,
+    "triangles_below_10_degrees": 56,
+    "max_aspect_ratio": 11.010928983898877,
+    "mean_aspect_ratio": 2.5081850394503347,
+    "p95_aspect_ratio": 4.520443571391491
+  },
+  "edge_lengths": {
+    "min": 0.0009567297965981178,
+    "max": 0.02393360941982971,
+    "mean": 0.007842371951653347,
+    "p95": 0.015527365432249394
+  },
+  "seam_mismatch": {
+    "mean": 0.008093381396041124,
+    "max": 0.016369280143838844,
+    "p95": 0.014477497853645669
+  },
+  "source_normal_comparison": {
+    "MICA": {
+      "mean_signed_dot": -0.13219261196476154,
+      "mean_absolute_dot": 0.657391661572617,
+      "min_signed_dot": -0.9985233382125183,
+      "max_signed_dot": 0.9938109937802709
+    },
+    "MHR": {
+      "mean_signed_dot": 0.10002373649922569,
+      "mean_absolute_dot": 0.6268128849464208,
+      "min_signed_dot": -0.9994302537181747,
+      "max_signed_dot": 0.9999858282221676
+    }
+  },
+  "self_intersection": {
+    "status": "NOT_CHECKED",
+    "detail": "No FCL Available! Please install the python-fcl library"
+  }
+}

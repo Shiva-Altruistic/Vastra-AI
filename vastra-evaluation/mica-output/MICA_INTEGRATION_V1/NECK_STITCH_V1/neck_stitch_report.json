@@ -1,0 +1,64 @@
+{
+  "status": "PROVISIONAL_NECK_STITCH_GEOMETRY_CANDIDATE",
+  "source_files": {
+    "mhr": "vastra-evaluation/vastra.npz",
+    "mica_original_cut": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/mica_head_surface_cut_candidate_v2.npz",
+    "seam_correspondence": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/ordered_seam_correspondence.npz",
+    "mhr_face_mask": "phase3_2/diagnostics/full_face_candidate/full_face_triangle_mask.npy"
+  },
+  "selected_mica_component": 0,
+  "selected_mica_component_faces": 4222,
+  "mhr_neck_boundary_vertices": 178,
+  "mica_neck_boundary_vertices": 106,
+  "bridge_triangle_count": 284,
+  "alignment": {
+    "mean_sampled_distance_mm": 8.18699529801646,
+    "p95_sampled_distance_mm": 15.95799949172887,
+    "max_sampled_distance_mm": 17.739243104125872,
+    "mica_loop_reversed": false,
+    "cyclic_shift": 62
+  },
+  "mesh_validation": {
+    "combined_vertex_count": 23568,
+    "combined_face_count": 35254,
+    "degenerate_face_count": 0,
+    "nonmanifold_edge_count": 0,
+    "boundary_edge_count": 30,
+    "watertight": false,
+    "winding_consistent": false,
+    "connected_face_components": 1
+  },
+  "preserved_mica_components": [
+    {
+      "component_id": 1,
+      "face_count": 3578,
+      "scene_name": "MICA_PRESERVED_COMPONENT_1",
+      "boundary_loop_sizes": [
+        32,
+        106
+      ]
+    },
+    {
+      "component_id": 2,
+      "face_count": 1088,
+      "scene_name": "MICA_PRESERVED_COMPONENT_2",
+      "boundary_loop_sizes": []
+    },
+    {
+      "component_id": 3,
+      "face_count": 1088,
+      "scene_name": "MICA_PRESERVED_COMPONENT_3",
+      "boundary_loop_sizes": []
+    }
+  ],
+  "rig": {
+    "mhr_rig_source_preserved": true,
+    "rig_in_exported_glb": false,
+    "skin_weights_transferred_to_mica": false
+  },
+  "outputs": {
+    "glb": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/NECK_STITCH_V1/vastra_neck_stitched_v1.glb",
+    "obj": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/NECK_STITCH_V1/vastra_neck_stitched_v1.obj",
+    "report": "vastra-evaluation/mica-output/MICA_INTEGRATION_V1/NECK_STITCH_V1/neck_stitch_report.json"
+  }
+}

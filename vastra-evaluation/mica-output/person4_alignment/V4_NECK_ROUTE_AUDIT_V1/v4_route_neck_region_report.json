@@ -1,0 +1,61 @@
+{
+  "status": "V4_ROUTE_CONNECTIVITY_AND_LOCAL_REGION_AUDITED",
+  "source": {
+    "mhr": "vastra-evaluation/vastra.npz",
+    "mica": "vastra-evaluation/mica-output/person4_alignment/mica_head_person4_fresh_aligned.obj",
+    "v4": "vastra-evaluation/mica-output/person4_alignment/CONSTRAINED_SURFACE_PATHS_V4/surface_paths_v4.npz"
+  },
+  "mesh": {
+    "refined_vertices": 73750,
+    "refined_faces": 147496,
+    "unique_edges": 221244,
+    "route_points": 120
+  },
+  "route": {
+    "length_mm": 819.1262536130707,
+    "mica_boundary_perimeter_mm": 678.0687824387874,
+    "route_to_mica_perimeter_ratio": 1.2080282632492632,
+    "route_to_refined_vertex_error_mm": {
+      "min": 0.0,
+      "mean": 0.86482436825847,
+      "median": 0.0,
+      "p95": 4.886321593877529,
+      "max": 6.797673196550706
+    },
+    "consecutive_mapping": {
+      "same_vertex": 25,
+      "mesh_edge": 94,
+      "not_direct_edge": 0
+    },
+    "nonlocal_clearance_min_mm": 6.704530826462898,
+    "nonlocal_segment_pair_counts_below_mm": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "5": 0
+    }
+  },
+  "route_to_mica_boundary_nearest_distance_mm": {
+    "min": 2.524079636608553,
+    "mean": 17.770856602321327,
+    "median": 16.630281624200784,
+    "p95": 33.20136283984188,
+    "max": 37.16974165471149
+  },
+  "local_patch": {
+    "refined_vertices": 464,
+    "faces": 746,
+    "vertex_rings_from_route": 2
+  },
+  "interpretation_limits": [
+    "This tests continuity on the refined MHR mesh, not anatomical correctness.",
+    "The nearest MICA boundary distance is not a paired anatomical correspondence.",
+    "The V4 route remains a diagnostic candidate, not an approved cut or seam.",
+    "No original mesh, topology, or skeleton was modified."
+  ],
+  "outputs": {
+    "glb": "vastra-evaluation/mica-output/person4_alignment/V4_NECK_ROUTE_AUDIT_V1/v4_route_neck_region_inspection.glb",
+    "csv": "vastra-evaluation/mica-output/person4_alignment/V4_NECK_ROUTE_AUDIT_V1/route_point_audit.csv",
+    "report": "vastra-evaluation/mica-output/person4_alignment/V4_NECK_ROUTE_AUDIT_V1/v4_route_neck_region_report.json"
+  }
+}

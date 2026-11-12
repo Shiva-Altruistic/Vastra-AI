@@ -1,0 +1,15 @@
+{
+  "boundary_vertices": 178,
+  "ordered_loop_closed": true,
+  "unique_mica_triangles_hit": 129,
+  "projection_distance_mm": {
+    "mean": 2.665997034551591,
+    "p95": 3.937754072041929,
+    "maximum": 4.453920904202703
+  },
+  "projected_loop_step_mm": {
+    "mean": 4.536003728553448,
+    "p95": 6.398115001138294,
+    "maximum": 10.519495331062368
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": "V8_GLOBAL_TRANSLATION_FEASIBILITY",
+  "source_geometry_modified": false,
+  "facial_landmarks_modified": false,
+  "skeleton_modified": false,
+  "translation_candidates": {
+    "original": {
+      "mean_mm": 16.724728025136024,
+      "median_mm": 16.384966633062106,
+      "p95_mm": 32.211751841408145,
+      "max_mm": 33.31667444359744,
+      "within_5mm": 5,
+      "within_10mm": 9,
+      "translation_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "mean_displacement": {
+      "mean_mm": 11.269665379049027,
+      "median_mm": 10.393516003961228,
+      "p95_mm": 23.638676874432885,
+      "max_mm": 24.959533552053003,
+      "within_5mm": 6,
+      "within_10mm": 14,
+      "translation_mm": [
+        -0.6075569164832063,
+        -7.0959063906872535,
+        8.875623937783343
+      ]
+    },
+    "median_displacement": {
+      "mean_mm": 11.065424152980444,
+      "median_mm": 7.611420230288472,
+      "p95_mm": 26.663842658963794,
+      "max_mm": 28.865222716137303,
+      "within_5mm": 10,
+      "within_10mm": 17,
+      "translation_mm": [
+        -0.8193589504818599,
+        -3.1565216427509313,
+        11.35435358617326
+      ]
+    },
+    "half_mean_displacement": {
+      "mean_mm": 13.766616127702417,
+      "median_mm": 13.513182502653436,
+      "p95_mm": 26.965522781966076,
+      "max_mm": 29.384961137030373,
+      "within_5mm": 6,
+      "within_10mm": 10,
+      "translation_mm": [
+        -0.30377845824160316,
+        -3.5479531953436267,
+        4.437811968891672
+      ]
+    },
+    "half_median_displacement": {
+      "mean_mm": 13.540755022992522,
+      "median_mm": 11.846936281304705,
+      "p95_mm": 28.670309775668855,
+      "max_mm": 31.039055174010148,
+      "within_5mm": 7,
+      "within_10mm": 11,
+      "translation_mm": [
+        -0.40967947524092996,
+        -1.5782608213754656,
+        5.67717679308663
+      ]
+    }
+  },
+  "best_mean_direction_shift": {
+    "alpha": 1.5,
+    "translation_mm": [
+      -0.9113353747248095,
+      -10.64385958603088,
+      13.313435906675014
+    ],
+    "mean_mm": 9.317213039498693,
+    "median_mm": 8.301321972863043,
+    "p95_mm": 21.02948707655248,
+    "max_mm": 22.052301257812356,
+    "within_5mm": 8,
+    "within_10mm": 19
+  }
+}

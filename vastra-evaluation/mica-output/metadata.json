@@ -1,0 +1,15 @@
+{
+  "input_image": "/mnt/c/Users/karet/sam3d-project/vastra-evaluation/vastra.jpeg",
+  "selected_face_bbox": [
+    511.958251953125,
+    60.59336853027344,
+    659.6175537109375,
+    234.8733673095703
+  ],
+  "face_detection_confidence": 0.9022198915481567,
+  "vertices": 5023,
+  "faces": 9976,
+  "identity_coefficients": 300,
+  "checkpoint_epoch": 647,
+  "device": "cpu"
+}

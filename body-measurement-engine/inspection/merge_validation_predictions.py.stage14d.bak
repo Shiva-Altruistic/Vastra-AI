@@ -1,0 +1,101 @@
+import argparse
+import csv
+from pathlib import Path
+
+
+def read_csv(path):
+    with Path(path).open(
+        "r", newline="", encoding="utf-8-sig"
+    ) as f:
+        reader = csv.DictReader(f)
+        return list(reader), list(reader.fieldnames or [])
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--predictions", required=True)
+    parser.add_argument("--validation", required=True)
+    args = parser.parse_args()
+
+    predictions, prediction_fields = read_csv(args.predictions)
+    existing, validation_fields = read_csv(args.validation)
+
+    fields = list(dict.fromkeys(validation_fields + prediction_fields))
+
+    # Keep records uniquely identified by subject and measurement type.
+    records = {}
+
+    for row in existing:
+        key = (
+            row.get("subject_id", "").strip(),
+            row.get("measurement_type", "").strip(),
+        )
+
+        if not all(key):
+            raise ValueError(f"Invalid existing validation key: {key}")
+
+        if key in records:
+            raise ValueError(f"Duplicate existing validation record: {key}")
+
+        records[key] = row
+
+    added = 0
+    updated = 0
+
+    for prediction in predictions:
+        key = (
+            prediction["subject_id"].strip(),
+            prediction["measurement_type"].strip(),
+        )
+
+        if not all(key):
+            raise ValueError(f"Invalid prediction key: {key}")
+
+        if key not in records:
+            row = {field: "" for field in fields}
+            row.update(prediction)
+            row["reference_status"] = "unverified"
+            records[key] = row
+            added += 1
+            continue
+
+        row = records[key]
+
+        # Update prediction metadata, never physical reference values.
+        protected = {
+            "reference_cm",
+            "reference_status",
+            "measurement_protocol",
+            "image_view",
+            "pose",
+            "clothing",
+            "reconstruction_notes",
+        }
+
+        for field, value in prediction.items():
+            if field not in protected:
+                row[field] = value
+
+        # Preserve verified references and all reference metadata.
+        if not row.get("reference_status"):
+            row["reference_status"] = "unverified"
+
+        updated += 1
+
+    output = Path(args.validation)
+    output.parent.mkdir(parents=True, exist_ok=True)
+
+    with output.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(records.values())
+
+    print("Validation dataset merge complete")
+    print("Predictions added:", added)
+    print("Existing records updated:", updated)
+    print("Total records:", len(records))
+    print("Output:", output)
+
+
+if __name__ == "__main__":
+    main()

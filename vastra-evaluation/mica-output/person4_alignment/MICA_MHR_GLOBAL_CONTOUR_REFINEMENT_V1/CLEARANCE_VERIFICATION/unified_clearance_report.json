@@ -1,0 +1,53 @@
+{
+  "V2": {
+    "point_count": 120,
+    "edge_count": 119,
+    "closure_gap_before_normalization_mm": 0.0,
+    "length_mm": 809.8320874373085,
+    "minimum_edge_length_mm": 0.6705210896052599,
+    "maximum_edge_length_mm": 18.337021882446322,
+    "minimum_nonlocal_clearance_mm": 4.454399964798887,
+    "minimum_clearance_edge_pair": [
+      80,
+      83
+    ],
+    "nonlocal_pairs_under_2mm": 0,
+    "close_pairs": [],
+    "adjacency_exclusion": "cyclic edge separation <= 2",
+    "distance_method": "finite segment endpoint projections plus interior solution"
+  },
+  "CANDIDATE_81": {
+    "point_count": 120,
+    "edge_count": 119,
+    "closure_gap_before_normalization_mm": 0.0,
+    "length_mm": 809.8320916026598,
+    "minimum_edge_length_mm": 0.6705210896052599,
+    "maximum_edge_length_mm": 18.337021882446322,
+    "minimum_nonlocal_clearance_mm": 4.875802503292999,
+    "minimum_clearance_edge_pair": [
+      98,
+      101
+    ],
+    "nonlocal_pairs_under_2mm": 0,
+    "close_pairs": [],
+    "adjacency_exclusion": "cyclic edge separation <= 2",
+    "distance_method": "finite segment endpoint projections plus interior solution"
+  },
+  "GLOBAL_V1": {
+    "point_count": 120,
+    "edge_count": 119,
+    "closure_gap_before_normalization_mm": 0.0,
+    "length_mm": 808.4321400384752,
+    "minimum_edge_length_mm": 0.6705210896052599,
+    "maximum_edge_length_mm": 18.337021882446322,
+    "minimum_nonlocal_clearance_mm": 3.4380990754053125,
+    "minimum_clearance_edge_pair": [
+      97,
+      100
+    ],
+    "nonlocal_pairs_under_2mm": 0,
+    "close_pairs": [],
+    "adjacency_exclusion": "cyclic edge separation <= 2",
+    "distance_method": "finite segment endpoint projections plus interior solution"
+  }
+}

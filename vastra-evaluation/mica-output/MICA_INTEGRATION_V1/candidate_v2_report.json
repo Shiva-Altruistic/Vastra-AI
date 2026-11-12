@@ -1,0 +1,11 @@
+{
+  "candidate": "Vastra MICA-MHR V2",
+  "coordinate_frame": "SAM-3D exported coordinate frame",
+  "coordinate_transform_max_error": 1.2399112601157483e-07,
+  "remaining_mhr_faces": 30748,
+  "mica_faces": 9976,
+  "original_geometry_modified": false,
+  "meshes_stitched": false,
+  "skinning_transferred": false,
+  "status": "TRANSFORMED_GEOMETRY_CANDIDATE"
+}

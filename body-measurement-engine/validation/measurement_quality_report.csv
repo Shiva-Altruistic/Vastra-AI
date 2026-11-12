@@ -1,0 +1,9 @@
+subject_id,measurement_type,predicted_cm,repeat_1_cm,repeat_2_cm,repeat_3_cm,median_reference_cm,minimum_reading_cm,maximum_reading_cm,reading_range_cm,standard_deviation_cm,coefficient_of_variation_percent,max_allowed_range_cm,max_allowed_cv_percent,height_cm,height_verified,measurement_location_notes,protocol_id,protocol_status,quality_status,quality_flags,review_status
+subject_001,upper_thigh_right,64.4395,,,,,,,,,,1.000,1.000,175.0,false,,THIGH-GEO-01,PROVISIONAL,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric,NOT_READY
+subject_001,upper_thigh_left,64.7879,,,,,,,,,,1.000,1.000,175.0,false,,THIGH-GEO-01,PROVISIONAL,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric,NOT_READY
+subject_001,upper_arm_midpoint_right,32.0952,,,,,,,,,,1.000,1.000,175.0,false,,ARM-GEO-01,PROVISIONAL,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric,NOT_READY
+subject_001,upper_arm_midpoint_left,32.3517,,,,,,,,,,1.000,1.000,175.0,false,,ARM-GEO-01,PROVISIONAL,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric,NOT_READY
+subject_001,forearm_midpoint_right,22.8109,,,,,,,,,,1.000,1.000,175.0,false,,FOREARM-GEO-01,PROVISIONAL,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric,NOT_READY
+subject_001,forearm_midpoint_left,22.7157,,,,,,,,,,1.000,1.000,175.0,false,,FOREARM-GEO-01,PROVISIONAL,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric,NOT_READY
+subject_001,calf_maximum_right,37.9952,,,,,,,,,,1.000,1.000,175.0,false,,CALF-GEO-01,PROVISIONAL,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric,NOT_READY
+subject_001,calf_maximum_left,38.0854,,,,,,,,,,1.000,1.000,175.0,false,,CALF-GEO-01,PROVISIONAL,INCOMPLETE_READINGS,repeat_1_cm is missing or not numeric,NOT_READY

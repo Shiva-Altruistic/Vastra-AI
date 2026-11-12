@@ -1,0 +1,21 @@
+{
+  "file": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/INSPECTION/CLOSEUP/neck_contour_points_94_103_closeup.glb",
+  "file_size_bytes": 107452,
+  "geometry_count": 26,
+  "surface_patch_faces": 1021,
+  "surface_patch_vertices": 570,
+  "highlighted_contour_indices": [
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+  ],
+  "candidate81_differs_from_v2_in_region": false,
+  "rejected_point100_movement_mm": 6.440128591061757
+}

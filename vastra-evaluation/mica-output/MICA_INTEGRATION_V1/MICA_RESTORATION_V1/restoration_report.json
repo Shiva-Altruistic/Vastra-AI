@@ -1,0 +1,62 @@
+{
+  "candidate": "MICA Head Restored V1",
+  "operation": "Weld coincident duplicated 106-vertex cut loops",
+  "welded_vertex_pairs": 106,
+  "maximum_pair_distance_mm": 0.0,
+  "original_vertices": 5129,
+  "original_faces": 9976,
+  "output_faces": 9976,
+  "degenerate_faces": 0,
+  "face_connected_component_count": 3,
+  "face_component_sizes": [
+    7800,
+    1088,
+    1088
+  ],
+  "boundary_edge_count": 62,
+  "boundary_loop_count": 2,
+  "boundary_loops": [
+    {
+      "vertex_count": 32,
+      "centroid_export": [
+        -0.0056719331874999996,
+        -1.53596013821875,
+        -0.2446757583125
+      ],
+      "bounds_min_export": [
+        -0.034833708,
+        -1.544796966,
+        -0.251982924
+      ],
+      "bounds_max_export": [
+        0.022625922,
+        -1.525300721,
+        -0.237030434
+      ]
+    },
+    {
+      "vertex_count": 30,
+      "centroid_export": [
+        -0.028208423633333334,
+        -1.4553356980333334,
+        -0.08918932703333333
+      ],
+      "bounds_min_export": [
+        -0.146800473,
+        -1.494075775,
+        -0.170446626
+      ],
+      "bounds_max_export": [
+        0.091249595,
+        -1.405152633,
+        -0.014593464
+      ]
+    }
+  ],
+  "nonmanifold_edge_count": 0,
+  "watertight": false,
+  "winding_consistent": true,
+  "source_geometry_positions_changed": false,
+  "source_files_modified": false,
+  "status": "RESTORED_CANDIDATE_REQUIRES_BOUNDARY_CLASSIFICATION"
+}

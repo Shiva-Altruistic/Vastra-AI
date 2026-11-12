@@ -1,0 +1,33 @@
+{
+  "method": "Contour-wide coordinate refinement on refined MHR mesh",
+  "iterations_requested": 12,
+  "corridor_width_mm": 10.0,
+  "turn_weight_mm": 8.0,
+  "fixed_target_count": 30,
+  "maximum_target_error_mm": 0.0,
+  "initial_v2_length_mm": 809.8320874373084,
+  "refined_length_mm": 808.4321400384752,
+  "length_change_mm": -1.3999473988332056,
+  "length_change_percent": -0.1728688478204539,
+  "turn_median_deg": 25.00102663584522,
+  "turn_p95_deg": 90.47652905662648,
+  "turn_max_deg": 128.1191637424896,
+  "turns_over_45_deg": 33,
+  "turns_over_90_deg": 7,
+  "turns_over_150_deg": 0,
+  "surface_sample_count": 464,
+  "surface_distance_mean_mm": 3.25859278400033e-06,
+  "surface_distance_p95_mm": 1.7732479934167483e-05,
+  "surface_distance_max_mm": 5.5865293545216964e-05,
+  "nonlocal_min_clearance_mm": 3.4380990754053125,
+  "nonlocal_pairs_under_2mm": 0,
+  "nonlocal_close_pairs": [],
+  "mapping_error_max_mm": 0.0,
+  "limitations": [
+    "This is contour-wide local coordinate optimization, not a proven global optimum.",
+    "Candidate vertices are restricted to mesh-adjacent updates and the V4 corridor.",
+    "Surface distances use sampled points and a nearest-centroid triangle shortlist.",
+    "Anatomical seam validity is not established.",
+    "No source mesh or skeleton was modified."
+  ]
+}

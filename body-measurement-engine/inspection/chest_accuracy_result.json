@@ -1,0 +1,7 @@
+{
+  "predicted_cm": 96.78,
+  "reference_cm": 94.0,
+  "signed_error_cm": 2.780000000000001,
+  "absolute_error_cm": 2.780000000000001,
+  "absolute_percentage_error": 2.9574468085106393
+}

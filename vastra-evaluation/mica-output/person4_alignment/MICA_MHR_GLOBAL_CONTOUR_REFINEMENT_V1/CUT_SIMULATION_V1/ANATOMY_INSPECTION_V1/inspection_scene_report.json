@@ -1,0 +1,24 @@
+{
+  "scene": "vastra-evaluation/mica-output/person4_alignment/MICA_MHR_GLOBAL_CONTOUR_REFINEMENT_V1/CUT_SIMULATION_V1/ANATOMY_INSPECTION_V1/vastra_complete_anatomy_inspection.glb",
+  "components": {
+    "MICA_HEAD": {
+      "vertices": 5023,
+      "faces": 9976
+    },
+    "MHR_HEAD_SIDE_REGION": {
+      "vertices": 23176,
+      "faces": 46231
+    },
+    "MHR_BODY_SIDE_REGION": {
+      "vertices": 50723,
+      "faces": 101325
+    },
+    "TRANSITION_BRIDGE_V2": {
+      "vertices": 3120,
+      "faces": 5760
+    }
+  },
+  "source_geometry_modified": false,
+  "meshes_welded": false,
+  "skeleton_modified": false
+}

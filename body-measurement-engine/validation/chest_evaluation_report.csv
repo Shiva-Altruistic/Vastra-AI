@@ -1,0 +1,2 @@
+subject_id,predicted_cm,reference_cm,signed_error_cm,absolute_error_cm,percentage_error
+subject_001,96.78,94.0,2.780000000000001,2.780000000000001,2.9574468085106393

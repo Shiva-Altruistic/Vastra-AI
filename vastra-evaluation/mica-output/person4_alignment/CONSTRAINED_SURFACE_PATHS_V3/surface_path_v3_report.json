@@ -1,0 +1,421 @@
+{
+  "status": "V3_PAIRWISE_ANCHOR_SURFACE_PATHS_BUILT",
+  "method": "Each consecutive anchor pair is solved independently on the refined MHR mesh graph. Only the current pair's two temporary anchor nodes are present in that segment graph.",
+  "mesh": {
+    "vertices": 73750,
+    "faces": 147496,
+    "unique_edges": 221244
+  },
+  "anchors": {
+    "count": 30,
+    "all_original_anchor_positions_preserved": true
+  },
+  "route": {
+    "closed": true,
+    "total_length_mm": 0.8090871835536467,
+    "mica_perimeter_mm": 0.6780687823725442,
+    "path_to_mica_perimeter_ratio": 1.193222877364554,
+    "point_count": 120,
+    "zero_length_steps": 0,
+    "repeated_coordinate_count_excluding_closure": 3,
+    "immediate_reversals": 0
+  },
+  "segments": [
+    {
+      "segment": [
+        0,
+        1
+      ],
+      "path_length_mm": 32.96454053360431,
+      "chord_length_mm": 29.546475428483504,
+      "mica_segment_length_mm": 29.05168917116587,
+      "path_to_chord_ratio": 1.1156843601665498,
+      "path_to_mica_ratio": 1.134685846987582,
+      "point_count": 6,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        1,
+        2
+      ],
+      "path_length_mm": 44.016456421854826,
+      "chord_length_mm": 40.71814806618793,
+      "mica_segment_length_mm": 28.08152346238559,
+      "path_to_chord_ratio": 1.0810033980500648,
+      "path_to_mica_ratio": 1.5674525807267412,
+      "point_count": 6,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        2,
+        3
+      ],
+      "path_length_mm": 46.95274353513851,
+      "chord_length_mm": 34.04201123831477,
+      "mica_segment_length_mm": 26.95157075611034,
+      "path_to_chord_ratio": 1.3792587989716814,
+      "path_to_mica_ratio": 1.7421152911651205,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        3,
+        4
+      ],
+      "path_length_mm": 40.593040560439334,
+      "chord_length_mm": 39.46555450191721,
+      "mica_segment_length_mm": 21.969440065240065,
+      "path_to_chord_ratio": 1.0285688639815602,
+      "path_to_mica_ratio": 1.847704831797941,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        4,
+        5
+      ],
+      "path_length_mm": 34.05301214548383,
+      "chord_length_mm": 22.305189886047156,
+      "mica_segment_length_mm": 18.915654583275632,
+      "path_to_chord_ratio": 1.5266855973633937,
+      "path_to_mica_ratio": 1.8002555500031154,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        5,
+        6
+      ],
+      "path_length_mm": 28.50865254337561,
+      "chord_length_mm": 22.42270492257397,
+      "mica_segment_length_mm": 17.556080890039652,
+      "path_to_chord_ratio": 1.2714189765158368,
+      "path_to_mica_ratio": 1.6238619952787892,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        6,
+        7
+      ],
+      "path_length_mm": 19.41025699078535,
+      "chord_length_mm": 18.79697549273218,
+      "mica_segment_length_mm": 17.815996716463324,
+      "path_to_chord_ratio": 1.0326266051839188,
+      "path_to_mica_ratio": 1.0894847647142194,
+      "point_count": 3,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        7,
+        8
+      ],
+      "path_length_mm": 26.483069790518734,
+      "chord_length_mm": 23.225977691536194,
+      "mica_segment_length_mm": 22.120814727196738,
+      "path_to_chord_ratio": 1.1402348758893994,
+      "path_to_mica_ratio": 1.1972013742314274,
+      "point_count": 4,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        8,
+        9
+      ],
+      "path_length_mm": 20.061663916941146,
+      "chord_length_mm": 18.130364962169775,
+      "mica_segment_length_mm": 21.184267092372867,
+      "path_to_chord_ratio": 1.1065228945363845,
+      "path_to_mica_ratio": 0.9470076934672005,
+      "point_count": 4,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        9,
+        10
+      ],
+      "path_length_mm": 25.526029797426116,
+      "chord_length_mm": 21.44948983192966,
+      "mica_segment_length_mm": 21.478446521020878,
+      "path_to_chord_ratio": 1.190053003471818,
+      "path_to_mica_ratio": 1.1884486046252873,
+      "point_count": 4,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        10,
+        11
+      ],
+      "path_length_mm": 29.906998932455444,
+      "chord_length_mm": 23.84725375610349,
+      "mica_segment_length_mm": 21.801072354236194,
+      "path_to_chord_ratio": 1.2541066253719473,
+      "path_to_mica_ratio": 1.371813204713491,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        11,
+        12
+      ],
+      "path_length_mm": 20.152424335848778,
+      "chord_length_mm": 18.403923537132172,
+      "mica_segment_length_mm": 18.12964370594942,
+      "path_to_chord_ratio": 1.0950069584449638,
+      "path_to_mica_ratio": 1.11157310439783,
+      "point_count": 4,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        12,
+        13
+      ],
+      "path_length_mm": 20.81492844100794,
+      "chord_length_mm": 18.372087290776914,
+      "mica_segment_length_mm": 17.448794632519753,
+      "path_to_chord_ratio": 1.1329648129560852,
+      "path_to_mica_ratio": 1.1929149766147535,
+      "point_count": 4,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        13,
+        14
+      ],
+      "path_length_mm": 27.16757166007512,
+      "chord_length_mm": 19.94605997730598,
+      "mica_segment_length_mm": 18.887205018172775,
+      "path_to_chord_ratio": 1.3620520388981863,
+      "path_to_mica_ratio": 1.4384114342982557,
+      "point_count": 4,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        14,
+        15
+      ],
+      "path_length_mm": 24.613660402116913,
+      "chord_length_mm": 22.83701006521501,
+      "mica_segment_length_mm": 21.84609437567039,
+      "path_to_chord_ratio": 1.0777969765669138,
+      "path_to_mica_ratio": 1.1266847052317377,
+      "point_count": 4,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        15,
+        16
+      ],
+      "path_length_mm": 31.03944250186061,
+      "chord_length_mm": 26.089249907914844,
+      "mica_segment_length_mm": 26.668407335454173,
+      "path_to_chord_ratio": 1.1897407020676356,
+      "path_to_mica_ratio": 1.163903119951051,
+      "point_count": 4,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        16,
+        17
+      ],
+      "path_length_mm": 28.15417990074204,
+      "chord_length_mm": 26.722049003698608,
+      "mica_segment_length_mm": 27.904984952640017,
+      "path_to_chord_ratio": 1.0535936034263396,
+      "path_to_mica_ratio": 1.0089301230057983,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        17,
+        18
+      ],
+      "path_length_mm": 28.451369145562087,
+      "chord_length_mm": 27.895963356646863,
+      "mica_segment_length_mm": 28.91370351068563,
+      "path_to_chord_ratio": 1.0199098981388246,
+      "path_to_mica_ratio": 0.9840098531496432,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        18,
+        19
+      ],
+      "path_length_mm": 28.931297985591492,
+      "chord_length_mm": 28.456949664241634,
+      "mica_segment_length_mm": 28.999188240937755,
+      "path_to_chord_ratio": 1.0166689798782584,
+      "path_to_mica_ratio": 0.9976588911806012,
+      "point_count": 6,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        19,
+        20
+      ],
+      "path_length_mm": 26.832003804554507,
+      "chord_length_mm": 26.79137626920068,
+      "mica_segment_length_mm": 27.293052911122683,
+      "path_to_chord_ratio": 1.0015164407735386,
+      "path_to_mica_ratio": 0.98310745565659,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        20,
+        21
+      ],
+      "path_length_mm": 23.945877262920085,
+      "chord_length_mm": 23.141905628093948,
+      "mica_segment_length_mm": 25.45939140998822,
+      "path_to_chord_ratio": 1.0347409434532533,
+      "path_to_mica_ratio": 0.9405518332039016,
+      "point_count": 6,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        21,
+        22
+      ],
+      "path_length_mm": 24.850901482012944,
+      "chord_length_mm": 20.744868491463357,
+      "mica_segment_length_mm": 21.549354361288092,
+      "path_to_chord_ratio": 1.1979300564011408,
+      "path_to_mica_ratio": 1.153208632860753,
+      "point_count": 6,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        22,
+        23
+      ],
+      "path_length_mm": 16.35302987765098,
+      "chord_length_mm": 15.812908312159816,
+      "mica_segment_length_mm": 17.245560116847145,
+      "path_to_chord_ratio": 1.0341570035586571,
+      "path_to_mica_ratio": 0.9482457958367931,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        23,
+        24
+      ],
+      "path_length_mm": 16.393258122184275,
+      "chord_length_mm": 14.800690075533046,
+      "mica_segment_length_mm": 14.84274553497394,
+      "path_to_chord_ratio": 1.1076009320189668,
+      "path_to_mica_ratio": 1.1044626537291813,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        24,
+        25
+      ],
+      "path_length_mm": 18.37495998494709,
+      "chord_length_mm": 17.005031885757667,
+      "mica_segment_length_mm": 15.203545660737007,
+      "path_to_chord_ratio": 1.0805601605685191,
+      "path_to_mica_ratio": 1.20859702039112,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        25,
+        26
+      ],
+      "path_length_mm": 18.994046869923928,
+      "chord_length_mm": 17.701753275664135,
+      "mica_segment_length_mm": 17.093393835416357,
+      "path_to_chord_ratio": 1.0730037061377644,
+      "path_to_mica_ratio": 1.1111922566582153,
+      "point_count": 5,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        26,
+        27
+      ],
+      "path_length_mm": 23.50556032870914,
+      "chord_length_mm": 20.0001811705791,
+      "mica_segment_length_mm": 21.851195708455894,
+      "path_to_chord_ratio": 1.1752673702419538,
+      "path_to_mica_ratio": 1.0757104847865624,
+      "point_count": 6,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        27,
+        28
+      ],
+      "path_length_mm": 26.296072860324664,
+      "chord_length_mm": 24.705700180046534,
+      "mica_segment_length_mm": 25.74083020414989,
+      "path_to_chord_ratio": 1.0643727021977942,
+      "path_to_mica_ratio": 1.0215705030401567,
+      "point_count": 6,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        28,
+        29
+      ],
+      "path_length_mm": 25.94834971600786,
+      "chord_length_mm": 25.546168083762687,
+      "mica_segment_length_mm": 27.059644089140797,
+      "path_to_chord_ratio": 1.0157433252191275,
+      "path_to_mica_ratio": 0.9589316707391985,
+      "point_count": 6,
+      "immediate_reversals": 0
+    },
+    {
+      "segment": [
+        29,
+        0
+      ],
+      "path_length_mm": 29.7917837035832,
+      "chord_length_mm": 28.777836036560902,
+      "mica_segment_length_mm": 29.005490428887228,
+      "path_to_chord_ratio": 1.035233631386812,
+      "path_to_mica_ratio": 1.0271084288894798,
+      "point_count": 6,
+      "immediate_reversals": 0
+    }
+  ],
+  "limitations": [
+    "This remains a graph shortest-path approximation.",
+    "Self-intersection and near-contact checks are still required.",
+    "Anatomical seam suitability has not been approved.",
+    "No original MHR or MICA geometry has been modified."
+  ]
+}

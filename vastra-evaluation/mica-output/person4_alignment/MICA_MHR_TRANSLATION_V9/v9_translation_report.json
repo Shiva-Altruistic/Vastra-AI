@@ -1,0 +1,121 @@
+{
+  "version": "V9_FULL_3D_TRANSLATION_DIAGNOSTIC",
+  "objective": "Minimize mean squared closest-surface distance of 30 MICA boundary vertices",
+  "bounds_per_axis_mm": [
+    -30,
+    30
+  ],
+  "results": [
+    {
+      "start_mm": [
+        0,
+        0,
+        0
+      ],
+      "translation_mm": [
+        29.99644964644779,
+        -20.39320978206819,
+        19.124171441131985
+      ],
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "objective_mean_squared_mm2": 34.03070702789929,
+      "mean_mm": 5.166511892955284,
+      "median_mm": 4.991802138174364,
+      "p95_mm": 9.789515203640855,
+      "max_mm": 11.190343684065061,
+      "within_5mm": 15,
+      "within_10mm": 28
+    },
+    {
+      "start_mm": [
+        -0.608,
+        -7.096,
+        8.876
+      ],
+      "translation_mm": [
+        29.99398534007306,
+        -20.401017522997762,
+        19.096132589354855
+      ],
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "objective_mean_squared_mm2": 34.03224206883322,
+      "mean_mm": 5.168759211842745,
+      "median_mm": 4.992808172448761,
+      "p95_mm": 9.792701537847238,
+      "max_mm": 11.192463320806704,
+      "within_5mm": 15,
+      "within_10mm": 28
+    },
+    {
+      "start_mm": [
+        -0.819,
+        -3.157,
+        11.354
+      ],
+      "translation_mm": [
+        29.997980793572417,
+        -20.39511739132819,
+        19.124236534961952
+      ],
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "objective_mean_squared_mm2": 34.02997611818636,
+      "mean_mm": 5.1662749954635405,
+      "median_mm": 4.9925587496215025,
+      "p95_mm": 9.790832843744669,
+      "max_mm": 11.191780919750498,
+      "within_5mm": 15,
+      "within_10mm": 28
+    },
+    {
+      "start_mm": [
+        -0.911,
+        -10.644,
+        13.313
+      ],
+      "translation_mm": [
+        29.997844516397798,
+        -20.396894495491097,
+        19.12379545218911
+      ],
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "objective_mean_squared_mm2": 34.03004038988945,
+      "mean_mm": 5.166130883814164,
+      "median_mm": 4.992773151893076,
+      "p95_mm": 9.792412220026936,
+      "max_mm": 11.193402939605306,
+      "within_5mm": 15,
+      "within_10mm": 28
+    }
+  ],
+  "best_candidate": {
+    "start_mm": [
+      -0.819,
+      -3.157,
+      11.354
+    ],
+    "translation_mm": [
+      29.997980793572417,
+      -20.39511739132819,
+      19.124236534961952
+    ],
+    "optimizer_success": true,
+    "optimizer_message": "Optimization terminated successfully.",
+    "objective_mean_squared_mm2": 34.02997611818636,
+    "mean_mm": 5.1662749954635405,
+    "median_mm": 4.9925587496215025,
+    "p95_mm": 9.790832843744669,
+    "max_mm": 11.191780919750498,
+    "within_5mm": 15,
+    "within_10mm": 28
+  },
+  "warnings": [
+    "This is a boundary-only optimization, not facial landmark alignment.",
+    "The optimizer may find a geometrically close but anatomically incorrect MHR surface.",
+    "A translation would move the entire MICA head and affect facial alignment.",
+    "No production mesh or source file was modified."
+  ]
+}
